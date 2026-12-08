@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install Moarvex</title>
+<meta name="description" content="Install Moarvex in five steps: check requirements, download the Windows installer, install the CLI, verify the install, then add a provider key and pick a model.">
+<meta name="theme-color" content="#131215">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr" data-hdr>
+  <div class="hdr-in pad">
+    <a class="brand" href="index.html">
+      <svg class="mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path class="mark-path" d="M7 24V10l9 9 9-9v14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="word">Moarvex</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="install.html" aria-current="page">Install</a>
+      <a href="docs.html">Docs</a>
+      <a href="providers.html">Providers</a>
+    </nav>
+    <a class="dl" href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>
+      <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8"/><path d="M4.5 7 8 10.5 11.5 7"/><path d="M2.5 13.5h11"/></svg>
+      <span>Download<span class="dl-sub">for Windows</span></span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head pad">
+    <p class="eyebrow" data-reveal>Installation</p>
+    <h1 data-reveal>Five steps from a download to a first answer.</h1>
+    <p class="intro" data-reveal>
+      Two paths install Moarvex. The Windows installer ships the desktop app with a
+      bundled runtime, so it needs no Node.js and no terminal. The CLI path installs
+      the <code>moa</code> command on Linux or macOS through <code>install.sh</code>.
+      Both end the same way: a provider key, then a model.
+    </p>
+  </section>
+
+  <section class="sec sec--flush pad">
+    <div class="cols cols-2" data-stagger>
+      <a class="card" data-reveal href="install-requirements.html">
+        <span class="kicker">Step 1</span>
+        <h2 class="h3">Check the requirements</h2>
+        <p>Node.js 24.22.3 or newer on Linux or macOS, pnpm 11.28.5 for a source build, and about 3.1 GB for a checkout with its dependencies.</p>
+        <p class="more">Node version, platform and disk</p>
+      </a>
+      <a class="card" data-reveal href="install-download.html">
+        <span class="kicker">Step 2</span>
+        <h2 class="h3">Download the desktop app</h2>
+        <p>The Windows x64 installer is one file. It carries the desktop shell and its runtime, so the app runs without a separate Node.js install.</p>
+        <p class="more">Get Moarvex-Setup-x64.exe</p>
+      </a>
+      <a class="card" data-reveal href="install-cli.html">
+        <span class="kicker">Step 3</span>
+        <h2 class="h3">Install the CLI</h2>
+        <p><code>install.sh</code> builds from a checkout, from Git, or from the published npm package, and writes the <code>moa</code> launcher to <code>~/.local/bin</code>.</p>
+        <p class="more">Source and npm paths, real flags</p>
+      </a>
+      <a class="card" data-reveal href="install-verify.html">
+        <span class="kicker">Step 4</span>
+        <h2 class="h3">Verify it worked</h2>
+        <p>Confirm the version with <code>moa --version</code>, compose the web profile, then start the browser interface with <code>moa web</code>.</p>
+        <p class="more">Two checks and the first launch</p>
+      </a>
+      <a class="card" data-reveal href="install-providers.html">
+        <span class="kicker">Step 5</span>
+        <h2 class="h3">Add a key, pick a model</h2>
+        <p>Nine routes ship dormant. Add a key in Settings, Models or through the environment, then choose a model from the picker.</p>
+        <p class="more">Keys, routes and model selection</p>
+      </a>
+      <a class="card" data-reveal href="docs.html">
+        <span class="kicker">Reference</span>
+        <h2 class="h3">Update and remove</h2>
+        <p><code>update.sh</code> reuses the recorded install source. <code>uninstall.sh</code> removes only what the installer created, keeping your sessions unless you pass <code>--purge</code>.</p>
+        <p class="more">Read the CLI reference</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="sec pad">
+    <h2 class="h2" data-reveal>Which path to take.</h2>
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3">Windows, no terminal</h3>
+        <p>Start at step 2 and run the installer. The desktop app bundles a runtime, so there is no Node.js or pnpm step, and the app opens when setup finishes. Then go to step 5 for a key.</p>
+        <p class="more"><a href="install-download.html">Go to step 2</a></p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">Linux or macOS, command line</h3>
+        <p>Start at step 1 for the version gate, then step 3 for <code>install.sh</code>. Step 4 proves the profile composes before you spend a key on it.</p>
+        <p class="more"><a href="install-requirements.html">Go to step 1</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta pad">
+    <h2 data-reveal>Already have a key?</h2>
+    <p data-reveal>The installer's health check proves the plugin tree composes. If you have a key, you can go straight from a finished install to the last step.</p>
+    <div class="actions" data-reveal>
+      <a class="btn btn--lg" href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>
+        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8"/><path d="M4.5 7 8 10.5 11.5 7"/><path d="M2.5 13.5h11"/></svg>
+        Download Moarvex-Setup-x64.exe
+      </a>
+      <a class="btn btn--lg btn--ghost" href="install-download.html">Read step 2</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in pad">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M7 24V10l9 9 9-9v14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="word">Moarvex</span>
+        </a>
+        <p>An agent harness where everything is a plugin. MIT licensed, and not affiliated with DeepSeek.</p>
+      </div>
+      <div>
+        <h2>Install</h2>
+        <ul>
+          <li><a href="install.html">Overview</a></li>
+          <li><a href="install-requirements.html">1. Requirements</a></li>
+          <li><a href="install-download.html">2. Download</a></li>
+          <li><a href="install-cli.html">3. CLI</a></li>
+          <li><a href="install-verify.html">4. Verify</a></li>
+          <li><a href="install-providers.html">5. Providers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="docs.html">Documentation</a></li>
+          <li><a href="providers.html">Providers</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>Download for Windows</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/releases">All releases</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="https://github.com/izynu/Moarvex">Source</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/discussions">Discussions</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/blob/main/SAFETY.md">Safety notice</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/blob/main/LICENSE">MIT License</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Developer preview 0.2.3-alpha.4</span>
+      <span><a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="contact.html">Contact</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

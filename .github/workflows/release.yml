@@ -51,6 +51,12 @@ jobs:
           MOARVEX_CLIENT_COMMIT_HASH: ${{ github.sha }}
         run: pnpm run build:artifacts
 
+      # The packaging settings file is ignored by Git so signing material never
+      # reaches a commit; CI supplies its own unsigned copy.
+      - name: Provide the unsigned packaging settings
+        shell: bash
+        run: cp .github/release/win-unsigned.env apps/desktop/.env.windows
+
       - name: Package the installer
         env:
           MOARVEX_CLIENT_COMMIT_HASH: ${{ github.sha }}

@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install step 2: download Moarvex for Windows</title>
+<meta name="description" content="Download the Moarvex Windows x64 installer, Moarvex-Setup-x64.exe. One file carries the desktop app and its bundled runtime.">
+<meta name="theme-color" content="#131215">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr" data-hdr>
+  <div class="hdr-in pad">
+    <a class="brand" href="index.html">
+      <svg class="mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path class="mark-path" d="M7 24V10l9 9 9-9v14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="word">Moarvex</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="install.html" aria-current="page">Install</a>
+      <a href="docs.html">Docs</a>
+      <a href="providers.html">Providers</a>
+    </nav>
+    <a class="dl" href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>
+      <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8"/><path d="M4.5 7 8 10.5 11.5 7"/><path d="M2.5 13.5h11"/></svg>
+      <span>Download<span class="dl-sub">for Windows</span></span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="stepbar pad">
+    <span class="step-count">Step 2 of 5</span>
+    <div class="progress" role="img" aria-label="Step 2 of 5: 40 percent"><span style="--p:40%"></span></div>
+    <ol class="rail">
+      <li><a href="install-requirements.html"><span class="n">1</span><span class="lbl">Requirements</span></a></li>
+      <li><a href="install-download.html" aria-current="step"><span class="n">2</span><span class="lbl">Download</span></a></li>
+      <li><a href="install-cli.html"><span class="n">3</span><span class="lbl">CLI</span></a></li>
+      <li><a href="install-verify.html"><span class="n">4</span><span class="lbl">Verify</span></a></li>
+      <li><a href="install-providers.html"><span class="n">5</span><span class="lbl">Providers</span></a></li>
+    </ol>
+  </div>
+
+  <section class="page-head pad">
+    <p class="eyebrow" data-reveal>Step 2</p>
+    <h1 data-reveal>Download the desktop app.</h1>
+    <p class="intro" data-reveal>
+      The desktop build is the shortest path on Windows. One installer carries the
+      Electron shell and a bundled <code>moa</code> runtime, so there is no Node.js
+      step, no pnpm and no terminal.
+    </p>
+  </section>
+
+  <section class="sec sec--flush pad">
+    <div class="dl-panel" data-reveal>
+      <div>
+        <h2>Moarvex for Windows, x64</h2>
+        <p>
+          <code>Moarvex-Setup-x64.exe</code> is a per-user installer. It writes the
+          application, registers an uninstaller beside the executable, and opens the
+          app when it finishes.
+        </p>
+        <a class="btn btn--lg" href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>
+          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8"/><path d="M4.5 7 8 10.5 11.5 7"/><path d="M2.5 13.5h11"/></svg>
+          Download Moarvex-Setup-x64.exe
+        </a>
+        <p class="dl-hint">
+          <b>File:</b> Moarvex-Setup-x64.exe<br>
+          <b>System:</b> Windows 10 or newer, x64
+        </p>
+      </div>
+      <figure class="dl-art" aria-hidden="true">
+        <div class="tile">
+          <svg viewBox="0 0 32 32" width="104" height="104">
+            <rect width="32" height="32" rx="7" fill="#1a181c"/>
+            <path d="M7 24V10l9 9 9-9v14" fill="none" stroke="#f0a6c0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <figcaption>.exe installer</figcaption>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sec pad">
+    <h2 class="h2" data-reveal>Run the installer.</h2>
+    <div class="cols cols-3" data-stagger>
+      <div class="card" data-reveal>
+        <span class="num">1</span>
+        <h3 class="h3">Open the file</h3>
+        <p>Double-click the download. Windows may ask for confirmation because the build is not signed by a recognised publisher; choose to run it.</p>
+      </div>
+      <div class="card" data-reveal>
+        <span class="num">2</span>
+        <h3 class="h3">Follow the prompts</h3>
+        <p>The installer is per user and needs no administrator password. It places the app and its runtime together.</p>
+      </div>
+      <div class="card" data-reveal>
+        <span class="num">3</span>
+        <h3 class="h3">Launch it</h3>
+        <p>The app opens when setup finishes. The bundled runtime is already the version the app expects, so there is nothing to configure.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pad">
+    <h2 class="h2" data-reveal>What the desktop build includes.</h2>
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3 ok">In the box</h3>
+        <ul class="check">
+          <li>The desktop shell, with a tray entry and a background notice.</li>
+          <li>A bundled <code>moa</code> runtime, so no separate Node.js install is needed.</li>
+          <li>The same browser interface, sessions, settings and model picker as the CLI.</li>
+          <li>An update check, and an uninstall entry under Installed apps.</li>
+        </ul>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3 no">Not in the box</h3>
+        <ul class="cross">
+          <li>No model access. You add your own provider key in step 5.</li>
+          <li>No account and no cloud sync.</li>
+          <li>No server build for Linux or macOS. Those platforms use the CLI path in step 3.</li>
+          <li>No guaranteed isolation from the commands the model runs.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pad">
+    <h2 class="h2" data-reveal>If you would rather use the command line.</h2>
+    <p class="lead" data-reveal>
+      The installer and the CLI install the same product and share the same harness
+      home. On Linux or macOS, skip to step 3. On Windows, the CLI route runs inside
+      WSL: install a supported Node.js there, then run <code>install.sh</code> from a
+      checkout.
+    </p>
+    <div class="actions" data-reveal>
+      <a class="btn btn--ghost" href="install-cli.html">Continue to the CLI step</a>
+      <a class="btn btn--ghost" href="https://github.com/izynu/Moarvex/releases">All releases</a>
+    </div>
+  </section>
+
+  <nav class="pager pad" aria-label="Step navigation">
+    <a href="install-requirements.html">
+      <span class="dir">Previous</span>
+      <span class="to">1. Requirements</span>
+    </a>
+    <a class="next" href="install-cli.html">
+      <span class="dir">Next</span>
+      <span class="to">3. Install the CLI</span>
+    </a>
+  </nav>
+</main>
+
+<footer class="foot">
+  <div class="foot-in pad">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M7 24V10l9 9 9-9v14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="word">Moarvex</span>
+        </a>
+        <p>An agent harness where everything is a plugin. MIT licensed, and not affiliated with DeepSeek.</p>
+      </div>
+      <div>
+        <h2>Install</h2>
+        <ul>
+          <li><a href="install.html">Overview</a></li>
+          <li><a href="install-requirements.html">1. Requirements</a></li>
+          <li><a href="install-download.html">2. Download</a></li>
+          <li><a href="install-cli.html">3. CLI</a></li>
+          <li><a href="install-verify.html">4. Verify</a></li>
+          <li><a href="install-providers.html">5. Providers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="docs.html">Documentation</a></li>
+          <li><a href="providers.html">Providers</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>Download for Windows</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/releases">All releases</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="https://github.com/izynu/Moarvex">Source</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/discussions">Discussions</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/blob/main/SAFETY.md">Safety notice</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/blob/main/LICENSE">MIT License</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Developer preview 0.2.3-alpha.4</span>
+      <span><a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="contact.html">Contact</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

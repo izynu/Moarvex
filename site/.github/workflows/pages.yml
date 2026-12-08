@@ -1,0 +1,46 @@
+# Publish the Moarvex marketing site to GitHub Pages.
+#
+# The site is static: no install, no build. The job uploads this directory as
+# the Pages artifact and deploys it. The project site is served under the
+# repository name, so it must be named Moarvex for the URL to read
+# https://izynu.github.io/Moarvex/. No CNAME file is used while there is no
+# custom domain.
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

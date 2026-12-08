@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install step 3: the CLI and install.sh</title>
+<meta name="description" content="Install the moa command from a checkout, from Git or from npm with install.sh, quoted flags included, plus update and uninstall.">
+<meta name="theme-color" content="#131215">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr" data-hdr>
+  <div class="hdr-in pad">
+    <a class="brand" href="index.html">
+      <svg class="mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path class="mark-path" d="M7 24V10l9 9 9-9v14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="word">Moarvex</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="install.html" aria-current="page">Install</a>
+      <a href="docs.html">Docs</a>
+      <a href="providers.html">Providers</a>
+    </nav>
+    <a class="dl" href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>
+      <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8"/><path d="M4.5 7 8 10.5 11.5 7"/><path d="M2.5 13.5h11"/></svg>
+      <span>Download<span class="dl-sub">for Windows</span></span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="stepbar pad">
+    <span class="step-count">Step 3 of 5</span>
+    <div class="progress" role="img" aria-label="Step 3 of 5: 60 percent"><span style="--p:60%"></span></div>
+    <ol class="rail">
+      <li><a href="install-requirements.html"><span class="n">1</span><span class="lbl">Requirements</span></a></li>
+      <li><a href="install-download.html"><span class="n">2</span><span class="lbl">Download</span></a></li>
+      <li><a href="install-cli.html" aria-current="step"><span class="n">3</span><span class="lbl">CLI</span></a></li>
+      <li><a href="install-verify.html"><span class="n">4</span><span class="lbl">Verify</span></a></li>
+      <li><a href="install-providers.html"><span class="n">5</span><span class="lbl">Providers</span></a></li>
+    </ol>
+  </div>
+
+  <section class="page-head pad">
+    <p class="eyebrow" data-reveal>Step 3</p>
+    <h1 data-reveal>Install the CLI.</h1>
+    <p class="intro" data-reveal>
+      <code>install.sh</code> installs the <code>moa</code> command from the checkout
+      you are standing in, from the Git repository, or from the published npm package.
+      It prints every step and stops on the first failure, so a failed run leaves
+      nothing half-installed.
+    </p>
+  </section>
+
+  <section class="sec sec--flush pad">
+    <h2 class="h2" data-reveal>From a checkout, which is the default.</h2>
+    <p class="lead" data-reveal>
+      Inside a repository, with no <code>--from</code> flag, the installer looks for a
+      <code>package.json</code> that carries <code>@moarvex/root</code> and builds that
+      checkout. It runs <code>pnpm install --frozen-lockfile</code> and then
+      <code>pnpm run build:artifacts</code>.
+    </p>
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3">Clone, then install</h3>
+        <pre><code>git clone https://github.com/izynu/Moarvex.git
+cd Moarvex
+./install.sh</code></pre>
+        <p>The script writes <code>~/.local/bin/moa</code>, creates
+        <code>~/.moarvex/cordis.patch.yml</code> with an empty row list, adds the
+        binary directory to <code>PATH</code>, then runs both health checks.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">Look before it writes</h3>
+        <pre><code>./install.sh --dry-run
+./install.sh --dry-run --from npm</code></pre>
+        <p>Every mutation goes through one helper, so <code>--dry-run</code> prints
+        each command it would run and changes nothing. Run it first on any machine
+        you care about.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pad">
+    <h2 class="h2" data-reveal>The installer flags, quoted from the script.</h2>
+    <p class="lead" data-reveal>These are the options <code>install.sh</code> parses. An unknown option prints the usage block and exits 2.</p>
+    <div class="table-frame" data-reveal>
+      <table>
+        <thead><tr><th>Flag</th><th>Effect</th></tr></thead>
+        <tbody>
+          <tr><td><code>--from source</code></td><td>Build the checkout you are standing in. This is the default when the directory carries <code>@moarvex/root</code> in its <code>package.json</code>.</td></tr>
+          <tr><td><code>--from git</code></td><td>Clone <code>https://github.com/izynu/Moarvex.git</code> into <code>~/.local/share/moarvex/src</code>, then build there. A later run pulls with <code>--ff-only</code>.</td></tr>
+          <tr><td><code>--from npm</code></td><td>Run <code>npm install --prefix ~/.local/lib/moarvex @moarvex/moa@latest</code> instead of building.</td></tr>
+          <tr><td><code>--prefix &lt;dir&gt;</code></td><td>Install prefix. The launcher goes to <code>&lt;dir&gt;/bin</code>. Default <code>~/.local</code>.</td></tr>
+          <tr><td><code>--channel &lt;tag&gt;</code></td><td>npm dist-tag for <code>--from npm</code>. Default <code>latest</code>.</td></tr>
+          <tr><td><code>--home &lt;dir&gt;</code></td><td>Harness home instead of <code>~/.moarvex</code>. The launcher exports <code>MOARVEX_HOME</code> to this value.</td></tr>
+          <tr><td><code>--dry-run</code></td><td>Print every step and change nothing.</td></tr>
+          <tr><td><code>--yes</code>, <code>-y</code></td><td>Accept prompts without asking.</td></tr>
+          <tr><td><code>--no-rc</code></td><td>Leave shell startup files alone and skip the <code>environment.d</code> entry. Set <code>PATH</code> yourself.</td></tr>
+          <tr><td><code>--skip-health</code></td><td>Skip the <code>moa --version</code> and profile-composition checks at the end.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <pre data-reveal><code>./install.sh --from npm --channel next
+./install.sh --prefix /usr/local --home /srv/moarvex
+./install.sh --from git --dry-run</code></pre>
+  </section>
+
+  <section class="sec pad">
+    <h2 class="h2" data-reveal>The published package, without the script.</h2>
+    <p class="lead" data-reveal>
+      The package is <code>@moarvex/moa</code>. <code>npx</code> runs it without a
+      global install, which is enough to try the product. It needs a supported
+      Node.js, and it needs nothing else.
+    </p>
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3">Try it first</h3>
+        <pre><code>npx @moarvex/moa web</code></pre>
+        <p>Starts the browser interface at <code>http://127.0.0.1:3080</code> and opens
+        it for a local launch. An SSH launch only prints the URL, because the SSH
+        client owns the forwarded address.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">Server options</h3>
+        <pre><code>npx @moarvex/moa web --no-open --port 8080</code></pre>
+        <p><code>--no-open</code> serves without opening a browser. <code>--port 0</code>
+        lets the operating system pick a free port. The full flag list is on the
+        <a href="docs.html#web-flags">docs page</a>.</p>
+      </div>
+    </div>
+    <div class="callout" data-reveal>
+      <h3>If <code>--from npm</code> fails</h3>
+      <p>The channel needs <code>@moarvex/moa</code> on the npm registry. When the
+      package is not published, the step fails and the checkout or Git channel is the
+      supported path. The same is true of <code>npx</code>.</p>
+    </div>
+  </section>
+
+  <section class="sec pad">
+    <h2 class="h2" data-reveal>What the installer writes.</h2>
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3">Program files</h3>
+        <dl class="kv">
+          <dt>Launcher</dt><dd><code>~/.local/bin/moa</code></dd>
+          <dt>Install record</dt><dd><code>~/.local/share/moarvex/installation.json</code></dd>
+          <dt>PATH entry</dt><dd><code>~/.config/environment.d/moarvex.conf</code>, plus a marked block in <code>~/.bashrc</code> or <code>~/.zshrc</code></dd>
+        </dl>
+        <p style="margin-top:0.8em">The launcher pins <code>MOARVEX_HOME</code> and execs the compiled CLI. It is the only file the installer puts on your <code>PATH</code>. A changed launcher is backed up under <code>~/.local/share/moarvex/backups/</code> before it is replaced.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">User data</h3>
+        <dl class="kv">
+          <dt>Harness home</dt><dd><code>~/.moarvex</code></dd>
+          <dt>Home patch</dt><dd><code>~/.moarvex/cordis.patch.yml</code></dd>
+          <dt>Credentials</dt><dd><code>~/.moarvex/.credentials.yaml</code>, mode 0600</dd>
+        </dl>
+        <p style="margin-top:0.8em">An existing home patch is kept, never overwritten. Sessions, profiles and credentials live under the same home and are left alone by a reinstall.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pad">
+    <h2 class="h2" data-reveal>Update and remove.</h2>
+    <p class="lead" data-reveal>Both scripts read the installation record, so the update path is the same code path as a fresh install.</p>
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3">Update</h3>
+        <pre><code>./update.sh --check
+./update.sh
+./update.sh --from npm</code></pre>
+        <p><code>--check</code> reports whether an update is available and exits. <code>--from</code> overrides the recorded source. <code>--dry-run</code> prints every step and changes nothing.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">Remove</h3>
+        <pre><code>./uninstall.sh
+./uninstall.sh --purge</code></pre>
+        <p>Stops a running <code>moa</code>, removes the launcher and install tree, and strips the <code>PATH</code> entry. <code>--purge</code> also deletes the harness home and asks you to type its path first. <code>--yes</code> skips that prompt.</p>
+      </div>
+    </div>
+  </section>
+
+  <nav class="pager pad" aria-label="Step navigation">
+    <a href="install-download.html">
+      <span class="dir">Previous</span>
+      <span class="to">2. Download the desktop app</span>
+    </a>
+    <a class="next" href="install-verify.html">
+      <span class="dir">Next</span>
+      <span class="to">4. Verify it worked</span>
+    </a>
+  </nav>
+</main>
+
+<footer class="foot">
+  <div class="foot-in pad">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M7 24V10l9 9 9-9v14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="word">Moarvex</span>
+        </a>
+        <p>An agent harness where everything is a plugin. MIT licensed, and not affiliated with DeepSeek.</p>
+      </div>
+      <div>
+        <h2>Install</h2>
+        <ul>
+          <li><a href="install.html">Overview</a></li>
+          <li><a href="install-requirements.html">1. Requirements</a></li>
+          <li><a href="install-download.html">2. Download</a></li>
+          <li><a href="install-cli.html">3. CLI</a></li>
+          <li><a href="install-verify.html">4. Verify</a></li>
+          <li><a href="install-providers.html">5. Providers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="docs.html">Documentation</a></li>
+          <li><a href="providers.html">Providers</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>Download for Windows</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/releases">All releases</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="https://github.com/izynu/Moarvex">Source</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/discussions">Discussions</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/blob/main/SAFETY.md">Safety notice</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/blob/main/LICENSE">MIT License</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Developer preview 0.2.3-alpha.4</span>
+      <span><a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="contact.html">Contact</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

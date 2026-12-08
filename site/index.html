@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moarvex agent harness</title>
+<meta name="description" content="Moarvex is an MIT-licensed agent harness built on Cordis. Run the browser interface on your machine, point it at one of nine model providers, and keep every capability as a plugin.">
+<meta name="theme-color" content="#131215">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr" data-hdr>
+  <div class="hdr-in pad">
+    <a class="brand" href="index.html">
+      <svg class="mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path class="mark-path" d="M7 24V10l9 9 9-9v14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="word">Moarvex</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="install.html">Install</a>
+      <a href="docs.html">Docs</a>
+      <a href="providers.html">Providers</a>
+    </nav>
+    <a class="dl" href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>
+      <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8"/><path d="M4.5 7 8 10.5 11.5 7"/><path d="M2.5 13.5h11"/></svg>
+      <span>Download<span class="dl-sub">for Windows</span></span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero pad">
+    <div class="hero-grid">
+      <div data-reveal>
+        <p class="eyebrow">Developer preview 0.2.3-alpha.4</p>
+        <h1>An agent harness where everything is a plugin.</h1>
+        <p class="lede">
+          The agent loop, the tools, the model providers and the browser interface are
+          mounted into one Cordis tree at boot. A profile decides which of them run. You
+          change a profile by changing a patch file, not by forking the code.
+        </p>
+        <div class="install-line">
+          <code>npx @moarvex/moa web</code>
+          <button class="copybtn" type="button" data-copy="npx @moarvex/moa web" aria-label="Copy the quick start command">Copy</button>
+        </div>
+        <div class="actions">
+          <a class="btn btn--lg" href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8"/><path d="M4.5 7 8 10.5 11.5 7"/><path d="M2.5 13.5h11"/></svg>
+            Download for Windows
+          </a>
+          <a class="btn btn--lg btn--ghost" href="install.html">Install the CLI</a>
+        </div>
+        <p class="hero-note">Windows x64 installer, or Node.js 24.22.3 and newer on Linux and macOS. MIT licensed.</p>
+      </div>
+
+      <figure class="term" data-reveal aria-label="Example terminal session starting the web interface">
+        <div class="term-bar"><i></i><i></i><i></i><em>moa</em></div>
+        <pre><code><span class="t-dim">$</span> npx @moarvex/moa web
+<span class="t-rose">moa web:</span> http://127.0.0.1:3080/?token=<span class="t-dim">redacted</span>
+
+<span class="t-dim">  the URL carries a fresh process token.</span>
+<span class="t-dim">  the browser trades it for a signed cookie at /,</span>
+<span class="t-dim">  then redirects to the same directory without it.</span></code></pre>
+      </figure>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="Model providers">
+    <div class="strip-in pad" data-reveal>
+      <p class="strip-label">Routes to</p>
+      <ul class="strip-list">
+        <li>Numes</li><li>NVIDIA</li><li>Groq</li><li>Coarena</li><li>TokenHarbor</li>
+        <li>OpenRouter</li><li>Kenari</li><li>Crowllm</li><li>Logfare</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec pad">
+    <p class="eyebrow" data-reveal>What it is</p>
+    <h2 class="h2" data-reveal>A harness, not a chat window.</h2>
+    <p class="lead" data-reveal>
+      The agent reads and edits files in a workspace you name, runs shell commands,
+      delegates to subagents and keeps a plan. Plugins supply the tools and the
+      interface around it, and a patch file decides what loads.
+    </p>
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3 ok">What ships in the box</h3>
+        <ul class="check">
+          <li>A browser interface served on loopback with a launch token.</li>
+          <li>Five profiles: web, headless, acp, sdk and sdk-minimal.</li>
+          <li>Nine model provider routes, dormant until a key names one.</li>
+          <li>Ten security-focused skill files, in the repository and the base bundle.</li>
+          <li>A plugin manager, a plugin index format and Agent Teams.</li>
+        </ul>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3 no">What it does not do</h3>
+        <ul class="cross">
+          <li>No hosted service. It runs on your machine.</li>
+          <li>No bundled model access. You bring the provider key.</li>
+          <li>No account to create and no cloud sync.</li>
+          <li>No stable interface yet. It is a developer preview.</li>
+          <li>No guarantee of sandbox isolation for untrusted work.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pad">
+    <p class="eyebrow" data-reveal>On launch</p>
+    <h2 class="h2" data-reveal>What happens when it starts.</h2>
+    <p class="lead" data-reveal>
+      The launcher resolves a profile, stacks its patch layers and boots the tree.
+      It installs and starts nothing behind your back.
+    </p>
+    <div class="cols cols-3" data-stagger>
+      <div class="card" data-reveal>
+        <span class="num">1</span>
+        <h3 class="h3">Choose a profile</h3>
+        <p><code>moa web</code> boots the shipped web profile. A name under <code>$MOARVEX_HOME/profiles</code> boots a profile of your own.</p>
+      </div>
+      <div class="card" data-reveal>
+        <span class="num">2</span>
+        <h3 class="h3">Stack the layers</h3>
+        <p>Bundle patches apply in order, then the profile patch, then the home patch, then any <code>--patch</code> overlay. The last write wins per row.</p>
+      </div>
+      <div class="card" data-reveal>
+        <span class="num">3</span>
+        <h3 class="h3">Serve, then exit</h3>
+        <p>The web server binds <code>127.0.0.1:3080</code> by default. Ctrl-C stops the process and disposes the tree.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pad">
+    <p class="eyebrow" data-reveal>Surfaces</p>
+    <h2 class="h2" data-reveal>One binary, five surfaces.</h2>
+    <p class="lead" data-reveal>A profile is an ordered stack of plugin bundles. The same CLI serves every mode.</p>
+    <div class="cols cols-3" data-stagger>
+      <div class="card" data-reveal>
+        <span class="kicker">web</span>
+        <h3 class="h3">Browser interface</h3>
+        <p>A local server with chat, a session list, a workspace, a settings page and the model picker.</p>
+        <p class="more"><a href="docs.html#web-flags">web flags</a></p>
+      </div>
+      <div class="card" data-reveal>
+        <span class="kicker">headless</span>
+        <h3 class="h3">One task, then exit</h3>
+        <p>Answers a single task, prints the result on stdout and exits. <code>--json</code> emits newline-delimited run events instead.</p>
+        <p class="more"><a href="docs.html#headless">headless reference</a></p>
+      </div>
+      <div class="card" data-reveal>
+        <span class="kicker">acp, sdk</span>
+        <h3 class="h3">Programmatic clients</h3>
+        <p>Speak Agent Client Protocol on stdio, or serve SDK clients over JSON-RPC, until the client disconnects.</p>
+        <p class="more"><a href="docs.html#protocol">protocol modes</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pad">
+    <p class="eyebrow" data-reveal>Providers</p>
+    <h2 class="h2" data-reveal>Nine routes, all dormant at rest.</h2>
+    <p class="lead" data-reveal>
+      Each route names a wire protocol, a base URL, a key variable and its models.
+      Three speak OpenAI Chat Completions and six speak Anthropic Messages. Nothing
+      registers for a route with no key.
+    </p>
+    <div class="facts" data-stagger>
+      <div class="fact" data-reveal><b>9</b><span>provider routes</span></div>
+      <div class="fact" data-reveal><b>4</b><span>wire protocols accepted</span></div>
+      <div class="fact" data-reveal><b>10</b><span>skill files shipped</span></div>
+      <div class="fact" data-reveal><b>5</b><span>shipped profiles</span></div>
+    </div>
+    <p style="margin-top:1.4em" data-reveal><a href="providers.html">See each provider, its protocol and its key variable</a></p>
+  </section>
+
+  <section class="sec pad">
+    <p class="eyebrow" data-reveal>Provenance</p>
+    <h2 class="h2" data-reveal>Built on Cordis, derived from DeepSeek Harness.</h2>
+    <p class="lead" data-reveal>
+      Moarvex is a rebranded derivative of
+      <a href="https://github.com/deepseek-ai/deepseek-harness">DeepSeek Harness</a>, which is
+      MIT licensed. It keeps the upstream architecture and behaviour and carries the
+      Moarvex name, command and configuration paths. The upstream DeepSeek copyright
+      notice stays in the <a href="https://github.com/izynu/Moarvex/blob/main/LICENSE">LICENSE</a> file.
+    </p>
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3">Read the source</h3>
+        <p>The repository is <a href="https://github.com/izynu/Moarvex">github.com/izynu/Moarvex</a>. Questions and bug reports go to <a href="https://github.com/izynu/Moarvex/discussions">Discussions</a>.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">Read the safety notice</h3>
+        <p>The project can run model-generated commands. Before you point it at a real machine, read the <a href="https://github.com/izynu/Moarvex/blob/main/SAFETY.md">safety notice</a> and the <a href="terms.html">terms</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta pad">
+    <h2 data-reveal>Start with the download, or with one command.</h2>
+    <p data-reveal>The Windows installer carries the desktop app and a bundled runtime. The CLI path installs the <code>moa</code> command on Linux or macOS.</p>
+    <div class="actions" data-reveal>
+      <a class="btn btn--lg" href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>
+        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8"/><path d="M4.5 7 8 10.5 11.5 7"/><path d="M2.5 13.5h11"/></svg>
+        Download Moarvex-Setup-x64.exe
+      </a>
+      <a class="btn btn--lg btn--ghost" href="install.html">Read the install steps</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in pad">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M7 24V10l9 9 9-9v14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="word">Moarvex</span>
+        </a>
+        <p>An agent harness where everything is a plugin. MIT licensed, and not affiliated with DeepSeek.</p>
+      </div>
+      <div>
+        <h2>Install</h2>
+        <ul>
+          <li><a href="install.html">Overview</a></li>
+          <li><a href="install-requirements.html">1. Requirements</a></li>
+          <li><a href="install-download.html">2. Download</a></li>
+          <li><a href="install-cli.html">3. CLI</a></li>
+          <li><a href="install-verify.html">4. Verify</a></li>
+          <li><a href="install-providers.html">5. Providers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="docs.html">Documentation</a></li>
+          <li><a href="providers.html">Providers</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>Download for Windows</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/releases">All releases</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="https://github.com/izynu/Moarvex">Source</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/discussions">Discussions</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/blob/main/SAFETY.md">Safety notice</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/blob/main/LICENSE">MIT License</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Developer preview 0.2.3-alpha.4</span>
+      <span><a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="contact.html">Contact</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

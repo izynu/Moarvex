@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model providers</title>
+<meta name="description" content="The nine provider routes in the Moarvex base bundle: protocol, base URL and key variable, plus custom endpoints and model limits.">
+<meta name="theme-color" content="#131215">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr" data-hdr>
+  <div class="hdr-in pad">
+    <a class="brand" href="index.html">
+      <svg class="mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path class="mark-path" d="M7 24V10l9 9 9-9v14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="word">Moarvex</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="install.html">Install</a>
+      <a href="docs.html">Docs</a>
+      <a href="providers.html" aria-current="page">Providers</a>
+    </nav>
+    <a class="dl" href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>
+      <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8"/><path d="M4.5 7 8 10.5 11.5 7"/><path d="M2.5 13.5h11"/></svg>
+      <span>Download<span class="dl-sub">for Windows</span></span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head pad">
+    <p class="eyebrow" data-reveal>Providers</p>
+    <h1 data-reveal>Nine routes, one picker.</h1>
+    <p class="intro" data-reveal>
+      A provider route is a wire protocol, a base URL, a credential variable and at
+      least one model. The base bundle declares nine, and each stays dormant until it
+      can serve. Keys live in the environment or in
+      <code>$MOARVEX_HOME/.credentials.yaml</code>.
+    </p>
+  </section>
+
+  <section class="sec sec--flush pad" id="table">
+    <h2 class="h2" data-reveal>The nine routes.</h2>
+    <p class="lead" data-reveal>Three routes speak the OpenAI Chat Completions wire format. Six speak Anthropic Messages. The <code>llm-pi-ai</code> adapter announces the format each one uses, so the model picker and the request builder agree.</p>
+    <div class="table-frame" data-reveal>
+      <table>
+        <thead><tr><th>Provider</th><th>Wire format</th><th>Base URL</th><th>Key variable</th></tr></thead>
+        <tbody>
+          <tr><td>Numes</td><td><code>openai-completions</code></td><td><code>https://api.numes.ai/api/v1</code></td><td><code>NUMES_API_KEY</code></td></tr>
+          <tr><td>NVIDIA</td><td><code>openai-completions</code></td><td><code>https://integrate.api.nvidia.com/v1</code></td><td><code>NVIDIA_API_KEY</code></td></tr>
+          <tr><td>Groq</td><td><code>openai-completions</code></td><td><code>https://api.groq.com/openai/v1</code></td><td><code>GROQ_API_KEY</code></td></tr>
+          <tr><td>Coarena</td><td><code>anthropic-messages</code></td><td><code>https://coarena.ai/api</code></td><td><code>COARENA_API_KEY</code></td></tr>
+          <tr><td>TokenHarbor</td><td><code>anthropic-messages</code></td><td><code>https://tokenharbor.ai</code></td><td><code>TOKENHARBOR_API_KEY</code></td></tr>
+          <tr><td>OpenRouter</td><td><code>anthropic-messages</code></td><td><code>https://openrouter.ai/api</code></td><td><code>OPENROUTER_API_KEY</code></td></tr>
+          <tr><td>Kenari</td><td><code>anthropic-messages</code></td><td><code>https://kenari.id</code></td><td><code>KENARI_API_KEY</code></td></tr>
+          <tr><td>Crowllm</td><td><code>anthropic-messages</code></td><td><code>https://crowllm.com</code></td><td><code>CROWLLM_API_KEY</code></td></tr>
+          <tr><td>Logfare</td><td><code>anthropic-messages</code></td><td><code>https://logfare.ai</code></td><td><code>LOGFARE_API_KEY</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:1em" data-reveal>The routes are declared in <code>packages/bundle/base/providers.cordis.patch.yml</code> and merged into the base bundle's <code>llm-pi-ai</code> row. A separate built-in <code>deepseek-official</code> route and its <code>deepseek-flash</code> model are the composition default; the nine above are the additional routes.</p>
+  </section>
+
+  <section class="sec pad" id="add-key">
+    <h2 class="h2" data-reveal>Add a key.</h2>
+    <p class="lead" data-reveal>Two ways. The Models page is the first; the environment is the fallback the page itself reports.</p>
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3">In the browser</h3>
+        <ol>
+          <li>Start the web interface with <code>moa web</code>.</li>
+          <li>Open <strong>Settings, Models</strong>.</li>
+          <li>Choose <strong>Add model provider</strong> and pick a shipped provider.</li>
+          <li>Enter the key and save.</li>
+        </ol>
+        <p style="margin-top:0.8em">A saved key is written to <code>$MOARVEX_HOME/.credentials.yaml</code> with mode 0600 inside a 0700 directory; the settings file keeps only a reference to it. Saved keys are write-only in the page.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">In the environment</h3>
+        <p>Set the variable the route names, then start <code>moa</code> from that shell:</p>
+        <pre><code>export GROQ_API_KEY=...
+moa web</code></pre>
+        <p>A key from the environment is read per request and never written to disk.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pad" id="custom">
+    <h2 class="h2" data-reveal>Add a custom endpoint.</h2>
+    <p class="lead" data-reveal>For a relay, an internal gateway or any provider not in the installed catalog, declare a route in your profile patch. Pick the protocol the gateway actually speaks; a gateway that serves two needs two providers.</p>
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3">OpenAI-compatible</h3>
+        <pre><code><span class="c"># $MOARVEX_HOME/profiles/web/cordis.patch.yml</span>
+- id: llm-pi-ai
+  config:
+    providers:
+      my-gateway:
+        apiKeyEnv: GATEWAY_API_KEY
+        api: openai-completions
+        baseURL: https://gateway.example/v1
+        models:
+          - id: my-model</code></pre>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">Anthropic-compatible</h3>
+        <pre><code><span class="c"># $MOARVEX_HOME/profiles/web/cordis.patch.yml</span>
+- id: llm-pi-ai
+  config:
+    providers:
+      my-gateway:
+        apiKeyEnv: GATEWAY_API_KEY
+        api: anthropic-messages
+        baseURL: https://gateway.example
+        models:
+          - id: my-model</code></pre>
+      </div>
+    </div>
+    <p style="margin-top:1em" data-reveal>A patch replaces a row's whole config, so preserve the other providers and fields already in the file. The accepted protocols are <code>openai-completions</code>, <code>openai-responses</code>, <code>anthropic-messages</code> and <code>google-generative-ai</code>.</p>
+    <div class="callout" data-reveal>
+      <h3>When the gateway refuses everything</h3>
+      <p>Most OpenAI-compatible gateways accept a key and still reject a request field. Correct it per route or per model: <code>compat.maxTokensField: max_tokens</code> for a server that only knows <code>max_tokens</code>, and <code>compat.supportsDeveloperRole: false</code> on a Responses route. Each switch states a claim about your endpoint rather than checking it.</p>
+    </div>
+  </section>
+
+  <section class="sec pad" id="models">
+    <h2 class="h2" data-reveal>Models and context.</h2>
+    <p class="lead" data-reveal>A route may list its models by hand, or fetch what the endpoint serves. In <strong>Settings, Models</strong>, <strong>Fetch available models</strong> asks the endpoint which models it has and opens a searchable picker.</p>
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3">Context and output limits</h3>
+        <p>Per model you set the id, display name, context window, max output tokens and input types. A model that accepts images gets <code>input: [text, image]</code>; the rest defaults to text.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">Reasoning effort</h3>
+        <p>A model that declares reasoning levels gets an <strong>Effort</strong> menu in the picker. Add or remove levels and name the value sent on the wire for each; <code>off</code> appears only for a model that can turn thinking off.</p>
+      </div>
+    </div>
+    <p style="margin-top:1em" data-reveal>The <a href="https://github.com/izynu/Moarvex/blob/main/docs/user/guide/providers.md">model configuration guide</a> owns the full field list and the compatibility table.</p>
+  </section>
+
+  <section class="sec pad">
+    <h2 class="h2" data-reveal>Which routes need a model id.</h2>
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3 ok">Resolved from the catalog</h3>
+        <ul class="check">
+          <li><strong>NVIDIA</strong>: its key is enough.</li>
+          <li><strong>Groq</strong>: its key is enough.</li>
+          <li><strong>OpenRouter</strong>: its key is enough.</li>
+        </ul>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3 no">Add at least one model id</h3>
+        <ul class="cross">
+          <li><strong>Numes</strong>, <strong>Coarena</strong>, <strong>TokenHarbor</strong>, <strong>Kenari</strong>, <strong>Crowllm</strong>, <strong>Logfare</strong>.</li>
+          <li>A key alone leaves these dormant, because the installed catalog does not describe them.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in pad">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M7 24V10l9 9 9-9v14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="word">Moarvex</span>
+        </a>
+        <p>An agent harness where everything is a plugin. MIT licensed, and not affiliated with DeepSeek.</p>
+      </div>
+      <div>
+        <h2>Install</h2>
+        <ul>
+          <li><a href="install.html">Overview</a></li>
+          <li><a href="install-requirements.html">1. Requirements</a></li>
+          <li><a href="install-download.html">2. Download</a></li>
+          <li><a href="install-cli.html">3. CLI</a></li>
+          <li><a href="install-verify.html">4. Verify</a></li>
+          <li><a href="install-providers.html">5. Providers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="docs.html">Documentation</a></li>
+          <li><a href="providers.html">Providers</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>Download for Windows</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/releases">All releases</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="https://github.com/izynu/Moarvex">Source</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/discussions">Discussions</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/blob/main/SAFETY.md">Safety notice</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/blob/main/LICENSE">MIT License</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Developer preview 0.2.3-alpha.4</span>
+      <span><a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="contact.html">Contact</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install step 5: add a key, pick a model</title>
+<meta name="description" content="Add a provider key in Settings, Models or through the environment, then choose a model for one of the nine shipped routes.">
+<meta name="theme-color" content="#131215">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr" data-hdr>
+  <div class="hdr-in pad">
+    <a class="brand" href="index.html">
+      <svg class="mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path class="mark-path" d="M7 24V10l9 9 9-9v14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="word">Moarvex</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="install.html" aria-current="page">Install</a>
+      <a href="docs.html">Docs</a>
+      <a href="providers.html">Providers</a>
+    </nav>
+    <a class="dl" href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>
+      <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8"/><path d="M4.5 7 8 10.5 11.5 7"/><path d="M2.5 13.5h11"/></svg>
+      <span>Download<span class="dl-sub">for Windows</span></span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="stepbar pad">
+    <span class="step-count">Step 5 of 5</span>
+    <div class="progress" role="img" aria-label="Step 5 of 5: 100 percent"><span style="--p:100%"></span></div>
+    <ol class="rail">
+      <li><a href="install-requirements.html"><span class="n">1</span><span class="lbl">Requirements</span></a></li>
+      <li><a href="install-download.html"><span class="n">2</span><span class="lbl">Download</span></a></li>
+      <li><a href="install-cli.html"><span class="n">3</span><span class="lbl">CLI</span></a></li>
+      <li><a href="install-verify.html"><span class="n">4</span><span class="lbl">Verify</span></a></li>
+      <li><a href="install-providers.html" aria-current="step"><span class="n">5</span><span class="lbl">Providers</span></a></li>
+    </ol>
+  </div>
+
+  <section class="page-head pad">
+    <p class="eyebrow" data-reveal>Step 5</p>
+    <h1 data-reveal>Add a key, pick a model.</h1>
+    <p class="intro" data-reveal>
+      Nine provider routes ship in the base bundle and stay dormant until they can
+      serve. A route with no key registers nothing; a route with no resolvable model
+      registers nothing either. Add one key, choose one model, and the first request
+      can go out.
+    </p>
+  </section>
+
+  <section class="sec sec--flush pad">
+    <h2 class="h2" data-reveal>Where the key goes.</h2>
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3">In the browser</h3>
+        <ol>
+          <li>Start the interface with <code>moa web</code>.</li>
+          <li>Open <strong>Settings, Models</strong>.</li>
+          <li>Choose <strong>Add model provider</strong> and pick a shipped provider.</li>
+          <li>Enter the key and save.</li>
+        </ol>
+        <p style="margin-top:0.8em">The key is written to <code>$MOARVEX_HOME/.credentials.yaml</code> with mode 0600 inside a 0700 directory; the settings file keeps only a reference. Saved keys are write-only in the page.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">In the environment</h3>
+        <p>Set the variable the route names, then start <code>moa</code> from that shell:</p>
+        <pre><code>export GROQ_API_KEY=...
+moa web</code></pre>
+        <p>A key from the environment is read per request and never written to disk. The home patch the installer created lists all nine variable names as comments.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pad">
+    <h2 class="h2" data-reveal>The nine routes and their keys.</h2>
+    <div class="table-frame" data-reveal>
+      <table>
+        <thead><tr><th>Route</th><th>Protocol</th><th>Key variable</th><th>Models</th></tr></thead>
+        <tbody>
+          <tr><td>Numes</td><td><code>openai-completions</code></td><td><code>NUMES_API_KEY</code></td><td>Declare <code>models</code></td></tr>
+          <tr><td>NVIDIA</td><td><code>openai-completions</code></td><td><code>NVIDIA_API_KEY</code></td><td>From the catalog</td></tr>
+          <tr><td>Groq</td><td><code>openai-completions</code></td><td><code>GROQ_API_KEY</code></td><td>From the catalog</td></tr>
+          <tr><td>Coarena</td><td><code>anthropic-messages</code></td><td><code>COARENA_API_KEY</code></td><td>Declare <code>models</code></td></tr>
+          <tr><td>TokenHarbor</td><td><code>anthropic-messages</code></td><td><code>TOKENHARBOR_API_KEY</code></td><td>Declare <code>models</code></td></tr>
+          <tr><td>OpenRouter</td><td><code>anthropic-messages</code></td><td><code>OPENROUTER_API_KEY</code></td><td>From the catalog</td></tr>
+          <tr><td>Kenari</td><td><code>anthropic-messages</code></td><td><code>KENARI_API_KEY</code></td><td>Declare <code>models</code></td></tr>
+          <tr><td>Crowllm</td><td><code>anthropic-messages</code></td><td><code>CROWLLM_API_KEY</code></td><td>Declare <code>models</code></td></tr>
+          <tr><td>Logfare</td><td><code>anthropic-messages</code></td><td><code>LOGFARE_API_KEY</code></td><td>Declare <code>models</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:1em" data-reveal>These rows live in <code>packages/bundle/base/providers.cordis.patch.yml</code> and merge into the base bundle's <code>llm-pi-ai</code> row. The built-in <code>deepseek-official</code> route is separate and unchanged; the nine above are the additional routes. The <a href="providers.html">Providers page</a> covers base URLs, custom endpoints and model limits.</p>
+  </section>
+
+  <section class="sec pad">
+    <h2 class="h2" data-reveal>Pick the model.</h2>
+    <div class="cols cols-3" data-stagger>
+      <div class="card" data-reveal>
+        <span class="num">1</span>
+        <h3 class="h3">Open the picker</h3>
+        <p>With the key saved, the route appears in the model picker. A route with no models yet shows none.</p>
+      </div>
+      <div class="card" data-reveal>
+        <span class="num">2</span>
+        <h3 class="h3">Fetch or type</h3>
+        <p><strong>Fetch available models</strong> asks the endpoint what it serves and opens a searchable list. For an endpoint with no listing, type the model id by hand.</p>
+      </div>
+      <div class="card" data-reveal>
+        <span class="num">3</span>
+        <h3 class="h3">Send a request</h3>
+        <p>Model changes apply on the next request, with no restart. A message in a new session is the first thing the route serves.</p>
+      </div>
+    </div>
+    <div class="callout" data-reveal>
+      <h3>The six hand-declared routes need a model id</h3>
+      <p>The installed catalog does not describe Numes, Coarena, TokenHarbor, Kenari, Crowllm or Logfare. A key alone leaves such a route dormant. Add at least one model id under <strong>Settings, Models</strong> before you use it. NVIDIA, Groq and OpenRouter resolve their model lists from the catalog, so their key is enough.</p>
+    </div>
+  </section>
+
+  <section class="sec pad">
+    <h2 class="h2" data-reveal>Two errors that mean the key is not there yet.</h2>
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3"><code>MISSING_CREDENTIAL</code></h3>
+        <p>No key resolved for the route. Store it in the Models page, or export the variable the route names and start <code>moa</code> from that shell.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3"><code>UNKNOWN_MODEL</code></h3>        <p>The selected model is not configured. Pick one that is, or add the model id to your custom provider and try again.</p>
+      </div>
+    </div>
+    <div class="actions" style="margin-top:1.6em" data-reveal>
+      <a class="btn" href="docs.html#troubleshooting">Read the troubleshooting list</a>
+      <a class="btn btn--ghost" href="providers.html">Compare the providers</a>
+    </div>
+  </section>
+
+  <nav class="pager pad" aria-label="Step navigation">
+    <a href="install-verify.html">
+      <span class="dir">Previous</span>
+      <span class="to">4. Verify it worked</span>
+    </a>
+    <a class="next" href="docs.html">
+      <span class="dir">Next</span>
+      <span class="to">Read the documentation</span>
+    </a>
+  </nav>
+</main>
+
+<footer class="foot">
+  <div class="foot-in pad">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M7 24V10l9 9 9-9v14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="word">Moarvex</span>
+        </a>
+        <p>An agent harness where everything is a plugin. MIT licensed, and not affiliated with DeepSeek.</p>
+      </div>
+      <div>
+        <h2>Install</h2>
+        <ul>
+          <li><a href="install.html">Overview</a></li>
+          <li><a href="install-requirements.html">1. Requirements</a></li>
+          <li><a href="install-download.html">2. Download</a></li>
+          <li><a href="install-cli.html">3. CLI</a></li>
+          <li><a href="install-verify.html">4. Verify</a></li>
+          <li><a href="install-providers.html">5. Providers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="docs.html">Documentation</a></li>
+          <li><a href="providers.html">Providers</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>Download for Windows</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/releases">All releases</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="https://github.com/izynu/Moarvex">Source</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/discussions">Discussions</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/blob/main/SAFETY.md">Safety notice</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/blob/main/LICENSE">MIT License</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Developer preview 0.2.3-alpha.4</span>
+      <span><a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="contact.html">Contact</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

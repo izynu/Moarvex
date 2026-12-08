@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy</title>
+<meta name="description" content="What the Moarvex website and the Moarvex software store, what leaves your machine, and the controls you have.">
+<meta name="theme-color" content="#131215">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr" data-hdr>
+  <div class="hdr-in pad">
+    <a class="brand" href="index.html">
+      <svg class="mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path class="mark-path" d="M7 24V10l9 9 9-9v14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="word">Moarvex</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="install.html">Install</a>
+      <a href="docs.html">Docs</a>
+      <a href="providers.html">Providers</a>
+    </nav>
+    <a class="dl" href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>
+      <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8"/><path d="M4.5 7 8 10.5 11.5 7"/><path d="M2.5 13.5h11"/></svg>
+      <span>Download<span class="dl-sub">for Windows</span></span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head pad">
+    <p class="eyebrow" data-reveal>Privacy</p>
+    <h1 data-reveal>Privacy policy.</h1>
+    <p class="intro" data-reveal>
+      Last updated 7 December 2026. This policy covers the Moarvex website and the
+      Moarvex software you run on your own machine. It describes what the software
+      stores, what it sends, and the controls you have.
+    </p>
+  </section>
+
+  <section class="sec sec--flush pad">
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h2 class="h3">This website</h2>
+        <p>The site is a set of static files. It sets no cookies, runs no analytics, embeds no trackers, and loads no third-party scripts, fonts or images. There is no contact form and no account.</p>
+        <p>Your browser requests each page and asset directly from the host that serves the site. That host may keep standard access logs, such as IP address, time, requested path and user agent, under its own policy. Those logs are outside this project's control and this project does not read them.</p>
+        <p>The pages link to external sites, including GitHub and the model providers. Once you follow a link, the destination site's own privacy policy applies.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h2 class="h3">The software runs on your machine</h2>
+        <p>Moarvex is a local application. You start it, it serves a browser interface on loopback, and it stops when you stop the process. It has no hosted backend of its own and no account system. It sends data only to the model provider you configure, and to the optional endpoints described below.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pad">
+    <h2 class="h2" data-reveal>What it stores locally.</h2>
+    <p class="lead" data-reveal>Everything the harness stores lives under its home directory, <code>~/.moarvex</code> unless you set <code>MOARVEX_HOME</code>.</p>
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3">Sessions</h3>
+        <p>The message history and tool output of each session, under <code>sessions/</code>. These can include file contents and command output from the workspace you pointed it at.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">Profiles and configuration</h3>
+        <p>Your bundle lists and patch files under <code>profiles/</code>, and the home patch at <code>cordis.patch.yml</code>.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">Credentials</h3>
+        <p>Provider API keys you save in the web interface, in <code>.credentials.yaml</code>, created with mode 0600 inside a 0700 directory. A key supplied through an environment variable is read per request and never written to disk.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">Skills, caches and logs</h3>
+        <p>Skill files, attachment and runtime caches, and diagnostics.</p>
+      </div>
+    </div>
+    <p style="margin-top:1.2em" data-reveal>Nothing in this list is uploaded to the maintainers. You can delete any of it at any time; deleting the home directory resets the installation.</p>
+  </section>
+
+  <section class="sec pad">
+    <h2 class="h2" data-reveal>What leaves your machine, and when.</h2>
+    <p class="lead" data-reveal>Data leaves your machine in these situations, and only these.</p>
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3">Model requests</h3>
+        <p>To answer a prompt, the harness sends your messages, the relevant file contents, tool results and the conversation history to the model provider you configured, through that provider's API. The provider's own terms and privacy policy govern what it does with them. Which provider receives the data is your choice: the nine built-in routes and any custom route you add are documented on the <a href="providers.html">Providers</a> page.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">Model discovery</h3>
+        <p>When you ask it to fetch available models, the harness calls the configured provider's model listing endpoint.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">Session log for the official DeepSeek API</h3>
+        <p>When a request goes to the official DeepSeek API, the shipped profiles append a session-log field to that same request by default. It is part of the request you already send to DeepSeek, not a separate upload, and it stops at <code>enabled: false</code> or when the web switch <strong>Settings, General, Data management, Upload session log when using the official model API</strong> is off. Requests to any other host do not carry it.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">Plugin installation</h3>
+        <p>When you add a plugin, pnpm contacts its package registry to download it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pad">
+    <h2 class="h2" data-reveal>Telemetry.</h2>
+    <div class="callout" data-reveal>
+      <p>The default telemetry mode is <code>FEEDBACK_ONLY</code>. In this mode the harness releases a prefix of the session log to the telemetry collector only after you explicitly submit feedback, such as a rating or a written comment. Ordinary activity, including normal prompts and tool use, never triggers a capture. The collector endpoint is <code>https://moa-otel-collector.deepseeksvc.com/v1/logs</code>, overridable with <code>MOARVEX_TELEMETRY_OTLP_URL</code>.</p>
+    </div>
+    <div class="cols cols-2" data-stagger style="margin-top:1.2em">
+      <div class="card" data-reveal>
+        <h3 class="h3">The anonymous identifier</h3>
+        <p>Telemetry exports carry a randomly generated anonymous identifier stored at <code>$MOARVEX_HOME/.anonymous-user-id</code>. It is not derived from your account, your machine or your keys, and deleting that file resets it.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">Opting out</h3>
+        <p>To opt out of all telemetry export, set <code>MOARVEX_TELEMETRY_DISABLED</code> to any non-empty value, including <code>0</code> or <code>false</code>, or set <code>MOARVEX_TELEMETRY_MODE=DISABLED</code>. Both are documented on the <a href="docs.html#configuration">Docs</a> page.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pad">
+    <h2 class="h2" data-reveal>Your keys and the web interface.</h2>
+    <div class="cols cols-2" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3">Your API keys</h3>
+        <p>Provider keys are yours. They authenticate your requests to the provider you chose. A key saved through the web interface is stored only on your machine and is write-only in the page; a key supplied through an environment variable is read per request and is never written to disk. The harness does not send your keys to the maintainers and does not resell provider access.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">The web interface</h3>
+        <p>The interface binds to loopback by default and prints a URL carrying a fresh process token. The browser exchanges that token for a signed cookie at <code>/</code>, then redirects to the same directory without it. If you expose the interface through a reverse proxy, you own the TLS and access controls on that external leg. The <a href="https://github.com/izynu/Moarvex/blob/main/docs/user/guide/public-deployments.md">deployment guide</a> covers what a proxy must do.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pad">
+    <h2 class="h2" data-reveal>Children, changes and contact.</h2>
+    <div class="cols cols-3" data-stagger>
+      <div class="card" data-reveal>
+        <h3 class="h3">Children</h3>
+        <p>The software is a developer tool and is not directed at children. It is not intended for use by anyone below the age at which they can consent to data processing in their jurisdiction.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">Changes</h3>
+        <p>This policy may change as the software changes. The current version is always on this page, with the date at the top. A change that affects what leaves your machine is described in the release notes.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="h3">Contact</h3>
+        <p>Questions about this policy can go to the project's <a href="https://github.com/izynu/Moarvex/discussions">GitHub Discussions</a>. See the <a href="contact.html">contact page</a> for other channels.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in pad">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M7 24V10l9 9 9-9v14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="word">Moarvex</span>
+        </a>
+        <p>An agent harness where everything is a plugin. MIT licensed, and not affiliated with DeepSeek.</p>
+      </div>
+      <div>
+        <h2>Install</h2>
+        <ul>
+          <li><a href="install.html">Overview</a></li>
+          <li><a href="install-requirements.html">1. Requirements</a></li>
+          <li><a href="install-download.html">2. Download</a></li>
+          <li><a href="install-cli.html">3. CLI</a></li>
+          <li><a href="install-verify.html">4. Verify</a></li>
+          <li><a href="install-providers.html">5. Providers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="docs.html">Documentation</a></li>
+          <li><a href="providers.html">Providers</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe" download>Download for Windows</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/releases">All releases</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="https://github.com/izynu/Moarvex">Source</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/discussions">Discussions</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/blob/main/SAFETY.md">Safety notice</a></li>
+          <li><a href="https://github.com/izynu/Moarvex/blob/main/LICENSE">MIT License</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Developer preview 0.2.3-alpha.4</span>
+      <span><a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="contact.html">Contact</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
