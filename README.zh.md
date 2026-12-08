@@ -67,7 +67,7 @@ cd Moarvex
 
 桌面应用在原生窗口中运行同一个工作区，并自带运行时，因此机器上不需要 Node.js 或 pnpm。Windows x64 版本以 `.exe` 安装程序发布：
 
-[下载适用于 Windows 的 Moarvex（x64）](https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe)
+[下载适用于 Windows 的 Moarvex（x64）](https://github.com/izynu/Moarvex/releases/download/moa-latest/Moarvex-Setup-x64.exe)
 
 运行安装程序，然后从开始菜单打开 **Moarvex**。安装程序会把 `moa` 命令注册到当前用户的 `PATH`，之后新打开的终端即可运行它。安装后的用户数据位于 `%USERPROFILE%\.moarvex`，设置了 `%MOARVEX_HOME%` 时使用该值；卸载不会删除这些数据。
 

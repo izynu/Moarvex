@@ -102,6 +102,12 @@ jobs:
       - name: Verify the assets
         run: node scripts/verify-release-assets.mjs release
 
+      - name: Keep the assets for the alias release
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-assets
+          path: release
+
       - name: Publish
         uses: softprops/action-gh-release@v2
         with:
@@ -123,3 +129,31 @@ jobs:
 
             Moarvex is a derivative of DeepSeek Harness under the MIT license and is
             not affiliated with or endorsed by DeepSeek.
+
+  # A prerelease is never "latest", so the site's download link cannot use the
+  # latest alias. This second release carries the same artifact under a fixed
+  # tag, so one URL stays valid across versions.
+  stable-alias:
+    needs: windows
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch the assets
+        uses: actions/download-artifact@v4
+        with:
+          name: release-assets
+          path: release
+
+      - name: Publish the fixed download tag
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: moa-latest
+          name: Latest Windows installer
+          prerelease: false
+          make_latest: true
+          body: |
+            The current Windows installer, published under a fixed tag so the
+            download link on the site and in the README never changes.
+
+            See the versioned release for release notes and the checksum.
+          files: |
+            release/Moarvex-Setup-x64.exe

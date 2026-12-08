@@ -63,7 +63,7 @@ This channel runs `npm install --prefix ~/.local/lib/moarvex @moarvex/moa@latest
 
 The Desktop application runs the same workspace in a native window, with a bundled runtime, so it does not need Node.js or pnpm on the machine. The Windows x64 build is published as an `.exe` installer:
 
-[Download Moarvex for Windows (x64)](https://github.com/izynu/Moarvex/releases/latest/download/Moarvex-Setup-x64.exe)
+[Download Moarvex for Windows (x64)](https://github.com/izynu/Moarvex/releases/download/moa-latest/Moarvex-Setup-x64.exe)
 
 Run the installer, then open **Moarvex** from the Start menu. The installer registers the `moa` command in the current user's `PATH`, and the next terminal you open can run it. Installed user data lives under `%USERPROFILE%\.moarvex`, or `%MOARVEX_HOME%` when set, and an uninstall never removes it.
 
