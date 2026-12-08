@@ -67,9 +67,15 @@ jobs:
         run: |
           $out = 'release'
           New-Item -ItemType Directory -Force -Path $out | Out-Null
-          $exe = Get-ChildItem -Recurse -Filter 'Moarvex-Setup-x64*.exe' |
+          $exe = Get-ChildItem -Recurse -Include 'Moarvex-Setup-x64*.exe' |
             Where-Object { $_.FullName -notmatch 'node_modules' } | Select-Object -First 1
-          if (-not $exe) { throw 'no installer was produced' }
+          if (-not $exe) {
+            Get-ChildItem -Recurse -Filter '*.exe' |
+              Where-Object { $_.FullName -notmatch 'node_modules' } | Select-Object FullName
+            throw 'no installer was produced'
+          }
+          # The download link is fixed, so the published name drops the build-mode
+          # suffix the packager adds to an unsigned artifact.
           Copy-Item $exe.FullName (Join-Path $out 'Moarvex-Setup-x64.exe')
           # An unsigned build publishes no feed; when a channel feed exists it is
           # named <channel>.yml, and the updater reads that name.
