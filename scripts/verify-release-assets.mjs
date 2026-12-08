@@ -46,18 +46,21 @@ if (sums !== undefined && installer !== undefined) {
   }
 }
 
-const feed = require('latest.yml')
-if (feed !== undefined) {
+const feedName = readdirSync(directory).find(name => /^(stable|develop|nightly)\.yml$/u.test(name))
+if (feedName !== undefined) {
+  const feed = require(feedName)
   const version = /^version:\s*(\S+)\s*$/mu.exec(feed.toString('utf8'))
   const path = /^path:\s*(\S+)\s*$/mu.exec(feed.toString('utf8'))
-  if (version === null) problems.push('latest.yml has no version')
-  if (path === null) problems.push('latest.yml has no path')
+  if (version === null) problems.push(`${feedName} has no version`)
+  if (path === null) problems.push(`${feedName} has no path`)
   if (path !== null && path[1] !== 'Moarvex-Setup-x64.exe') {
-    problems.push(`latest.yml points at ${path[1]}, not Moarvex-Setup-x64.exe`)
+    problems.push(`${feedName} points at ${path[1]}, not Moarvex-Setup-x64.exe`)
   }
 }
 
-const unexpected = readdirSync(directory).filter(name => !['Moarvex-Setup-x64.exe', 'SHA256SUMS', 'latest.yml', 'Moarvex-Setup-x64.exe.blockmap'].includes(name))
+const allowed = ['Moarvex-Setup-x64.exe', 'SHA256SUMS', 'stable.yml', 'develop.yml', 'nightly.yml',
+  'Moarvex-Setup-x64.exe.blockmap']
+const unexpected = readdirSync(directory).filter(name => !allowed.includes(name))
 if (unexpected.length > 0) problems.push(`unexpected files: ${unexpected.join(', ')}`)
 
 if (problems.length > 0) {

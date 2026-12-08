@@ -71,9 +71,11 @@ jobs:
             Where-Object { $_.FullName -notmatch 'node_modules' } | Select-Object -First 1
           if (-not $exe) { throw 'no installer was produced' }
           Copy-Item $exe.FullName (Join-Path $out 'Moarvex-Setup-x64.exe')
-          $feed = Get-ChildItem -Recurse -Filter 'latest.yml' |
+          # An unsigned build publishes no feed; when a channel feed exists it is
+          # named <channel>.yml, and the updater reads that name.
+          $feed = Get-ChildItem -Recurse -Include 'stable.yml', 'develop.yml', 'nightly.yml' |
             Where-Object { $_.FullName -notmatch 'node_modules' } | Select-Object -First 1
-          if ($feed) { Copy-Item $feed.FullName (Join-Path $out 'latest.yml') }
+          if ($feed) { Copy-Item $feed.FullName (Join-Path $out $feed.Name) }
           Get-FileHash (Join-Path $out 'Moarvex-Setup-x64.exe') -Algorithm SHA256 |
             ForEach-Object { "$($_.Hash.ToLower())  Moarvex-Setup-x64.exe" } |
             Set-Content (Join-Path $out 'SHA256SUMS')
@@ -91,7 +93,7 @@ jobs:
           prerelease: ${{ contains(github.ref_name, 'alpha') || contains(github.ref_name, 'rc') || contains(github.event.inputs.version, 'alpha') }}
           files: |
             release/Moarvex-Setup-x64.exe
-            release/latest.yml
+            release/*.yml
             release/SHA256SUMS
           body: |
             Moarvex ${{ github.event.inputs.version || github.ref_name }}
