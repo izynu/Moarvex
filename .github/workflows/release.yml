@@ -65,21 +65,33 @@ jobs:
       - name: Collect the release files
         shell: pwsh
         run: |
+          # Derive the artifact from the packager's own output rather than a
+          # guessed name: the file carries a version and a build-mode suffix, and
+          # both have changed once already.
           $out = 'release'
           New-Item -ItemType Directory -Force -Path $out | Out-Null
-          $exe = Get-ChildItem -Recurse -Include 'Moarvex-Setup-x64*.exe' |
-            Where-Object { $_.FullName -notmatch 'node_modules' } | Select-Object -First 1
-          if (-not $exe) {
-            Get-ChildItem -Recurse -Filter '*.exe' |
-              Where-Object { $_.FullName -notmatch 'node_modules' } | Select-Object FullName
-            throw 'no installer was produced'
+          $root = 'apps/desktop/.desktop-build'
+          # win-unpacked/Moarvex.exe is the application itself. The installer is
+          # a much larger PE written directly into the artifacts directory, so it
+          # is selected by shape rather than by timestamp and then checked to be
+          # an NSIS archive before anything is published.
+          $isInstaller = {
+            param($File)
+            if ($File.DirectoryName -match 'win-unpacked') { return $false }
+            if ($File.Length -lt 100MB) { return $false }
+            $bytes = [IO.File]::ReadAllBytes($File.FullName)
+            $text = [Text.Encoding]::ASCII.GetString($bytes)
+            return $bytes[0] -eq 0x4D -and $bytes[1] -eq 0x5A -and $text.Contains('Nullsoft')
           }
-          # The download link is fixed, so the published name drops the build-mode
-          # suffix the packager adds to an unsigned artifact.
+          $candidates = @(Get-ChildItem $root -Recurse -Filter '*.exe' -ErrorAction SilentlyContinue |
+            Where-Object { $_.FullName -notmatch 'node_modules' -and $_.Name -match 'moarvex|Moarvex' })
+          Write-Output "candidates: $($candidates.Count)"
+          $candidates | ForEach-Object { Write-Output "  $($_.Name)  $([math]::Round($_.Length/1MB,1)) MB" }
+          $exe = $candidates | Where-Object { & $isInstaller $_ } | Select-Object -First 1
+          if (-not $exe) { throw "no NSIS installer among $($candidates.Count) candidates" }
+          Write-Output "installer: $($exe.Name)"
           Copy-Item $exe.FullName (Join-Path $out 'Moarvex-Setup-x64.exe')
-          # An unsigned build publishes no feed; when a channel feed exists it is
-          # named <channel>.yml, and the updater reads that name.
-          $feed = Get-ChildItem -Recurse -Include 'stable.yml', 'develop.yml', 'nightly.yml' |
+          $feed = Get-ChildItem $root -Recurse -Include 'stable.yml', 'develop.yml', 'nightly.yml' -ErrorAction SilentlyContinue |
             Where-Object { $_.FullName -notmatch 'node_modules' } | Select-Object -First 1
           if ($feed) { Copy-Item $feed.FullName (Join-Path $out $feed.Name) }
           Get-FileHash (Join-Path $out 'Moarvex-Setup-x64.exe') -Algorithm SHA256 |
