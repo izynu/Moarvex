@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/util/plugin-market-index/README.md
+/:
+  en: acdb1ff34a46cc51
+  zh: 02a3692a41d3eb29
+/moa-plugin-market-index:
+  en: 50d5a85b76f88c45
+  zh: 19922c4e17d1c11b
+/moa-plugin-market-index/summary:
+  en: 502bacb31aec4772
+  zh: 27ce022dd975082d
+/moa-plugin-market-index/table-of-contents:
+  en: cd2a60a905c978d6
+  zh: cc71d387d0cbd442
+/moa-plugin-market-index/use-this-package:
+  en: 805309629581926d
+  zh: 4c76d8e94585e8f0
+/moa-plugin-market-index/api:
+  en: 2ad54d6b55c9dacf
+  zh: 818ce06e52f97e67
+/moa-plugin-market-index/model-experience:
+  en: acf97e1ec4399f4e
+  zh: a688934088c7c14d
+/moa-plugin-market-index/model-experience/kv-cache-effect:
+  en: a7a5484352ac021c
+  zh: fe00da8797e85e06
+/moa-plugin-market-index/known-limitations-and-deferred-work:
+  en: 44a890f7c8b9123d
+  zh: 782f016345b0035c
+/moa-plugin-market-index/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

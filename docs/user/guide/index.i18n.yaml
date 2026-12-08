@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for index.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/user/guide/index.md
+/get-started-with-moarvex:
+  en: 4c231ec6cf21ca82
+  zh: 66d5ec5c9e599bc3
+/get-started-with-moarvex/install:
+  en: 170bd5b573b5d5d7
+  zh: 2ebb32abcc36d2ee
+/get-started-with-moarvex/start-the-web-ui:
+  en: ebaa23f0bb45e6a0
+  zh: b8e75e73a7a3dbf2
+/get-started-with-moarvex/configure-a-model:
+  en: 3d22e0499b91b093
+  zh: 5baec5c3049e9147
+/get-started-with-moarvex/choose-a-workspace:
+  en: 359a831c95cf856a
+  zh: 09689caab1562ce6
+/get-started-with-moarvex/run-a-task:
+  en: e1cb5a05bf6e109d
+  zh: 8b181b0fecbc0517
+/get-started-with-moarvex/continue:
+  en: 28db7b3e51a97e5a
+  zh: dbb32b2ffc068102

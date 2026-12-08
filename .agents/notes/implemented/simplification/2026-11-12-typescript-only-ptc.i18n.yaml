@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-12-typescript-only-ptc.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/simplification/2026-11-12-typescript-only-ptc.md
+/agent-note-typescript-only-ptc-tool-execution:
+  en: 1b3c6e3c0db6b2da
+  zh: bb2d04704091ce7b
+/agent-note-typescript-only-ptc-tool-execution/problem:
+  en: 388bf7cd25221f5c
+  zh: 67fd11e0db13b0d9
+/agent-note-typescript-only-ptc-tool-execution/decision:
+  en: e714c1ee419b45d6
+  zh: 432878cf36ee3c0c
+/agent-note-typescript-only-ptc-tool-execution/alternatives-considered:
+  en: ca76cf68b304f98e
+  zh: 45b7dfbd7a05b3de
+/agent-note-typescript-only-ptc-tool-execution/consequences:
+  en: 5853bd487657efaf
+  zh: 5cb1c4786f4790c8

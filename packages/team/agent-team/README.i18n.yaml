@@ -1,0 +1,97 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/team/agent-team/README.md
+/:
+  en: bbaec84fc235ea72
+  zh: 27cf5497047053b7
+/moarvex-agent-team:
+  en: 9813300c58cdb736
+  zh: 38fb0bd60cb1bd8a
+/moarvex-agent-team/summary:
+  en: 3d2971ebbd37f90d
+  zh: 030763da458dfc76
+/moarvex-agent-team/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-agent-team/use-this-package:
+  en: d0743aad7b83bbc6
+  zh: 16034d063fb58699
+/moarvex-agent-team/use-this-package/when-to-choose-it:
+  en: 41e193fafb0b96f9
+  zh: 3265330fe77b3707
+/moarvex-agent-team/use-this-package/smallest-working-setup:
+  en: 914fd3d29a1d4868
+  zh: e8f5ec131cbeaf19
+/moarvex-agent-team/use-this-package/teammates:
+  en: 26e5e5322356eadf
+  zh: 400bcf10902d167a
+/moarvex-agent-team/use-this-package/messages-between-teammates:
+  en: 55235dedfdc54998
+  zh: f0746747507e291e
+/moarvex-agent-team/use-this-package/shared-task-board:
+  en: 750c330b8f30045e
+  zh: 29ba1be47104772d
+/moarvex-agent-team/use-this-package/waiting-and-interruption:
+  en: 86108e793bd48543
+  zh: 0217ed1debdaf881
+/moarvex-agent-team/use-this-package/what-success-and-failure-look-like:
+  en: 36814f2b06dc2359
+  zh: c46af795bc89942f
+/moarvex-agent-team/understand-the-implementation:
+  en: 6a18034f1ccc247a
+  zh: e08b0eb0ccb41ea8
+/moarvex-agent-team/understand-the-implementation/design-philosophy:
+  en: 37ac5612d2ea9b06
+  zh: 05dcc5891400f227
+/moarvex-agent-team/understand-the-implementation/source-map:
+  en: 5831a7143e7a1fa9
+  zh: c828f09ffef9b74f
+/moarvex-agent-team/understand-the-implementation/team-identity-and-membership:
+  en: 6edb88f9d3fde16a
+  zh: 7918022f3e09ef46
+/moarvex-agent-team/understand-the-implementation/task-assignees:
+  en: 7fa01f9974908f37
+  zh: 2181e6180a867e32
+/moarvex-agent-team/understand-the-implementation/messages-and-historical-mailbox:
+  en: d8a199f2e66db836
+  zh: 65578fa4a8766ce6
+/moarvex-agent-team/understand-the-implementation/shared-task-board:
+  en: a3eaccd15b02cc8f
+  zh: c2829d437a1dfe57
+/moarvex-agent-team/understand-the-implementation/durability-model:
+  en: 52804f042abfd766
+  zh: c8dc629df73ede3d
+/moarvex-agent-team/understand-the-implementation/disposal:
+  en: a8baf51f2fcd6d49
+  zh: 357c8db36823fe0e
+/moarvex-agent-team/understand-the-implementation/browser-projection:
+  en: a7e36c37c2fbbd79
+  zh: 2c8f85a7b905530e
+/moarvex-agent-team/further-exploration:
+  en: 168fbf752149183e
+  zh: a5c052cc183be558
+/moarvex-agent-team/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-agent-team/model-experience/task-views-and-errors:
+  en: 8b29cb821f80db40
+  zh: 43e402736a553ce5
+/moarvex-agent-team/model-experience/task-views-and-errors/what-the-model-sees:
+  en: 68ec1e7626594b1c
+  zh: 34bc53de736f3e3b
+/moarvex-agent-team/model-experience/task-views-and-errors/token-effect:
+  en: 9e87d5f5aec04775
+  zh: da4230e3cad15de6
+/moarvex-agent-team/model-experience/task-views-and-errors/kv-cache-effect:
+  en: 2b6842dc044d70ce
+  zh: 9f120fb4eb656f5f
+/moarvex-agent-team/known-limitations-and-deferred-work:
+  en: ee7ee8f5c77955cd
+  zh: 6ff2c042468d375b
+/moarvex-agent-team/known-limitations-and-deferred-work/dev-note:
+  en: 498e4cf9fe5741a7
+  zh: 9d2bab630e655c99
+/moarvex-agent-team/known-limitations-and-deferred-work/dev-note/future-directions:
+  en: 39d7ee66217a58eb
+  zh: 229016fb44c10ce5

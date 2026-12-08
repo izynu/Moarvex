@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-07-26-frozen-agent-note-archive.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/process/2026-07-26-frozen-agent-note-archive.md
+/agent-note-freeze-low-future-value-agent-notes-outside-the-active-corpus:
+  en: 26b57687dc705a76
+  zh: daaa7a3dbd95d0b4
+/agent-note-freeze-low-future-value-agent-notes-outside-the-active-corpus/problem:
+  en: cef0f05fd8dfd6a1
+  zh: 228107eb6c00a91a
+/agent-note-freeze-low-future-value-agent-notes-outside-the-active-corpus/decision:
+  en: a23d5c0db2ba7568
+  zh: 05e5811a42c27286
+/agent-note-freeze-low-future-value-agent-notes-outside-the-active-corpus/alternatives-considered:
+  en: 7637deef67f3ec14
+  zh: 7f43606e487fab67
+/agent-note-freeze-low-future-value-agent-notes-outside-the-active-corpus/consequences:
+  en: 679af41e64d0dd15
+  zh: ebbead84f8b8e1df

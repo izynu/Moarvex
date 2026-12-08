@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-creation-recommendations/README.md
+/:
+  en: 2f8f55fa844646b4
+  zh: 0ce8ade588ff4cac
+/moarvex-client-ui-creation-recommendations:
+  en: 0d4745f50eb80c98
+  zh: d9a046ff76250289
+/moarvex-client-ui-creation-recommendations/summary:
+  en: a8fcbe071c951c04
+  zh: 6ecef794e208c48c
+/moarvex-client-ui-creation-recommendations/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: b00dddf4c88f0a45
+/moarvex-client-ui-creation-recommendations/use-this-package:
+  en: 25439e1db25271df
+  zh: fca5950581a0a793
+/moarvex-client-ui-creation-recommendations/use-this-package/outcomes-and-recovery:
+  en: d52a28ebf52e2613
+  zh: ef57131be7f3d434
+/moarvex-client-ui-creation-recommendations/understand-the-implementation:
+  en: 1a4a2d4a287b7724
+  zh: c284e45b94e601ab
+/moarvex-client-ui-creation-recommendations/further-exploration:
+  en: 314f9bfb2ec91fac
+  zh: 998ec8d315cb2698
+/moarvex-client-ui-creation-recommendations/model-experience:
+  en: 176de8a02931b042
+  zh: b1f1228f011ab056
+/moarvex-client-ui-creation-recommendations/model-experience/kv-cache-effect:
+  en: 6a708541b49367ae
+  zh: 5722b25a6a8e6724
+/moarvex-client-ui-creation-recommendations/known-limitations-and-deferred-work:
+  en: 93594f90162451d5
+  zh: ca27b35469b537be
+/moarvex-client-ui-creation-recommendations/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

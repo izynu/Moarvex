@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-schedule/README.md
+/:
+  en: b4f472194d36189e
+  zh: 9dc81770c98be03b
+/moarvex-client-ui-schedule:
+  en: 4232e3105a9b073d
+  zh: 25fc585b42ffb419
+/moarvex-client-ui-schedule/summary:
+  en: 9a690c99b0562de5
+  zh: 77a7464316afb3ed
+/moarvex-client-ui-schedule/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 405b30feaf48c087
+/moarvex-client-ui-schedule/use-this-package:
+  en: dcae1793d89a2976
+  zh: 9c66f7f4a1120023
+/moarvex-client-ui-schedule/use-this-package/time-zone-data-source:
+  en: 4005b800e930f581
+  zh: ccb9318dad7f7e8f
+/moarvex-client-ui-schedule/understand-the-implementation:
+  en: 9515565318ca152b
+  zh: c008f79c2a6cd0e3
+/moarvex-client-ui-schedule/further-exploration:
+  en: f752ab4332055979
+  zh: e8c25f64a8d0247c
+/moarvex-client-ui-schedule/model-experience:
+  en: b75d2a967fdce99c
+  zh: f1464a27481329f2
+/moarvex-client-ui-schedule/model-experience/kv-cache-effect:
+  en: 52239e5688dfebe1
+  zh: 37343f5dbde010e8
+/moarvex-client-ui-schedule/known-limitations-and-deferred-work:
+  en: 6ee939ce57fcea66
+  zh: 0e99fadf1fb7ac4d
+/moarvex-client-ui-schedule/known-limitations-and-deferred-work/dev-note:
+  en: 18a59ce211e19bbd
+  zh: a4b126f9a4eaca6f

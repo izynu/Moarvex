@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for development.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write python/development.md
+/python-contributor-workflows:
+  en: cad9a26c07307819
+  zh: 78c755df97f143df
+/python-contributor-workflows/build-runtime-artifacts:
+  en: 31e8205510fef522
+  zh: cce4b90b198db157
+/python-contributor-workflows/validate-the-sdk:
+  en: f72700164647b84e
+  zh: 6b1128b615afa081
+/python-contributor-workflows/run-against-node-source:
+  en: 8b3ba5a52772b58b
+  zh: cb4b9cb56fc317bb
+/python-contributor-workflows/build-distributions:
+  en: af9dec6ce0eddb0b
+  zh: 3905c44741cd9ca2
+/python-contributor-workflows/validate-a-release-candidate:
+  en: 626fc715bf33639b
+  zh: 84a54b1a09adb8bf

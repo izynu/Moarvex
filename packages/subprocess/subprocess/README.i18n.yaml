@@ -1,0 +1,73 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/subprocess/subprocess/README.md
+/:
+  en: 04735af7a998f2ae
+  zh: ab6bf3d0f098877a
+/moarvex-subprocess:
+  en: 5878e97cec1f1551
+  zh: 968961c8f356b25e
+/moarvex-subprocess/summary:
+  en: 00f1ee360e59aa2d
+  zh: 208bbd1be3a37afe
+/moarvex-subprocess/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-subprocess/use-this-package:
+  en: a43391b5840a4c58
+  zh: a0a9c3fa577d92c0
+/moarvex-subprocess/use-this-package/mounting-the-service:
+  en: 82be7c63ab95994f
+  zh: 8810e7c489b444df
+/moarvex-subprocess/use-this-package/starting-a-managed-process:
+  en: 891cb74d5d35095c
+  zh: 296cb1890116fb05
+/moarvex-subprocess/use-this-package/choosing-how-output-is-delivered:
+  en: c02fe7246326c164
+  zh: 1d31096e31e1feee
+/moarvex-subprocess/use-this-package/using-a-control-pipe:
+  en: 46a9aea2ef9d5b52
+  zh: 99be5a00e64b75cd
+/moarvex-subprocess/use-this-package/managing-process-lifetime:
+  en: 83d662d278184411
+  zh: 2c4e7fbe76823fa8
+/moarvex-subprocess/use-this-package/running-a-terminal-session:
+  en: e3631497344c2ebd
+  zh: c4ebc7b08f0a316e
+/moarvex-subprocess/use-this-package/environment-every-child-starts-from:
+  en: a9a5473111982cb8
+  zh: 28bde6e57c627c55
+/moarvex-subprocess/use-this-package/what-can-go-wrong:
+  en: 819a0d9b6ac823ab
+  zh: 57be33bc8204dd3e
+/moarvex-subprocess/understand-the-implementation:
+  en: 25cd344c959cfd9e
+  zh: 045880776ab82d1e
+/moarvex-subprocess/understand-the-implementation/design-concept:
+  en: 1a256139ba68e82a
+  zh: 7dc1c49776ff763b
+/moarvex-subprocess/understand-the-implementation/source-map:
+  en: 56d4d95bdda4122c
+  zh: 404c5f16a54a434a
+/moarvex-subprocess/understand-the-implementation/data-model-and-flow:
+  en: 9998dc0a990fbcf1
+  zh: ba179617f60cb9bc
+/moarvex-subprocess/understand-the-implementation/lifecycle-and-invariants:
+  en: a132325eea7cadb4
+  zh: 434cbbc61ff9cd0e
+/moarvex-subprocess/further-exploration:
+  en: 13d034ef5cf9397e
+  zh: 6bf256bc1044f056
+/moarvex-subprocess/model-experience:
+  en: 36d8f1820f81de29
+  zh: da18a4123bdd28b7
+/moarvex-subprocess/model-experience/kv-cache-effect:
+  en: e290ccc9b3c92c08
+  zh: d75d48f485447a74
+/moarvex-subprocess/known-limitations-and-deferred-work:
+  en: 0b1c46aec1ba628d
+  zh: cf2a0db9d0682155
+/moarvex-subprocess/known-limitations-and-deferred-work/dev-note:
+  en: 56709c22873429b5
+  zh: c0e86c62982a3e29

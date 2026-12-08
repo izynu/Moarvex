@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/sandbox-policy-git/README.md
+/:
+  en: 28fcfcf9499fab12
+  zh: b9621d4ef0b12a13
+/moarvex-sandbox-policy-git:
+  en: ed88c8629b64da58
+  zh: 89ef19260cd7422a
+/moarvex-sandbox-policy-git/summary:
+  en: 8d22c66196a8cb3b
+  zh: dcf40834879228ac
+/moarvex-sandbox-policy-git/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-sandbox-policy-git/use-this-package:
+  en: 822d79406fb80942
+  zh: 794eff73d13301bb
+/moarvex-sandbox-policy-git/use-this-package/what-a-session-may-write:
+  en: b3d42ea9a351cb26
+  zh: 5a137445b73bf789
+/moarvex-sandbox-policy-git/use-this-package/when-the-layout-is-read:
+  en: 69aa7d76ed355415
+  zh: c77b13669c840dc6
+/moarvex-sandbox-policy-git/use-this-package/which-directories-qualify:
+  en: c9dfe589dc066b47
+  zh: 8a9fe5081b90ba28
+/moarvex-sandbox-policy-git/use-this-package/failures:
+  en: fa7b83cb44207716
+  zh: f8b2b2a676e15299
+/moarvex-sandbox-policy-git/understand-the-implementation:
+  en: fcf6a55afe32152c
+  zh: 4be8ecec4c620ccc
+/moarvex-sandbox-policy-git/further-exploration:
+  en: 88064698c954981f
+  zh: 7afef71179c8a787
+/moarvex-sandbox-policy-git/model-experience:
+  en: a353cf13db40037b
+  zh: e908fd15f52fd391
+/moarvex-sandbox-policy-git/model-experience/kv-cache-effect:
+  en: 39668a8c6491389c
+  zh: 549fe3d9d619a98d
+/moarvex-sandbox-policy-git/known-limitations-and-deferred-work:
+  en: dbac27d254a8ffb2
+  zh: cac21cb408f865cf
+/moarvex-sandbox-policy-git/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

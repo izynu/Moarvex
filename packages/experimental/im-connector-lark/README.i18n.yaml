@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/im-connector-lark/README.md
+/:
+  en: 801adc81cbe0b71f
+  zh: 10c8d6b75bacd2a3
+/moarvex-im-connector-lark:
+  en: 75761bccdd753154
+  zh: 9e5156e66b24205b
+/moarvex-im-connector-lark/summary:
+  en: 8e20a4659453c892
+  zh: 408847d3ee85df84
+/moarvex-im-connector-lark/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 4ebceb2533647b32
+/moarvex-im-connector-lark/use-this-package:
+  en: 6a71edec5779fbc6
+  zh: 7699faa76f35ff4f
+/moarvex-im-connector-lark/use-this-package/bot-options:
+  en: 41c458075aa8b865
+  zh: 96a4564d3bebab25
+/moarvex-im-connector-lark/use-this-package/create-a-bot-by-scanning:
+  en: e8b907cf46402602
+  zh: 723c97c17dd92d47
+/moarvex-im-connector-lark/use-this-package/check-readiness:
+  en: 21a4c9d6e4d9a353
+  zh: 6d4701ef5eabb861
+/moarvex-im-connector-lark/understand-the-implementation:
+  en: 64027bc28e823f81
+  zh: 56127732fa4640d8
+/moarvex-im-connector-lark/understand-the-implementation/source-map:
+  en: d36e221d469c93f8
+  zh: 48bd6ea1d9c20713
+/moarvex-im-connector-lark/further-exploration:
+  en: 8aa9e9f936581979
+  zh: 382a15d704f92d76
+/moarvex-im-connector-lark/model-experience:
+  en: 73ea6847b2aede7a
+  zh: ee55f74cab5653cc
+/moarvex-im-connector-lark/model-experience/kv-cache-effect:
+  en: 0e8d5f4fc700adf7
+  zh: eac378a95d0187db
+/moarvex-im-connector-lark/known-limitations-and-deferred-work:
+  en: 524d27432fc8b830
+  zh: 1d9ad12dc872b6ba
+/moarvex-im-connector-lark/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 4f9f026b33f03db6

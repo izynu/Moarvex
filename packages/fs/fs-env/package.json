@@ -1,0 +1,48 @@
+{
+  "name": "@moarvex/fs-env",
+  "description": "Filesystem operations of a registered execution environment for Moarvex — the ctx.fs rules applied where the file lives",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/fs/fs-env"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/cordis": "workspace:~"
+  },
+  "dependencies": {
+    "@moarvex/util-file-operations": "workspace:*",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/environment": "workspace:*",
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/fs-local": "workspace:*",
+    "@moarvex/fs-patch": "workspace:*",
+    "@moarvex/sandbox": "workspace:*"
+  }
+}

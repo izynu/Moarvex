@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for remote-and-api.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/defensive-patterns/remote-and-api.md
+/remote-and-api-rules:
+  en: b3acd90042e7aa53
+  zh: 915b147efba9c44d
+/remote-and-api-rules/a-new-remote-capability-gets-its-own-service:
+  en: 4f68fbc05276ba04
+  zh: dcceb9a73f0fcf4b
+/remote-and-api-rules/remote-marks-capability-methods:
+  en: a7b47d45dcb98471
+  zh: 85464bb0384328bc
+/remote-and-api-rules/packages-api-carries-generic-orchestration-only:
+  en: 6930237932446ac7
+  zh: 7b1ba01670f9f415

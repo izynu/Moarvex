@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for 2026-08-15-client-shells-and-dynamic-packages.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-08-15-client-shells-and-dynamic-packages.md
+/agent-note-client-shell-layering-and-dynamic-package-boundaries:
+  en: 4d8fce0328c6dfc1
+  zh: 980ff73df03ee111
+/agent-note-client-shell-layering-and-dynamic-package-boundaries/problem:
+  en: bd5f38c7aba648dc
+  zh: 3c28670556b3b34d
+/agent-note-client-shell-layering-and-dynamic-package-boundaries/decision:
+  en: a15c7c13f167e5ac
+  zh: a15c7c13f167e5ac
+/agent-note-client-shell-layering-and-dynamic-package-boundaries/decision/layers-and-build-forms:
+  en: d2bc62e7b732f522
+  zh: 595b03ad57a8e739
+/agent-note-client-shell-layering-and-dynamic-package-boundaries/decision/shared-module-requests:
+  en: 9cb158b614d6d646
+  zh: 4dc1bdf2b427d099
+/agent-note-client-shell-layering-and-dynamic-package-boundaries/decision/parser-preloading-and-react-handoff:
+  en: 3fe057d62b7afd0b
+  zh: fad4ab3b44e6bc1a
+/agent-note-client-shell-layering-and-dynamic-package-boundaries/decision/dependency-declarations:
+  en: e3ac62e9fcd6431c
+  zh: 31ebfd2e5a2be147
+/agent-note-client-shell-layering-and-dynamic-package-boundaries/alternatives-considered:
+  en: 5d6468e32126b546
+  zh: 2861387eed98afaf
+/agent-note-client-shell-layering-and-dynamic-package-boundaries/consequences:
+  en: 4a3847a3dce6fc15
+  zh: bb612e9036e891d1

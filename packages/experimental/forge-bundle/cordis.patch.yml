@@ -1,0 +1,15 @@
+- insert:
+    - id: worktree
+      name: '@moarvex/experimental-worktree'
+    - id: tool-worktree
+      name: '@moarvex/experimental-tool-worktree'
+    - id: forge
+      name: '@moarvex/experimental-forge'
+    - id: forge-github
+      name: '@moarvex/experimental-forge-github'
+    - id: forge-gitlab
+      name: '@moarvex/forge-gitlab'
+    - id: forge-session
+      name: '@moarvex/experimental-forge-session'
+    - id: forge-panel
+      name: '@moarvex/experimental-client-ui-forge'

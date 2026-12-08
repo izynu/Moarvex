@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-09-10-image-offload-events.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-10-image-offload-events.md
+/agent-note-durable-image-offload-events:
+  en: 5eaea57fa4fdf54d
+  zh: a4fd860b962bee12
+/agent-note-durable-image-offload-events/problem:
+  en: c1710d7a153a66da
+  zh: b7662d13567548d3
+/agent-note-durable-image-offload-events/decision:
+  en: e20453a9ac3e9c6d
+  zh: 8093b19238ca5517
+/agent-note-durable-image-offload-events/alternatives-considered:
+  en: f1ab95c3bf1a17f8
+  zh: 2708521190143182
+/agent-note-durable-image-offload-events/consequences:
+  en: 3a9b13af9673349b
+  zh: 7da10694e24edadc
+/agent-note-durable-image-offload-events/testing:
+  en: 6fa4e40e7666aa68
+  zh: e31ffd143463ca15

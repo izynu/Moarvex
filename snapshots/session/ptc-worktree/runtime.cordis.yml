@@ -1,0 +1,5 @@
+- insert:
+    - id: worktree
+      name: '@moarvex/experimental-worktree'
+    - id: tool-worktree
+      name: '@moarvex/experimental-tool-worktree'

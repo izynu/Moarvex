@@ -1,0 +1,73 @@
+# Bilingual-pair consistency record for 2026-06-24-web-capability-seam.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-06-24-web-capability-seam.md
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers:
+  en: c9f123af52227e5a
+  zh: 20fc40fd48209af8
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/problem:
+  en: ec08dc97c5eb6d55
+  zh: d65a9b96499ceddf
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/decision:
+  en: cab80ce1ea4349ad
+  zh: 21a4b16522147cba
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/package-topology:
+  en: 45d3d216040c03db
+  zh: 98e1051488121168
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/ctx-web-contract:
+  en: 84e704d55998f0c2
+  zh: e10e2c34ffb938f9
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/provider-availability-and-selection:
+  en: bc7ec8568d6dec2d
+  zh: 56d9a6dc0c9db6e4
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/search-request-and-result-schema:
+  en: 5713111383aea56c
+  zh: f50896ba7eb0c47e
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/fetch-request-and-result-schema:
+  en: 773c1d5ac98c0dbb
+  zh: fc69dfe82bc1c1b4
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/tool-consumer-behavior:
+  en: f7832ade4fb54f8a
+  zh: fff32c04dc143fa8
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/errors:
+  en: d94cc53aad4e53f9
+  zh: bee681d6222b1a64
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/testing:
+  en: 9164abadb87813af
+  zh: d30ffa59ca6a0cee
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/alternatives-considered:
+  en: 6119e2aff3b6be5a
+  zh: 76136ef5249c23eb
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/alternatives-considered/let-each-provider-register-its-own-model-facing-tool:
+  en: e0d84a9b1b9c2123
+  zh: 9e116a7b96751563
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/alternatives-considered/put-provider-dispatch-directly-in-tool-web:
+  en: a7944c78c45845d6
+  zh: ce0a39f4987c8006
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/alternatives-considered/split-search-and-fetch-into-two-seams-moa-search-moa-fetch:
+  en: 4191cb13a4845c8d
+  zh: ce581d5911311bf0
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/alternatives-considered/choose-the-first-registered-provider:
+  en: 1800706ea0f6b90b
+  zh: ced985b7657e2d7f
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/alternatives-considered/treat-firecrawl-exa-tavily-parallel-extraction-as-fetch:
+  en: fc22e6a8bfaeaa20
+  zh: 64032ea6ab61b836
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/alternatives-considered/mirror-claude-code-s-url-prompt-webfetch-shape:
+  en: 1a376c2127ff4773
+  zh: 7a62678faf738640
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/alternatives-considered/restrict-fetch-to-public-addresses:
+  en: af3014c0de7ff66f
+  zh: 509040c9183327fe
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/alternatives-considered/require-per-call-approval-before-public-fetches:
+  en: 3ea94ffb142d144a
+  zh: 89645f68412f6769
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/consequences:
+  en: 8e7523b2858efaf3
+  zh: aff8fc74eb439ed6
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/deferred-work:
+  en: d07b2a988c4e8efb
+  zh: 60fa5e98bae872e3
+/agent-note-web-capability-seam-stable-tools-over-multiple-providers/open-questions:
+  en: 63848c6ef9a6ab44
+  zh: 041b340802091e60

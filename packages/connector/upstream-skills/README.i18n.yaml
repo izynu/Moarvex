@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/connector/upstream-skills/README.md
+/:
+  en: c83c898c241b1b50
+  zh: a46053be2c51e3ab
+/moarvex-upstream-skills:
+  en: 0e075074b96dd45e
+  zh: 0ca3a55d8b680306
+/moarvex-upstream-skills/summary:
+  en: bba18c090f7a2e10
+  zh: c0feb9fe48449ded
+/moarvex-upstream-skills/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 5b6bd00fce5371c3
+/moarvex-upstream-skills/use-this-package:
+  en: 4fb803d56a5f4160
+  zh: a0746a984d3cb313
+/moarvex-upstream-skills/use-this-package/when-to-choose-it:
+  en: 864a01de5a4ba7aa
+  zh: 06db4091df86a934
+/moarvex-upstream-skills/use-this-package/minimal-configuration:
+  en: 407754be32785101
+  zh: 91a891d47ef65542
+/moarvex-upstream-skills/use-this-package/register-an-entry-skill:
+  en: 6bae0d291a0196a1
+  zh: dcc43d12d7a8f5b8
+/moarvex-upstream-skills/use-this-package/kept-files-and-verification:
+  en: 0633b5470e6b4e6c
+  zh: 419916b5b305aa7d
+/moarvex-upstream-skills/use-this-package/replaced-pins:
+  en: 63389959f9f35346
+  zh: 2d23c083b9a9acc8
+/moarvex-upstream-skills/use-this-package/pinning-a-commit:
+  en: ea5587081cc3b471
+  zh: e0993a154ae79dc1
+/moarvex-upstream-skills/understand-the-implementation:
+  en: 537457cf313ad305
+  zh: 758f4b2ad9dd219c
+/moarvex-upstream-skills/further-exploration:
+  en: 834716307d9a29f8
+  zh: 339341b8fb20b3de
+/moarvex-upstream-skills/model-experience:
+  en: ab43e3eab877c385
+  zh: 67ba0cc3d074064b
+/moarvex-upstream-skills/model-experience/kv-cache-effect:
+  en: 7664ec3b141091f3
+  zh: 4c12a5aa5e281e0b
+/moarvex-upstream-skills/known-limitations-and-deferred-work:
+  en: 34456627e24f2f86
+  zh: 93f813a49df66608
+/moarvex-upstream-skills/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

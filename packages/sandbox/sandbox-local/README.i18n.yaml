@@ -1,0 +1,64 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/sandbox/sandbox-local/README.md
+/:
+  en: f172767891b86bf4
+  zh: e66e1cc8c96cc259
+/moarvex-sandbox-local:
+  en: dca7f14f6c147c9f
+  zh: 47264f6c7a90bdd1
+/moarvex-sandbox-local/summary:
+  en: feb5fdb7a78407eb
+  zh: 8cc04a3c6ee96efc
+/moarvex-sandbox-local/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-sandbox-local/use-this-package:
+  en: 3759ad594d0a27fb
+  zh: 722010d952b9f87f
+/moarvex-sandbox-local/use-this-package/when-to-choose-it:
+  en: 722ad601000b13c7
+  zh: d2723f3743fe160b
+/moarvex-sandbox-local/use-this-package/minimal-configuration:
+  en: 85127f03b16b61d2
+  zh: 69ef8ccb3e0d78c8
+/moarvex-sandbox-local/use-this-package/confined-execution-and-enforcement:
+  en: 7282c9ec77fd6f01
+  zh: 10e385a9489105e3
+/moarvex-sandbox-local/use-this-package/failures-and-recovery:
+  en: 3859a87c6122a1bf
+  zh: 55d7be15527f0347
+/moarvex-sandbox-local/understand-the-implementation:
+  en: 15db6ec303151ccc
+  zh: 91f62c1f64192f92
+/moarvex-sandbox-local/understand-the-implementation/runner-selection:
+  en: f0c44248c2ca6acc
+  zh: 554e9f706671d222
+/moarvex-sandbox-local/understand-the-implementation/platform-profiles:
+  en: ce5a7b058d790080
+  zh: 86f86189ecadb4ba
+/moarvex-sandbox-local/understand-the-implementation/denial-and-runner-failure-dialects:
+  en: 5eea27f5110cc6f6
+  zh: 0f01054b9d192edc
+/moarvex-sandbox-local/understand-the-implementation/source-map:
+  en: 8b82dcdc62b418a8
+  zh: 8f7fbaa641e6f989
+/moarvex-sandbox-local/further-exploration:
+  en: 20d2c199812b889c
+  zh: ac453b319eead1a2
+/moarvex-sandbox-local/model-experience:
+  en: 2427a8218d783d95
+  zh: 03dc72f3418d8229
+/moarvex-sandbox-local/model-experience/kv-cache-effect:
+  en: e290ccc9b3c92c08
+  zh: 469589ac12cdadab
+/moarvex-sandbox-local/known-limitations-and-deferred-work:
+  en: 8400b3eb3411683f
+  zh: 9b240ccc00706665
+/moarvex-sandbox-local/known-limitations-and-deferred-work/dev-note:
+  en: cc273320f6a1beaf
+  zh: 5c57a312ddc50651
+/moarvex-sandbox-local/known-limitations-and-deferred-work/dev-note/future-environment-coherent-groups:
+  en: 30806aba33067e06
+  zh: 5c417e89d32a8eac

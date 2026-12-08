@@ -1,0 +1,60 @@
+{
+  "name": "@moarvex/desktop-host",
+  "description": "Private Node-mode host process for the Electron desktop application",
+  "version": "0.2.3-alpha.4",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./types": {
+      "types": "./lib/types/types.d.ts"
+    }
+  },
+  "files": [
+    "lib/index.js",
+    "lib/cli.js",
+    "cordis.patch.yml"
+  ],
+  "dependencies": {
+    "koffi": "3.1.1",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/moa": "workspace:*",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/app-boot": "workspace:*",
+    "@moarvex/client-connection": "workspace:*",
+    "@moarvex/host-webserver": "workspace:*",
+    "@moarvex/host-authentication-desktop": "workspace:*",
+    "@moarvex/jobs": "workspace:*",
+    "@moarvex/schedule": "workspace:*",
+    "@moarvex/deepseek-account": "workspace:*",
+    "@moarvex/workspace": "workspace:*",
+    "@moarvex/plugin-manager": "workspace:*",
+    "@moarvex/shared-texture": "workspace:*",
+    "@moarvex/remote-config": "workspace:*"
+  },
+  "devDependencies": {
+    "ws": "^8.21.3",
+    "@types/ws": "^8.18.1",
+    "@moarvex/api-gateway": "workspace:*",
+    "@moarvex/api-remote-access": "workspace:*",
+    "@moarvex/typert-registry": "workspace:*",
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/fs-local": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-persistence": "workspace:*",
+    "@moarvex/sandbox-policy": "workspace:*",
+    "@moarvex/util-workspace-path": "workspace:*",
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/tool-registry-native": "workspace:*",
+    "@moarvex/api-workspace-files": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*"
+  },
+  "moa": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

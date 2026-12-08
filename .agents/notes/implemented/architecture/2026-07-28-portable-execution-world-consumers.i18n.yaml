@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for 2026-07-28-portable-execution-world-consumers.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-07-28-portable-execution-world-consumers.md
+/agent-note-portable-consumers-over-filesystem-and-subprocess-execution-worlds:
+  en: f0ebe5c18ecb2742
+  zh: fe2a34225fa8c7cf
+/agent-note-portable-consumers-over-filesystem-and-subprocess-execution-worlds/problem:
+  en: c1e1237a158c270c
+  zh: cfd3bc2f076211da
+/agent-note-portable-consumers-over-filesystem-and-subprocess-execution-worlds/decision:
+  en: 9ecb352995d785bf
+  zh: 4b843ed8e519a5b6
+/agent-note-portable-consumers-over-filesystem-and-subprocess-execution-worlds/remote-provider-ownership:
+  en: dce14256cc19fe62
+  zh: 84deefaa8f22c51f
+/agent-note-portable-consumers-over-filesystem-and-subprocess-execution-worlds/verification:
+  en: b34540c3548ea98f
+  zh: 79e53bda3981802c
+/agent-note-portable-consumers-over-filesystem-and-subprocess-execution-worlds/alternatives-considered:
+  en: 2d75b6bd4f8e457e
+  zh: 66b7ec8af266a24d
+/agent-note-portable-consumers-over-filesystem-and-subprocess-execution-worlds/consequences:
+  en: 3e8426e4a6788505
+  zh: 143b8c07d21d95d1

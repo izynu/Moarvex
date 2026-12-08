@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for 2026-07-13-human-review-skill-maintenance.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/proposed/process/2026-07-13-human-review-skill-maintenance.md
+/agent-note-periodic-human-review-maintenance-for-moa-code-review:
+  en: 90519b435b65a4ab
+  zh: 219fec8d9bfd4655
+/agent-note-periodic-human-review-maintenance-for-moa-code-review/problem:
+  en: 5f55d5531fdb2063
+  zh: ea6f69ea75efd605
+/agent-note-periodic-human-review-maintenance-for-moa-code-review/proposal:
+  en: 77e0a9f81f90edf3
+  zh: 100898cc794b953b
+/agent-note-periodic-human-review-maintenance-for-moa-code-review/proposal/acquisition-contract:
+  en: a95dea3f6b37af6f
+  zh: 29cfc8f03a8b487b
+/agent-note-periodic-human-review-maintenance-for-moa-code-review/proposal/adoption-evidence:
+  en: f61dfd9e11b1e5a5
+  zh: c87f245097c39fc7
+/agent-note-periodic-human-review-maintenance-for-moa-code-review/proposal/dual-reviewer-classification-and-drafting:
+  en: fe1f6987e5a7d4f7
+  zh: 74d990935316e69b
+/agent-note-periodic-human-review-maintenance-for-moa-code-review/proposal/reviewer-adapter-protocol:
+  en: baa824361e643e80
+  zh: 15d5efb0a1ca2c11
+/agent-note-periodic-human-review-maintenance-for-moa-code-review/proposal/promotion-contract:
+  en: dd6810cf423430bc
+  zh: 0c81e470f64af150
+/agent-note-periodic-human-review-maintenance-for-moa-code-review/proposal/where-the-mechanism-lives:
+  en: f0cc6e7811e5f02a
+  zh: 76662b9a8e121bef
+/agent-note-periodic-human-review-maintenance-for-moa-code-review/alternatives-considered:
+  en: 1673a2138ddd34c2
+  zh: 81c91a50ea0703d6
+/agent-note-periodic-human-review-maintenance-for-moa-code-review/acceptance-criteria:
+  en: 1b57022eb6e14757
+  zh: a88dd4725610ff9d
+/agent-note-periodic-human-review-maintenance-for-moa-code-review/risks:
+  en: b26ffb43c1c35b3a
+  zh: c2c8b81a8317cd55

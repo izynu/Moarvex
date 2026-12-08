@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for shell.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/shell.md
+/shell-executor:
+  en: 200462d1d0e7c19c
+  zh: c64af16dbfc652ca
+/shell-executor/managed-shell-environment-namespace:
+  en: 7798878cee6c4f81
+  zh: 2173e52ac5a49ffe
+/shell-executor/request-vs-spec-the-resolve-split:
+  en: 1bb6413d13d8fbdd
+  zh: 03e0d64d1f86a2ae
+/shell-executor/foreground-runs-shellrunresult:
+  en: 0243baa30a14fcc4
+  zh: 09b66ebb2f71a1a8
+/shell-executor/file-sandbox-shellsandboxinfo:
+  en: 477994fc27ceb570
+  zh: 525aa22311576f8b
+/shell-executor/background-processes-shellprocess:
+  en: ad8cbd875549ef18
+  zh: 4d67b929fbeab6a2
+/shell-executor/the-service:
+  en: 30e3f32a8952d456
+  zh: d3e5fe3ba89b94b3

@@ -1,0 +1,43 @@
+# Bilingual-pair consistency record for 2026-10-03-pi-extensions-bridge.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/proposed/feature/2026-10-03-pi-extensions-bridge.md
+/agent-note-pi-extensions-bridge:
+  en: 38370b124bdb5511
+  zh: c9601969ae82db3c
+/agent-note-pi-extensions-bridge/problem:
+  en: 2efa3ace95862b02
+  zh: b58a30dad7bb6370
+/agent-note-pi-extensions-bridge/proposal:
+  en: a3cccf5541f13738
+  zh: f2812d21d4c192d5
+/agent-note-pi-extensions-bridge/proposal/packages-and-composition:
+  en: 8ba99124ab04ca4b
+  zh: 10bb74a39d333e2b
+/agent-note-pi-extensions-bridge/proposal/loading-and-execution:
+  en: d95ece799bc6bab7
+  zh: 1e19d3b49473a57e
+/agent-note-pi-extensions-bridge/proposal/serving-the-api:
+  en: 37080a4ca0104c1e
+  zh: f6d72cb07ecd4a1c
+/agent-note-pi-extensions-bridge/proposal/built-in-tool-calls-as-pi-sees-them:
+  en: 6f3795aea6d2cf8c
+  zh: 3c67cf2d32a835ff
+/agent-note-pi-extensions-bridge/proposal/unserved-features:
+  en: bb610451070daad5
+  zh: 7a32426c702e811d
+/agent-note-pi-extensions-bridge/proposal/extension-state:
+  en: 6bc0e38093cd1718
+  zh: db6c3b28895dcfcc
+/agent-note-pi-extensions-bridge/proposal/core-mechanisms-narrower-than-pi-s:
+  en: 693d0d5e957f9181
+  zh: 1282511efb88e6ae
+/agent-note-pi-extensions-bridge/alternatives-considered:
+  en: f50b36dfafe33593
+  zh: 164acf7729de035f
+/agent-note-pi-extensions-bridge/acceptance-criteria:
+  en: e9e019e181b6fa0b
+  zh: af8b4e78ac0904b1
+/agent-note-pi-extensions-bridge/risks:
+  en: 2b9a626b13c604f6
+  zh: f67cb80d2b699989

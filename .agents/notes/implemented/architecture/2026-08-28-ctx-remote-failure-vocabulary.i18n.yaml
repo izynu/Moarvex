@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for 2026-08-28-ctx-remote-failure-vocabulary.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-08-28-ctx-remote-failure-vocabulary.md
+/agent-note-one-remote-failure-vocabulary-for-ctx-remote:
+  en: 39a4ec43dbaaa998
+  zh: e7ce4943a7be0fb3
+/agent-note-one-remote-failure-vocabulary-for-ctx-remote/problem:
+  en: 936617c66d736cc8
+  zh: 0fcbee188caacea5
+/agent-note-one-remote-failure-vocabulary-for-ctx-remote/decision:
+  en: 02de966ea0901015
+  zh: 2a79a1017a12067d
+/agent-note-one-remote-failure-vocabulary-for-ctx-remote/code-ownership:
+  en: 8146b77204167447
+  zh: 96563fc33ab7da1a
+/agent-note-one-remote-failure-vocabulary-for-ctx-remote/discrimination-by-code:
+  en: 824aba9274440bb4
+  zh: f0de6bd06b01d0de
+/agent-note-one-remote-failure-vocabulary-for-ctx-remote/fixed-host-facts:
+  en: 68f31728b4edd7f1
+  zh: 2b44e32641781340
+/agent-note-one-remote-failure-vocabulary-for-ctx-remote/what-the-wire-carries:
+  en: cde8a4c8332f49cf
+  zh: 6fefb850696e72cf
+/agent-note-one-remote-failure-vocabulary-for-ctx-remote/alternatives-considered:
+  en: d92f46d0827ad0d1
+  zh: 640f223d3a27559b
+/agent-note-one-remote-failure-vocabulary-for-ctx-remote/consequences:
+  en: 89deb8364ad86c65
+  zh: 6f41a09164ca9290

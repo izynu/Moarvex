@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/bundle/sdk-app/README.md
+/:
+  en: 8148fef9eb6f852e
+  zh: f4419bed153c9760
+/moarvex-sdk-app:
+  en: 6d427f72349e71e1
+  zh: 5ec5572fd50cbe4e
+/moarvex-sdk-app/summary:
+  en: ab564cdd3da2e4fa
+  zh: 453cb6b524cc623a
+/moarvex-sdk-app/table-of-contents:
+  en: 4e53164159b5ce41
+  zh: 89582dc0294d0776
+/moarvex-sdk-app/use-this-package:
+  en: 9bd51f5b3ae9170d
+  zh: 5b4657a692ab07dd
+/moarvex-sdk-app/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-sdk-app/model-experience/sdk-model-context:
+  en: 4f88e647c6df4f42
+  zh: 2bd3e4b0bdfe9412
+/moarvex-sdk-app/model-experience/sdk-model-context/what-the-model-sees:
+  en: d1f56d15b548d096
+  zh: 266d75b5f87976a7
+/moarvex-sdk-app/model-experience/sdk-model-context/token-effect:
+  en: 32e5ec1193908786
+  zh: 8027e0082b51a40d
+/moarvex-sdk-app/model-experience/sdk-model-context/kv-cache-effect:
+  en: 0985ae76ba40125b
+  zh: 4e68a81e24cfc049
+/moarvex-sdk-app/known-limitations-and-deferred-work:
+  en: 7683ba747e0db5d4
+  zh: f77e1365ddc25628
+/moarvex-sdk-app/known-limitations-and-deferred-work/dev-note:
+  en: d4728807367f8c1c
+  zh: f610e8c78eb71683

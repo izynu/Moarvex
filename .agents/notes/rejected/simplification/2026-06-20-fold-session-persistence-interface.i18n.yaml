@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-06-20-fold-session-persistence-interface.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/rejected/simplification/2026-06-20-fold-session-persistence-interface.md
+/agent-note-fold-the-persistence-interface-into-moa-session:
+  en: d61a0ba259e7d4c0
+  zh: fc0eb775dd2c6ed5
+/agent-note-fold-the-persistence-interface-into-moa-session/problem:
+  en: eeaf7ab991d091f6
+  zh: eee210d158c9c6da
+/agent-note-fold-the-persistence-interface-into-moa-session/proposal:
+  en: 1fc131c99c065944
+  zh: 0647fcd8b26ca55e
+/agent-note-fold-the-persistence-interface-into-moa-session/acceptance-criteria:
+  en: ce6b3e980fd29467
+  zh: 3155142d85f68720
+/agent-note-fold-the-persistence-interface-into-moa-session/what-we-give-up:
+  en: 682908e129e2adba
+  zh: d433cf5ce133a0c7

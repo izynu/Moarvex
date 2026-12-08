@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for github-review.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/user/guide/github-review.md
+/create-review-sessions-from-github-webhooks:
+  en: d91296441f1eb66e
+  zh: 5443cb6c967ce654
+/create-review-sessions-from-github-webhooks/prerequisites:
+  en: 4c30bba0eb5ad3f5
+  zh: db46ebc54a072415
+/create-review-sessions-from-github-webhooks/start-moa:
+  en: 9a1a9cd4ffa82bc9
+  zh: bf6ba8bf7c1fcc1d
+/create-review-sessions-from-github-webhooks/expose-the-dedicated-endpoint:
+  en: f18a2969b3082da9
+  zh: 87d3d0e58d25a62f
+/create-review-sessions-from-github-webhooks/rule-behavior:
+  en: 2c84e87e59887ce2
+  zh: 1274e87a8728d9cc
+/create-review-sessions-from-github-webhooks/programmatic-extensions:
+  en: d448fc3e440a0ec6
+  zh: 18568898933ef054
+/create-review-sessions-from-github-webhooks/delivery-semantics:
+  en: 8d098eeb5a62a4ba
+  zh: cfc7f2759ebf129d

@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-09-computer-use-mcp-server.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-09-computer-use-mcp-server.md
+/agent-note-serve-computer-use-to-other-harnesses-as-an-mcp-server:
+  en: 030bb68d6551ca6a
+  zh: 627c36b8d6a23d40
+/agent-note-serve-computer-use-to-other-harnesses-as-an-mcp-server/problem:
+  en: fd1e09fd2b9d3f94
+  zh: ccbb9afd65b00eb9
+/agent-note-serve-computer-use-to-other-harnesses-as-an-mcp-server/decision:
+  en: 679e3561b9e69a1e
+  zh: 7c0472af0599d5eb
+/agent-note-serve-computer-use-to-other-harnesses-as-an-mcp-server/alternatives-considered:
+  en: b81bf34f20e84d4e
+  zh: fa4a9608bcea9a13
+/agent-note-serve-computer-use-to-other-harnesses-as-an-mcp-server/consequences:
+  en: 7d1d2fca35683c0e
+  zh: eb950a2a4e8e4aa2

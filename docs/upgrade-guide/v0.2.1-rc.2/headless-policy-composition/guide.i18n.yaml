@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.1-rc.2/headless-policy-composition/guide.md
+/:
+  en: 610cf36c44391560
+  zh: 7fdfc8873482071b
+/configure-policy-when-replacing-headless-startup:
+  en: a0f41d7de005ec00
+  zh: 2fb524a322beb9db
+/configure-policy-when-replacing-headless-startup/change:
+  en: 4531fc4c402f4d43
+  zh: 31aedbaa0ddb8c61
+/configure-policy-when-replacing-headless-startup/migration:
+  en: 4c310efe9925009c
+  zh: d705ff5693ce9416

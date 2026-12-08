@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for liveshare.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/liveshare.md
+/liveshare:
+  en: 8aac7e1f4881edb5
+  zh: a183ae374d6f965e
+/liveshare/enabling-and-visibility:
+  en: db00d801ceff4bc9
+  zh: dd4b494516f6588c
+/liveshare/share-modes:
+  en: 17b6227cb7294e69
+  zh: cea4a9064b3d5655
+/liveshare/forks-and-their-ceiling:
+  en: 7174fa32aa611279
+  zh: e85e8142a0e9e650
+/liveshare/retries-recovery-and-revocation:
+  en: 892231edc9b3c986
+  zh: e8c07d6e1a0c084c
+/liveshare/constraining-a-shared-session:
+  en: 9476236dcea6f3fd
+  zh: 0f6b84c7e2b64dce
+/liveshare/viewer-states:
+  en: 964c2232e0706c52
+  zh: 697c3e15767c7491

@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for 2026-07-24-domain-kv-storage-and-workspace.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/proposed/architecture/2026-07-24-domain-kv-storage-and-workspace.md
+/agent-note-domain-kv-storage-capability-seam-and-the-workspace-entity:
+  en: 9021e94da602b8fe
+  zh: 0f1a0da026aa5a81
+/agent-note-domain-kv-storage-capability-seam-and-the-workspace-entity/problem:
+  en: 503de801369703e6
+  zh: db9e795db1e5a470
+/agent-note-domain-kv-storage-capability-seam-and-the-workspace-entity/proposal:
+  en: a54996f498ed78b2
+  zh: b1a00e12932a38a4
+/agent-note-domain-kv-storage-capability-seam-and-the-workspace-entity/proposal/moa-storage-the-storage-hub:
+  en: 7fa5e057b9e9e749
+  zh: 324d6284fdee80b1
+/agent-note-domain-kv-storage-capability-seam-and-the-workspace-entity/proposal/storage-json:
+  en: 4e0f41aaa3b338cd
+  zh: e71aa3cd1ec38a9b
+/agent-note-domain-kv-storage-capability-seam-and-the-workspace-entity/proposal/storage-sqlite:
+  en: a67b1da455db308f
+  zh: f42eb303484b692b
+/agent-note-domain-kv-storage-capability-seam-and-the-workspace-entity/proposal/moa-domain-the-domain-data-form:
+  en: 7b4e24db5f7f0304
+  zh: d14242caecb01ea4
+/agent-note-domain-kv-storage-capability-seam-and-the-workspace-entity/proposal/future-work-session-side-deletion-design-settled-not-implemented-this-phase:
+  en: a3824326587b6539
+  zh: 9736e3060bd57651
+/agent-note-domain-kv-storage-capability-seam-and-the-workspace-entity/proposal/moa-workspace:
+  en: 5f36e5c6dd13065a
+  zh: d81111f55ec6e208
+/agent-note-domain-kv-storage-capability-seam-and-the-workspace-entity/proposal/reuse-and-the-session-backend-migration-outlook:
+  en: d10c40945896c60c
+  zh: c6f8c8f37970ec74
+/agent-note-domain-kv-storage-capability-seam-and-the-workspace-entity/proposal/test-matrix:
+  en: 4f8560110ec03322
+  zh: 574d611d6e086e96
+/agent-note-domain-kv-storage-capability-seam-and-the-workspace-entity/proposal/out-of-scope-list:
+  en: 6a8b96b362f8a742
+  zh: 4ba5c96353ae46f5
+/agent-note-domain-kv-storage-capability-seam-and-the-workspace-entity/alternatives-considered:
+  en: 159649c838437048
+  zh: 286e2f61c796cb1c
+/agent-note-domain-kv-storage-capability-seam-and-the-workspace-entity/acceptance-criteria:
+  en: ec4f2e69de32577b
+  zh: 64a4d049a3b75004
+/agent-note-domain-kv-storage-capability-seam-and-the-workspace-entity/risks:
+  en: d5d49b31afe6cfab
+  zh: 19606893bbde5b03

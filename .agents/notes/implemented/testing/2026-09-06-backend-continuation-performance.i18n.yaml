@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for 2026-09-06-backend-continuation-performance.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/testing/2026-09-06-backend-continuation-performance.md
+/agent-note-performance-baselines-for-tool-heavy-backend-continuation:
+  en: da478a66ca15fd7b
+  zh: 4681efcc138e73d2
+/agent-note-performance-baselines-for-tool-heavy-backend-continuation/problem:
+  en: 38082ded3cc542a3
+  zh: 5d932adc0208a7cf
+/agent-note-performance-baselines-for-tool-heavy-backend-continuation/decision:
+  en: b6da6063eeee69b7
+  zh: 157fe20236879489
+/agent-note-performance-baselines-for-tool-heavy-backend-continuation/calibration-evidence:
+  en: 16498006f02baebb
+  zh: 7b64cb0629ee1753
+/agent-note-performance-baselines-for-tool-heavy-backend-continuation/calibration-evidence/sdk-minimal-checkpoint-calibration:
+  en: f4b52851e35cec56
+  zh: b419546dda8abf21
+/agent-note-performance-baselines-for-tool-heavy-backend-continuation/alternatives-considered:
+  en: 3a61dff7c926eb22
+  zh: 8f2633b16be78233
+/agent-note-performance-baselines-for-tool-heavy-backend-continuation/consequences:
+  en: 0ffe42f70b26de41
+  zh: 367038e53dc04ff4

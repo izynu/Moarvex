@@ -1,0 +1,70 @@
+{
+  "name": "@moarvex/tool-present",
+  "description": "Explicit workspace file delivery declarations for the Moarvex",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/deliverables/tool-present"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts",
+      "default": "./lib/types/types.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "license": "MIT",
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "dependencies": {
+    "@moarvex/schemastery": "workspace:~"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/working-directory": "workspace:*"
+  },
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/tool-registry-native": "workspace:*",
+    "@moarvex/tool-testkit": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/agent-loop": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/fs-local": "workspace:*",
+    "@moarvex/scope": "workspace:*",
+    "@moarvex/working-directory": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  }
+}

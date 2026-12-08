@@ -1,0 +1,10 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/defensive-patterns/README.md
+/defensive-patterns:
+  en: fafa03be690e8b8d
+  zh: e33b680c03db88ca
+/defensive-patterns/why-these-rules:
+  en: a8c26b973292c2b4
+  zh: 29fcdb808c229c21

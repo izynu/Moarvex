@@ -1,0 +1,61 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-settings-models/README.md
+/:
+  en: aeaa6c59a051c499
+  zh: e1207877934cba51
+/moarvex-client-ui-settings-models:
+  en: 44a9bd0affd8208d
+  zh: e1d28f03190245ac
+/moarvex-client-ui-settings-models/summary:
+  en: 62f6932ac07859c3
+  zh: d5e2f834d1b2be51
+/moarvex-client-ui-settings-models/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-client-ui-settings-models/use-this-package:
+  en: 63eaea2bd800a0f6
+  zh: bfc27b1d3f4df095
+/moarvex-client-ui-settings-models/use-this-package/api-keys:
+  en: d28890558d234623
+  zh: b54a23f337fff44c
+/moarvex-client-ui-settings-models/use-this-package/editing-a-provider:
+  en: 0c0a7780440ecf54
+  zh: 4105cc1adc754eb5
+/moarvex-client-ui-settings-models/use-this-package/adding-and-deleting-providers:
+  en: c5f9d20f0e469951
+  zh: 2d25b6d0ad1fd925
+/moarvex-client-ui-settings-models/use-this-package/first-run-dialogs:
+  en: 589397a35f82244e
+  zh: 342fbceee2c173a2
+/moarvex-client-ui-settings-models/use-this-package/extension-slots:
+  en: e768cf9a7f8dabfc
+  zh: 7028d7d6c1e2e645
+/moarvex-client-ui-settings-models/understand-the-implementation:
+  en: 67733ee2be01bc6c
+  zh: c25299102c1b77ef
+/moarvex-client-ui-settings-models/understand-the-implementation/validation:
+  en: 0f084d0517d97f29
+  zh: 31e4aada86eb9048
+/moarvex-client-ui-settings-models/understand-the-implementation/concurrency-and-credentials:
+  en: 6e04c00818f014cd
+  zh: 2d57f8d8944e67ed
+/moarvex-client-ui-settings-models/understand-the-implementation/onboarding-coordinator:
+  en: dc515a31212e477a
+  zh: 770ba77cd9a69f73
+/moarvex-client-ui-settings-models/further-exploration:
+  en: 21f44c2409433767
+  zh: 4fc5abc341573fd6
+/moarvex-client-ui-settings-models/model-experience:
+  en: 3120df665299c634
+  zh: 1d9f365d091d0d2a
+/moarvex-client-ui-settings-models/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: 9779c98fff4c949a
+/moarvex-client-ui-settings-models/known-limitations-and-deferred-work:
+  en: 7299ff86a4b2d235
+  zh: d69ff67f2c1e14d4
+/moarvex-client-ui-settings-models/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

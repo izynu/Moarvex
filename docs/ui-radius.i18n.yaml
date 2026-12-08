@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for ui-radius.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/ui-radius.md
+/moa-unified-corner-radius-standard:
+  en: 267110ef01e0f0c7
+  zh: 13d0cdb04b1085fc
+/moa-unified-corner-radius-standard/summary:
+  en: 6cbdcc1c0d5e8cc0
+  zh: 01095b3fc1114cc3
+/moa-unified-corner-radius-standard/table-of-contents:
+  en: aad65e4a8399adbb
+  zh: e76b80d421b17992
+/moa-unified-corner-radius-standard/scope-and-authority:
+  en: 2dfa7378688d61e5
+  zh: 170f410e3f4654ca
+/moa-unified-corner-radius-standard/select-the-radius:
+  en: e736416ec85d6e16
+  zh: 0edf60fccc867295
+/moa-unified-corner-radius-standard/reuse-tokens-and-preserve-deliberate-shapes:
+  en: 6fb93dc4a439bd75
+  zh: c92f8c5b44352b7a
+/moa-unified-corner-radius-standard/nested-geometry-and-hover:
+  en: 76037a56b0e1bf64
+  zh: 890f512cc1db5263
+/moa-unified-corner-radius-standard/settings-card-materials:
+  en: d15583abf22c55e6
+  zh: e79c0f365a27e5fb
+/moa-unified-corner-radius-standard/apply-and-verify:
+  en: 2f6f10e45b27c19b
+  zh: 9eb5fd964c643be6

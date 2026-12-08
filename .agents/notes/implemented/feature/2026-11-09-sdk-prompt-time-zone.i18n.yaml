@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-09-sdk-prompt-time-zone.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-11-09-sdk-prompt-time-zone.md
+/agent-note-per-prompt-sdk-time-zone:
+  en: c000436d42f06870
+  zh: 641b84a477f1bf0f
+/agent-note-per-prompt-sdk-time-zone/problem:
+  en: 3582dfe5226d39aa
+  zh: 7196e40e89a9a37e
+/agent-note-per-prompt-sdk-time-zone/decision:
+  en: 40ff22b4b7ad71c0
+  zh: eddd865ba6349323
+/agent-note-per-prompt-sdk-time-zone/alternatives-considered:
+  en: b67b2d44aeb2dc6b
+  zh: 69d0356bfe3204a6
+/agent-note-per-prompt-sdk-time-zone/consequences:
+  en: 121bc26d858db8f8
+  zh: 58ddd393e3b91f02

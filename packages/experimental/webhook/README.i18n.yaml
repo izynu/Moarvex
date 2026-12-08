@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/webhook/README.md
+/:
+  en: e4ac1bc2fef159c0
+  zh: a2d724d2cffb6608
+/moarvex-webhook:
+  en: bbdee6a60c60e3f5
+  zh: de1ea17035d59413
+/moarvex-webhook/summary:
+  en: 2c1b1da19f7ede03
+  zh: 206790ab2cb517c1
+/moarvex-webhook/table-of-contents:
+  en: 2c6f2175556251ee
+  zh: 753d216d980e1735
+/moarvex-webhook/rule-interface:
+  en: d9674188535399ab
+  zh: c52fe9b7ebe8fe79
+/moarvex-webhook/session-request:
+  en: 61e5fd0df92f6467
+  zh: 39be823dd906b01a
+/moarvex-webhook/composition:
+  en: a85cccb019446906
+  zh: c4f197fc2bef1580
+/moarvex-webhook/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-webhook/model-experience/rule-authored-initial-prompt:
+  en: d9d6f7525ae75c28
+  zh: 981d9ea68b9e884b
+/moarvex-webhook/model-experience/rule-authored-initial-prompt/what-the-model-sees:
+  en: 44859d5d877a1484
+  zh: 0f6c96ff6435167b
+/moarvex-webhook/model-experience/rule-authored-initial-prompt/token-effect:
+  en: 13937f95014a6bea
+  zh: c61031459298c4ab
+/moarvex-webhook/model-experience/rule-authored-initial-prompt/kv-cache-effect:
+  en: 88b78de3ce71698f
+  zh: d13964bad7485d4e
+/moarvex-webhook/known-limitations-and-deferred-work:
+  en: 49d9bd7c7c327cc0
+  zh: ab94de11bbda1936
+/moarvex-webhook/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

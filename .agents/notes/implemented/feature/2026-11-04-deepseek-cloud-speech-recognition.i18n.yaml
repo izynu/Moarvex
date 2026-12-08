@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-04-deepseek-cloud-speech-recognition.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-11-04-deepseek-cloud-speech-recognition.md
+/agent-note-deepseek-cloud-speech-recognition-with-automatic-selection:
+  en: c6bee88318168bed
+  zh: 4c1278cf02225773
+/agent-note-deepseek-cloud-speech-recognition-with-automatic-selection/problem:
+  en: ac7db7c3430a6d74
+  zh: 950a2d73edd74428
+/agent-note-deepseek-cloud-speech-recognition-with-automatic-selection/decision:
+  en: 3b485e7faa64addd
+  zh: 81c24f7fe6332584
+/agent-note-deepseek-cloud-speech-recognition-with-automatic-selection/alternatives-considered:
+  en: 6400c368f8246bed
+  zh: 939773aac1846523
+/agent-note-deepseek-cloud-speech-recognition-with-automatic-selection/consequences:
+  en: 3e6ed4fadcb2fdea
+  zh: 9bf8cd6b422ffb8c

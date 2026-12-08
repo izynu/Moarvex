@@ -1,0 +1,8 @@
+- insert:
+    - id: translator
+      name: '@moarvex/experimental-translator'
+    - id: cot-translation
+      name: '@moarvex/experimental-client-ui-cot-translation'
+      config:
+        provider: bing
+        targetLanguage: auto

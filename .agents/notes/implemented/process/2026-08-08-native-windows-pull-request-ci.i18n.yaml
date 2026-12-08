@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-08-08-native-windows-pull-request-ci.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/process/2026-08-08-native-windows-pull-request-ci.md
+/agent-note-wine-and-native-windows-ci:
+  en: 5a39d859089522e8
+  zh: 9a3ac776ceaae403
+/agent-note-wine-and-native-windows-ci/problem:
+  en: 3e229ecf646af866
+  zh: d358507b1e1d381f
+/agent-note-wine-and-native-windows-ci/decision:
+  en: 138a842dd54b146a
+  zh: a6352e5d3e44f694
+/agent-note-wine-and-native-windows-ci/alternatives-considered:
+  en: 87d6a06202ab1984
+  zh: e6b7c78d94394fdf
+/agent-note-wine-and-native-windows-ci/consequences:
+  en: 2f82a9e5c48deeaf
+  zh: 7091a9f2ce214bed

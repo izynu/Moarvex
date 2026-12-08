@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-10-31-native-office-tool.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-31-native-office-tool.md
+/agent-note-on-demand-office-tools-for-rendering-conversion-and-recalculation:
+  en: 48833db6e142cf5f
+  zh: 859ae9072dc9c687
+/agent-note-on-demand-office-tools-for-rendering-conversion-and-recalculation/problem:
+  en: 71ec4042f4264162
+  zh: 87bed07ca8dd06c4
+/agent-note-on-demand-office-tools-for-rendering-conversion-and-recalculation/decision:
+  en: b26f7161fe7cd97e
+  zh: 8f79a6540066c4c6
+/agent-note-on-demand-office-tools-for-rendering-conversion-and-recalculation/alternatives-considered:
+  en: bf3febecef30340c
+  zh: f925d1d6bd976a7b
+/agent-note-on-demand-office-tools-for-rendering-conversion-and-recalculation/consequences:
+  en: 4d7153613045e027
+  zh: db66a7f25ccfe2e0

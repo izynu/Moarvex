@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.1-alpha.4/model-switch-compaction/guide.md
+/:
+  en: 830f003296555f6f
+  zh: a83508af05b217ff
+/model-switches-check-destination-context-pressure:
+  en: 9bfdb7d26f1e6ba7
+  zh: fc0119c71ba33c5f
+/model-switches-check-destination-context-pressure/change:
+  en: 613c81a294809de3
+  zh: 6a8747f2f326c390
+/model-switches-check-destination-context-pressure/migration:
+  en: 984470a396d6b79f
+  zh: e1f06547c97ffc89

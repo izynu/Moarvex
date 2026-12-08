@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-workflow-run/README.md
+/:
+  en: bde3abf7619d4214
+  zh: e1fb5e33eaedca1e
+/moarvex-client-ui-workflow-run:
+  en: 0282254e89b06ed8
+  zh: 29692c6f246d5c54
+/moarvex-client-ui-workflow-run/summary:
+  en: 1f423391ec9cb4b5
+  zh: 92a9db5ab6809d68
+/moarvex-client-ui-workflow-run/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-client-ui-workflow-run/use-this-package:
+  en: 40f4f892cd8d04aa
+  zh: a7c7f1f4eb9be414
+/moarvex-client-ui-workflow-run/use-this-package/navigating-the-node:
+  en: 9f223e9f1e5f84d6
+  zh: f9416f079efc7c83
+/moarvex-client-ui-workflow-run/use-this-package/state-and-completion:
+  en: de2dbff7df2294ed
+  zh: 97a03787caf02e2b
+/moarvex-client-ui-workflow-run/understand-the-implementation:
+  en: c9eefa2ad7c96ebb
+  zh: 2992366d72f9659d
+/moarvex-client-ui-workflow-run/understand-the-implementation/disclosure-choices:
+  en: adf86d983c51865e
+  zh: 014a4644d55be111
+/moarvex-client-ui-workflow-run/understand-the-implementation/composition:
+  en: 364d3c38e5f02149
+  zh: ca5dbee6ac27e141
+/moarvex-client-ui-workflow-run/further-exploration:
+  en: 7c14d4775188c67d
+  zh: 9b9014e8d1e0958c
+/moarvex-client-ui-workflow-run/model-experience:
+  en: 62a75f801964a0bb
+  zh: a247663753a52ae9
+/moarvex-client-ui-workflow-run/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: de54f3467ef3b9be
+/moarvex-client-ui-workflow-run/known-limitations-and-deferred-work:
+  en: 9a10ba4a17665087
+  zh: 41941778c938ec9d
+/moarvex-client-ui-workflow-run/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

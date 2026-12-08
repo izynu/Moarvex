@@ -1,0 +1,70 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/session-query/session-query/README.md
+/:
+  en: 3d1caf01d90c7f34
+  zh: 4fa615b905574d83
+/moarvex-session-query:
+  en: 6f8e7496813b8155
+  zh: 39c909bf0eb1c8e4
+/moarvex-session-query/summary:
+  en: ab936ccef5083d00
+  zh: a4f7eab144942523
+/moarvex-session-query/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-session-query/use-this-package:
+  en: 8c435ad5a6c33680
+  zh: da1c7d8c62ba817e
+/moarvex-session-query/use-this-package/what-you-can-do:
+  en: f0baf912893e2edd
+  zh: b71f2d1df02a8d2a
+/moarvex-session-query/use-this-package/filters:
+  en: 1b95403461947ca1
+  zh: cffa21b03df9f0ad
+/moarvex-session-query/use-this-package/configuration:
+  en: d27b843f1d8701ba
+  zh: 71f4d03793656cb8
+/moarvex-session-query/use-this-package/failures-and-recovery:
+  en: fe410eb1234c1c45
+  zh: d2a1be75eb841be0
+/moarvex-session-query/understand-the-implementation:
+  en: 6a18034f1ccc247a
+  zh: aecd49a7b846f913
+/moarvex-session-query/understand-the-implementation/design-philosophy:
+  en: eb145b858a1a707b
+  zh: b60ec751db196dc8
+/moarvex-session-query/understand-the-implementation/source-map:
+  en: c3e235ca11691994
+  zh: 3d580260514309ce
+/moarvex-session-query/understand-the-implementation/corpus-resolution:
+  en: 3254f25af5734621
+  zh: 3f8e8e0bbb83095e
+/moarvex-session-query/understand-the-implementation/session-list-metadata:
+  en: 4d6549187812d338
+  zh: 6af07819f99763e4
+/moarvex-session-query/understand-the-implementation/observation-cache:
+  en: b7e340a2ac639f94
+  zh: 8cad9dfc513bfdc3
+/moarvex-session-query/understand-the-implementation/reads-and-traces:
+  en: 48db8eb2e3e2870a
+  zh: 3ad9150bf84e8ecc
+/moarvex-session-query/further-exploration:
+  en: 5ad70c0893b86ab3
+  zh: 4f586df1487ccc06
+/moarvex-session-query/model-experience:
+  en: dff12da8d1e64e66
+  zh: e054b0d54e29f899
+/moarvex-session-query/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: f57cc48a1b5cbfa9
+/moarvex-session-query/known-limitations-and-deferred-work:
+  en: e70a64614189c09c
+  zh: 88d2a6634385c501
+/moarvex-session-query/known-limitations-and-deferred-work/dev-note:
+  en: d2f0d68fe29fb750
+  zh: 323d21ee73a9e3f6
+/moarvex-session-query/known-limitations-and-deferred-work/dev-note/future-extractor-and-search-provider-registries:
+  en: 2764ba0a453a00cf
+  zh: 5b81e6b8c8bf624c

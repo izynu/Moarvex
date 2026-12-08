@@ -1,0 +1,26 @@
+- id: llm-deepseek
+  name: '@moarvex/llm-deepseek-api-key'
+  config:
+    thinking: enabled
+    reasoningEffort: max
+
+- id: agent-default-model
+  name: '@moarvex/agent-default-model'
+  config:
+    provider: deepseek-official
+    model: deepseek-flash
+
+- id: session-persistence-jsonl
+  name: '@moarvex/session-persistence-jsonl'
+  config:
+    root: !!js moaHomePath('sessions')
+    compression: !!js 'process.env.MOARVEX_SNAPSHOT === undefined ? ''zstd'' : ''none'''
+
+- id: system-prompt
+  config:
+    personaPrefix: 'Deployment instructions: read task.txt.'
+    personaSuffix: Deployment suffix.
+
+- insert:
+    - id: persona-section-overrides
+      name: '../../../packages/test-support/session-snapshot/tests/fixtures/persona-section-overrides.ts'

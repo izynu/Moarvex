@@ -1,0 +1,67 @@
+{
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "license": "MIT",
+  "name": "@moarvex/client-ui-creation-recommendations",
+  "description": "Body of the personalized page card: location choice, creation progress, Undo and Restore",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/client/ui-creation-recommendations"
+  },
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./locale/*.json": "./locale/*.json"
+  },
+  "moa": {
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@moarvex/client-locale",
+        "@moarvex/client-ui-action-cards"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/client-ui-renderer": "workspace:*",
+    "@moarvex/client-locale": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "react": "^19.3.1",
+    "@moarvex/creation-recommendations": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-ui-action-cards": "workspace:*",
+    "@moarvex/action-cards": "workspace:*",
+    "zod": "4.6.6",
+    "@moarvex/client-test-runtime": "workspace:*",
+    "@moarvex/session": "workspace:*"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ]
+}

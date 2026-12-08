@@ -1,0 +1,82 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/subagent/subagent-fork-in-process/README.md
+/:
+  en: a4a75d423f70c4de
+  zh: a60816274b877a80
+/moarvex-subagent-fork-in-process:
+  en: e5156290fe17db73
+  zh: 4b76cf73e027f91a
+/moarvex-subagent-fork-in-process/summary:
+  en: c14caaaf123649da
+  zh: e2e8519db08a4390
+/moarvex-subagent-fork-in-process/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-subagent-fork-in-process/use-this-package:
+  en: 5ab7881e7e847d2a
+  zh: 570a06fc02eb6cbc
+/moarvex-subagent-fork-in-process/use-this-package/when-to-choose-it:
+  en: 05090df7cc302c6a
+  zh: bd988019ba062e0a
+/moarvex-subagent-fork-in-process/use-this-package/seed-boundary:
+  en: f4dfd1ce652f019b
+  zh: 9bb75239491f07cc
+/moarvex-subagent-fork-in-process/use-this-package/minimal-configuration:
+  en: 00e4b7f3ff3d414b
+  zh: 7d5910b60860760a
+/moarvex-subagent-fork-in-process/use-this-package/what-a-fork-delegation-does:
+  en: 69aa80db5f3aff0c
+  zh: 9b3b77ea42a6f29c
+/moarvex-subagent-fork-in-process/understand-the-implementation:
+  en: 6a0fe4b9cc780aaa
+  zh: 50cd69ceb8296827
+/moarvex-subagent-fork-in-process/understand-the-implementation/design-concept:
+  en: 49c8725fee5330ed
+  zh: 9050680f2011820a
+/moarvex-subagent-fork-in-process/understand-the-implementation/source-map:
+  en: f1f45255fd9f71c1
+  zh: 9a3f016b8fe9754a
+/moarvex-subagent-fork-in-process/understand-the-implementation/run-flow:
+  en: cca92ec964b4314b
+  zh: edd8ecd4b59dbe8f
+/moarvex-subagent-fork-in-process/understand-the-implementation/lifecycle-binding:
+  en: b4dee8f57a537f0a
+  zh: 0c759154a69de3ba
+/moarvex-subagent-fork-in-process/further-exploration:
+  en: acb23e83a6df2872
+  zh: 0ba26252c4a87adb
+/moarvex-subagent-fork-in-process/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-subagent-fork-in-process/model-experience/child-agent-history-and-envelope:
+  en: 91a5bd22001586e9
+  zh: 456e5bf20881a70d
+/moarvex-subagent-fork-in-process/model-experience/child-agent-history-and-envelope/what-the-model-sees:
+  en: aa73e4e958b4d1af
+  zh: f514cf0ec0ef3ef4
+/moarvex-subagent-fork-in-process/model-experience/child-agent-history-and-envelope/token-effect:
+  en: 19b588baaa87126b
+  zh: 7010e93bbe7d71ba
+/moarvex-subagent-fork-in-process/model-experience/child-agent-history-and-envelope/kv-cache-effect:
+  en: 134fb16270979160
+  zh: 35c55414882863f5
+/moarvex-subagent-fork-in-process/model-experience/parent-tool-result-indirectly:
+  en: 75d061c2151624a7
+  zh: 71e58e020b60ff90
+/moarvex-subagent-fork-in-process/model-experience/parent-tool-result-indirectly/what-the-model-sees:
+  en: 45dd89abafe5d7f4
+  zh: 37f2eece3a8a0358
+/moarvex-subagent-fork-in-process/model-experience/parent-tool-result-indirectly/token-effect:
+  en: 8c81bab3c5d6a38a
+  zh: 44c798432a4bfdfb
+/moarvex-subagent-fork-in-process/model-experience/parent-tool-result-indirectly/kv-cache-effect:
+  en: f5d5f97a153f7c70
+  zh: 3d6bc05b9eadfbc2
+/moarvex-subagent-fork-in-process/known-limitations-and-deferred-work:
+  en: 7d0166defb0f0ab9
+  zh: c41d674ac7b73aa8
+/moarvex-subagent-fork-in-process/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

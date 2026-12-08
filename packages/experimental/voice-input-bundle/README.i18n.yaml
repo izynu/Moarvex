@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/voice-input-bundle/README.md
+/:
+  en: a610a36da32c92ad
+  zh: 19434bfe1701828d
+/moarvex-experimental-voice-input-bundle:
+  en: 198402751cc6fba1
+  zh: af409bfbbbfd791b
+/moarvex-experimental-voice-input-bundle/summary:
+  en: 1c29181a3fd5793f
+  zh: 7cf08ce00f2f6f59
+/moarvex-experimental-voice-input-bundle/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 364c80ee00a374ff
+/moarvex-experimental-voice-input-bundle/use-this-package:
+  en: b9f0368d0036df69
+  zh: fb3e09ab22db3ca9
+/moarvex-experimental-voice-input-bundle/understand-the-implementation:
+  en: 4db27ddcfbd91da2
+  zh: dbc486719c07c198
+/moarvex-experimental-voice-input-bundle/further-exploration:
+  en: ed52f372380f29f9
+  zh: 0142d61c953321f1
+/moarvex-experimental-voice-input-bundle/model-experience:
+  en: 3c5a85f8b7129ce8
+  zh: d5f491ca88d9a810
+/moarvex-experimental-voice-input-bundle/model-experience/kv-cache-effect:
+  en: b5ec79db2e1d0dbc
+  zh: e5aff567ae5ee6fc
+/moarvex-experimental-voice-input-bundle/known-limitations-and-deferred-work:
+  en: 6910ba5048ef3e05
+  zh: df80cd40c130b8a4
+/moarvex-experimental-voice-input-bundle/known-limitations-and-deferred-work/dev-note:
+  en: 0225ba087c5266f3
+  zh: 4e706f1b2b984e63

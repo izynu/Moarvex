@@ -1,0 +1,59 @@
+{
+  "name": "@moarvex/environment-ssh-config",
+  "description": "Execution environments contributed from OpenSSH configuration aliases",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/experimental/environment-ssh-config"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/environment": "workspace:*",
+    "@moarvex/environment-ssh": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/schemastery": "workspace:~",
+    "zod": "4.6.6",
+    "ssh-config": "5.3.0",
+    "@moarvex/home-paths": "workspace:*"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/cordis-plugin-include": "workspace:~",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/environment": "workspace:*",
+    "@moarvex/environment-local": "workspace:*",
+    "@moarvex/environment-ssh": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/sandbox": "workspace:*",
+    "@moarvex/sandbox-local": "workspace:*",
+    "@moarvex/sandbox-policy": "workspace:*",
+    "@moarvex/subprocess": "workspace:*",
+    "@moarvex/subprocess-local": "workspace:*"
+  }
+}

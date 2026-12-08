@@ -1,0 +1,69 @@
+{
+  "name": "@moarvex/experimental-forge-github",
+  "description": "GitHub provider for the experimental forge registry, read through the GitHub CLI on the host",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/experimental/forge-github"
+  },
+  "dependencies": {
+    "@moarvex/schemastery": "workspace:~",
+    "@moarvex/timeout": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "execa": "^10.0.1",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/experimental-forge": "workspace:*",
+    "@moarvex/experimental-forge-session": "workspace:*",
+    "@moarvex/subprocess": "workspace:*",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/settings": "workspace:*"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/experimental-forge": "workspace:*",
+    "@moarvex/experimental-forge-session": "workspace:*",
+    "@moarvex/subprocess": "workspace:*",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/settings": "workspace:*"
+  },
+  "peerDependenciesMeta": {
+    "@moarvex/experimental-forge-session": {
+      "optional": true
+    },
+    "@moarvex/cordis-plugin-loader": {
+      "optional": true
+    },
+    "@moarvex/settings": {
+      "optional": true
+    }
+  }
+}

@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-directory-picker-browse/README.md
+/:
+  en: 57fb7fb86cc5f759
+  zh: 99cb18c53691e04d
+/moarvex-client-ui-directory-picker-browse:
+  en: 00875d06991faaab
+  zh: f0acf1f88b742ed6
+/moarvex-client-ui-directory-picker-browse/summary:
+  en: fce0c8b97fe552ce
+  zh: 2efb3e50ee0e05a9
+/moarvex-client-ui-directory-picker-browse/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-client-ui-directory-picker-browse/use-this-package:
+  en: cb5f51a5e0ff2a35
+  zh: 458f29dd36ae4e6c
+/moarvex-client-ui-directory-picker-browse/use-this-package/navigating-and-creating:
+  en: 18e10884b02f288f
+  zh: 06debd0a4a88bdac
+/moarvex-client-ui-directory-picker-browse/understand-the-implementation:
+  en: 165a353f2283274e
+  zh: 944839c5c41a5235
+/moarvex-client-ui-directory-picker-browse/further-exploration:
+  en: 2b949b521217bcf1
+  zh: 1e8d153f5d25c1fd
+/moarvex-client-ui-directory-picker-browse/model-experience:
+  en: 3bcc2b54b66f366e
+  zh: 489716ece3a4ef2a
+/moarvex-client-ui-directory-picker-browse/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: f57cc48a1b5cbfa9
+/moarvex-client-ui-directory-picker-browse/known-limitations-and-deferred-work:
+  en: 20e381071e1644e2
+  zh: 9260bcb09a52dd8c
+/moarvex-client-ui-directory-picker-browse/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

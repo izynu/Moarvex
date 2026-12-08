@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.1-alpha.1/instruction-home-override/guide.md
+/:
+  en: c6caa6e708b7cc8a
+  zh: ac0f8aca3aabd9af
+/instruction-loading-resolves-one-harness-home:
+  en: acf49372ba236051
+  zh: c923e516ab1baf7d
+/instruction-loading-resolves-one-harness-home/change:
+  en: 02cc70dc8ab0382e
+  zh: 30ec4ed4f4c2c3c5
+/instruction-loading-resolves-one-harness-home/migration:
+  en: 9898eacc66f51cb3
+  zh: 6235115bd43cdbbe

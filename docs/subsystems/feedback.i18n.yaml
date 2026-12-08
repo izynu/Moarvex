@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for feedback.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/feedback.md
+/message-feedback:
+  en: e395302ab96c95f0
+  zh: f27af7454b91f356
+/message-feedback/public-types:
+  en: 514e3a869e355a86
+  zh: 4b6f416f8ff3847f
+/message-feedback/session-feedback-types:
+  en: dacd5384864a040f
+  zh: 1912000a5d76c277
+/message-feedback/data-and-concurrency:
+  en: fc0e4bf7f242b06c
+  zh: 994da604e59f50af
+/message-feedback/target-and-lifecycle-authority:
+  en: 94a29fa6ef7859df
+  zh: 5a4d5594d8359740
+/message-feedback/persistence-and-remote-contract:
+  en: 22ee3491bdc8e55f
+  zh: 476d5e76b8726c71
+/message-feedback/web-surface:
+  en: a91cc72f8dfd09a7
+  zh: 8b6c1c30f22f0ddf
+/message-feedback/boundaries-and-limitations:
+  en: 3bf794d8f4e6213d
+  zh: a771a39ffa7efad0
+/message-feedback/feedback-in-exported-session-logs:
+  en: 047b9c43854c4c58
+  zh: c38d081d0f15de9f

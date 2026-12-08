@@ -1,0 +1,61 @@
+# Bilingual-pair consistency record for 2026-11-11-deepseek-chat-export-import.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-11-11-deepseek-chat-export-import.md
+/agent-note-import-deepseek-website-chat-exports:
+  en: bf955aa020f574fc
+  zh: b599ab982c610be0
+/agent-note-import-deepseek-website-chat-exports/problem:
+  en: 439e9cfa48a767dd
+  zh: 931a54a30ea9bcda
+/agent-note-import-deepseek-website-chat-exports/decision:
+  en: ec2cabfe0ed69a70
+  zh: 7d581393297d7fac
+/agent-note-import-deepseek-website-chat-exports/decision/user-flow:
+  en: cb45776d16b4a72c
+  zh: e7979c823004594b
+/agent-note-import-deepseek-website-chat-exports/decision/package-layout:
+  en: 08f6a8305084e5b3
+  zh: 779f957ba5193525
+/agent-note-import-deepseek-website-chat-exports/decision/host-route-and-remote:
+  en: ff13a60cd73612a1
+  zh: a0e625b6d7e05041
+/agent-note-import-deepseek-website-chat-exports/decision/reading-the-export:
+  en: 5069430168c5ae98
+  zh: dc086ec1f236be9a
+/agent-note-import-deepseek-website-chat-exports/decision/selecting-the-conversations:
+  en: 4628cc1e25d90a26
+  zh: 8649b3e0b0210510
+/agent-note-import-deepseek-website-chat-exports/decision/linearizing-the-message-tree-selectbranch:
+  en: 4ee78fb3a40ded8e
+  zh: 3fda20e2db2cd37d
+/agent-note-import-deepseek-website-chat-exports/decision/message-chain-to-session-events-convertconversation:
+  en: 34dd73cc4463b248
+  zh: 229511e1d96b8a0f
+/agent-note-import-deepseek-website-chat-exports/decision/fragment-mapping:
+  en: c9492203ee007897
+  zh: 31679cbcd39f3351
+/agent-note-import-deepseek-website-chat-exports/decision/reply-status-mapping:
+  en: a2ce8fc69fb38cd3
+  zh: b65234fce7922b96
+/agent-note-import-deepseek-website-chat-exports/decision/session-writes:
+  en: a5d65147c90f7465
+  zh: 97e342eea5436466
+/agent-note-import-deepseek-website-chat-exports/decision/client:
+  en: c074ae5402dffd88
+  zh: e6acf0700acbc4db
+/agent-note-import-deepseek-website-chat-exports/decision/realization:
+  en: 8803b6ec2edc20e3
+  zh: 43dfee5ffcfff4a2
+/agent-note-import-deepseek-website-chat-exports/decision/images:
+  en: b8da41d4d8189b66
+  zh: 863ff87eb1ed929e
+/agent-note-import-deepseek-website-chat-exports/decision/testing:
+  en: ae5d99a5a7bc6616
+  zh: 31aff81caf4e8aee
+/agent-note-import-deepseek-website-chat-exports/alternatives-considered:
+  en: a99878bf83edfc31
+  zh: c680fe9beece1961
+/agent-note-import-deepseek-website-chat-exports/consequences:
+  en: 04445064665b3334
+  zh: 4f69bff02daff638

@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/api/job-controller/README.md
+/:
+  en: f93b976ffb43210a
+  zh: a2959c2d0cee4154
+/job-controller:
+  en: f734aad76c486317
+  zh: cd61edf3080b9955
+/job-controller/summary:
+  en: 0d5110fb2c0d082b
+  zh: ad62d60ea531932b
+/job-controller/table-of-contents:
+  en: 4e53164159b5ce41
+  zh: 89582dc0294d0776
+/job-controller/use-this-package:
+  en: b7495122959f3546
+  zh: cb4e74a6b4ec140c
+/job-controller/use-this-package/config:
+  en: e44d7310eff72d78
+  zh: 85bf4043b348c1e0
+/job-controller/model-experience:
+  en: 88c737c7128cdd09
+  zh: 7401c25d44a726db
+/job-controller/model-experience/kv-cache-effect:
+  en: e71bac9439326121
+  zh: 9f1a50f452658818
+/job-controller/known-limitations-and-deferred-work:
+  en: c0f98753f7ba6b9b
+  zh: 4022148512051bfe
+/job-controller/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

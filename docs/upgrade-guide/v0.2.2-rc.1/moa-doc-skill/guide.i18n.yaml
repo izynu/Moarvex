@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.2-rc.1/moa-doc-skill/guide.md
+/:
+  en: 2f38fecdf704f594
+  zh: 823bdd417247d704
+/moa-doc-replaces-the-creator-mode-skills:
+  en: 6f62e4b5fde35980
+  zh: 17330d398b945670
+/moa-doc-replaces-the-creator-mode-skills/change:
+  en: 88133c164192eaeb
+  zh: eec3e5f21a787ff8
+/moa-doc-replaces-the-creator-mode-skills/migration:
+  en: 0bfa6e76c653a9f8
+  zh: 2b67ad09031af2b5

@@ -1,0 +1,94 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/connector/feishu/README.md
+/:
+  en: 2264374cd0367ea0
+  zh: 44bbf2e3b393d790
+/moarvex-feishu:
+  en: d515018932a305c1
+  zh: c10e4aad4f3eef80
+/moarvex-feishu/summary:
+  en: 4f1c00bf23753b99
+  zh: 8beacb2bbe188e2c
+/moarvex-feishu/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-feishu/use-this-package:
+  en: bbff250eba0f1b89
+  zh: 0a618f05cc88ee2b
+/moarvex-feishu/use-this-package/install-into-a-profile:
+  en: c9c442dc5fae638f
+  zh: 9545c5296e364d0f
+/moarvex-feishu/use-this-package/download-of-a-missing-cli:
+  en: a46ae834e8d2a406
+  zh: 8f45d8c75684af46
+/moarvex-feishu/use-this-package/what-you-get:
+  en: 841b50c329791ac8
+  zh: 0ed710e724673e44
+/moarvex-feishu/use-this-package/account-operations:
+  en: 46843776565b6e38
+  zh: 821b1e1f3a64eb55
+/moarvex-feishu/use-this-package/configure:
+  en: 238a1c573c5a3288
+  zh: 8aca9094f226c0f7
+/moarvex-feishu/understand-the-implementation:
+  en: 9c56f6edcd6379e4
+  zh: 3957c2e4e031629c
+/moarvex-feishu/further-exploration:
+  en: 71db25ba8cc66aab
+  zh: 80c3087aa493be8d
+/moarvex-feishu/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-feishu/model-experience/skill-catalog-entry:
+  en: a861712b6b65f49a
+  zh: 3447e587c56a25d6
+/moarvex-feishu/model-experience/skill-catalog-entry/what-the-model-sees:
+  en: ee4b4d90f5c598ba
+  zh: 41ac55fd0428f642
+/moarvex-feishu/model-experience/skill-catalog-entry/what-the-model-sees/catalog-description:
+  en: 8ff7f9b51a85c5b5
+  zh: 55e58973015e27f7
+/moarvex-feishu/model-experience/skill-catalog-entry/token-effect:
+  en: 1da22c82cb1a2086
+  zh: 9939ba273214f65f
+/moarvex-feishu/model-experience/skill-catalog-entry/kv-cache-effect:
+  en: 0649c73c3c77b9b4
+  zh: f0e2d248e1bc0dd3
+/moarvex-feishu/model-experience/loaded-skill-body:
+  en: 8955ac196848e69f
+  zh: 54aa7db097eafd3c
+/moarvex-feishu/model-experience/loaded-skill-body/what-the-model-sees:
+  en: 1dc7decace373636
+  zh: b30cdad4368cc047
+/moarvex-feishu/model-experience/loaded-skill-body/token-effect:
+  en: f19372aa372976da
+  zh: 647eef6b6980db49
+/moarvex-feishu/model-experience/loaded-skill-body/kv-cache-effect:
+  en: 1f6b842a95e14ce4
+  zh: 0d57cdec5e828828
+/moarvex-feishu/model-experience/cli-path:
+  en: b5fed52af6c0d771
+  zh: 25b7aa5297583030
+/moarvex-feishu/model-experience/cli-path/what-the-model-sees:
+  en: 80e3324438e00b2d
+  zh: d83c6ec3814d7eb7
+/moarvex-feishu/model-experience/cli-path/what-the-model-sees/runtime-context-entry:
+  en: c91314832f78f460
+  zh: aac156ea0b5b816a
+/moarvex-feishu/model-experience/cli-path/what-the-model-sees/runtime-context-entry-on-windows:
+  en: 54f899bbaf7ed198
+  zh: 31256473a192427b
+/moarvex-feishu/model-experience/cli-path/token-effect:
+  en: 2952585b710ffd05
+  zh: 6e93e58b6256d534
+/moarvex-feishu/model-experience/cli-path/kv-cache-effect:
+  en: e6d8593416cb392e
+  zh: eadd5d656866b7eb
+/moarvex-feishu/known-limitations-and-deferred-work:
+  en: 7525406728a511a8
+  zh: a4146d083ca16fef
+/moarvex-feishu/known-limitations-and-deferred-work/dev-note:
+  en: 84119ac4f878e897
+  zh: 1a9c4f3f96cc9663

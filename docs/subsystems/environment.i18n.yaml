@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for environment.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/environment.md
+/execution-environments:
+  en: b84cdd0c9ae4651d
+  zh: 3addae3c3348d324
+/execution-environments/registry:
+  en: a8f3675b3334b779
+  zh: 8c5563b30cca5071
+/execution-environments/definitions-and-runs:
+  en: 127243f9904baa10
+  zh: 99a0d1c379c0f9c2
+/execution-environments/handshake:
+  en: 9ee100dec8e8a034
+  zh: 36a0262c11fdc65e
+/execution-environments/sandbox-policy:
+  en: 270e7d450774be78
+  zh: fe41b8f7b987e71f

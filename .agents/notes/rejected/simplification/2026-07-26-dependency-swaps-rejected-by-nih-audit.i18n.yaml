@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for 2026-07-26-dependency-swaps-rejected-by-nih-audit.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/rejected/simplification/2026-07-26-dependency-swaps-rejected-by-nih-audit.md
+/agent-note-dependency-swaps-rejected-by-the-2026-07-nih-audit:
+  en: 5fbeae8844242186
+  zh: 5756aee3f4f66603
+/agent-note-dependency-swaps-rejected-by-the-2026-07-nih-audit/problem:
+  en: 937cd8d29904ad8b
+  zh: be3809df6647cb6a
+/agent-note-dependency-swaps-rejected-by-the-2026-07-nih-audit/proposal:
+  en: dcc080b5aa47e6af
+  zh: b7274fa7d74ddbfa
+/agent-note-dependency-swaps-rejected-by-the-2026-07-nih-audit/alternatives-considered:
+  en: 229a0110ca47384e
+  zh: 3f86f858d56190c5

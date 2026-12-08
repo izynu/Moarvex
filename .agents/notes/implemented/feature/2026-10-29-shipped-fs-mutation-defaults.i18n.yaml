@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-10-29-shipped-fs-mutation-defaults.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-10-29-shipped-fs-mutation-defaults.md
+/agent-note-shipped-filesystem-mutation-defaults:
+  en: 750aaead9d8b4bb5
+  zh: 095b7e7564140a75
+/agent-note-shipped-filesystem-mutation-defaults/problem:
+  en: 08eb9a9439d92d27
+  zh: 2ea7afc22b5ecb15
+/agent-note-shipped-filesystem-mutation-defaults/decision:
+  en: 219d4c23d25cf205
+  zh: 74227be1f3ba7aed
+/agent-note-shipped-filesystem-mutation-defaults/alternatives-considered:
+  en: 8c554d359b7a9203
+  zh: e14a32c43bd54890
+/agent-note-shipped-filesystem-mutation-defaults/consequences:
+  en: c29b81259aeb242a
+  zh: be9b3350e1532af1
+/agent-note-shipped-filesystem-mutation-defaults/testing:
+  en: 780fb9ea6063404a
+  zh: a62ba3e62ec30af8

@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/im-telegram-store/README.md
+/:
+  en: da514987e0b07c75
+  zh: 4f2d28401a4437ce
+/moarvex-im-telegram-store:
+  en: 7ac7e8b7b0fcf828
+  zh: 9bbf94c084868530
+/moarvex-im-telegram-store/summary:
+  en: 199cef69c2b74044
+  zh: 8900679d24c7a876
+/moarvex-im-telegram-store/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 4ebceb2533647b32
+/moarvex-im-telegram-store/use-this-package:
+  en: c18b19d34824f763
+  zh: b67889c9078e1355
+/moarvex-im-telegram-store/understand-the-implementation:
+  en: ec701c7ed619206c
+  zh: d06c9d876ce3a4e1
+/moarvex-im-telegram-store/understand-the-implementation/source-map:
+  en: 4c6e00c1c9f0f52a
+  zh: 9673950765a5fdb7
+/moarvex-im-telegram-store/further-exploration:
+  en: fb2e78da9360f82e
+  zh: 9853189b69cbde23
+/moarvex-im-telegram-store/model-experience:
+  en: 1b3c6ebc4491f9d1
+  zh: d05936afcd066071
+/moarvex-im-telegram-store/model-experience/kv-cache-effect:
+  en: 34f5d4355389a623
+  zh: fe3d222bb8c4c780
+/moarvex-im-telegram-store/known-limitations-and-deferred-work:
+  en: 53c7aed9a3ce6da4
+  zh: 323d4d2767e26c4d
+/moarvex-im-telegram-store/known-limitations-and-deferred-work/dev-note:
+  en: 75ff90fa170b9fd6
+  zh: 3fe90e58e081c582

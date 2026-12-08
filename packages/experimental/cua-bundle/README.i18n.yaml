@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/cua-bundle/README.md
+/:
+  en: 0df5d6f2b9e2ac15
+  zh: d0a9bd1f4e172d25
+/moarvex-cua-bundle:
+  en: bf13a481b4fce05d
+  zh: c0742294f49bc370
+/moarvex-cua-bundle/summary:
+  en: 49332aa1d2453787
+  zh: ccfa9923db6e2c71
+/moarvex-cua-bundle/table-of-contents:
+  en: b563e4ec4727d0de
+  zh: d0228da978238e05
+/moarvex-cua-bundle/use-this-package:
+  en: dbf93a1d189ae806
+  zh: 0d0ce9830f823238
+/moarvex-cua-bundle/understand-the-implementation:
+  en: e12bbf27fa7830a7
+  zh: eea950c90f7687cd
+/moarvex-cua-bundle/further-exploration:
+  en: 61c1eefc283e97ed
+  zh: 7ef0c7e41f2e2a13
+/moarvex-cua-bundle/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-cua-bundle/model-experience/computer-use-across-presets:
+  en: b59f3023a8494477
+  zh: 72f91459a6b94e0a
+/moarvex-cua-bundle/model-experience/computer-use-across-presets/what-the-model-sees:
+  en: 1eee03c92f14eb8a
+  zh: 0c642b2fa0a36c5d
+/moarvex-cua-bundle/model-experience/computer-use-across-presets/token-effect:
+  en: dd5821cb31405880
+  zh: d3b529cee8233dbf
+/moarvex-cua-bundle/model-experience/computer-use-across-presets/kv-cache-effect:
+  en: f818723a618d1917
+  zh: 362d5d51d05e56b1
+/moarvex-cua-bundle/known-limitations-and-deferred-work:
+  en: a38c18e5920c98dc
+  zh: 9c1ed2908b8f2d68
+/moarvex-cua-bundle/known-limitations-and-deferred-work/dev-note:
+  en: 0a1253c6f7b5e8b9
+  zh: ce96645b3e75874e

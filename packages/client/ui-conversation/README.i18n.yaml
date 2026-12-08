@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-conversation/README.md
+/:
+  en: 0ca51f37788dcbdb
+  zh: 14d73c6bc8d4e17f
+/moarvex-client-ui-conversation:
+  en: 22358d24e75013c4
+  zh: cfa188f0d0d18757
+/moarvex-client-ui-conversation/summary:
+  en: 8811c28013fdc6dc
+  zh: 0a86edc422b38ba8
+/moarvex-client-ui-conversation/table-of-contents:
+  en: eef4f18c3972ccc4
+  zh: 6be65c6ac84ce497
+/moarvex-client-ui-conversation/conversation-assembly:
+  en: 02a51fcb0a4f33a2
+  zh: 66d81071e1d8bbda
+/moarvex-client-ui-conversation/sent-user-text:
+  en: 93b944a53be40f1b
+  zh: 9ab10d73cbac7e0e
+/moarvex-client-ui-conversation/shell-and-standard-props:
+  en: bc209213bd5a2a0d
+  zh: 0e9725563e42d43e
+/moarvex-client-ui-conversation/shell-and-standard-props/control-geometry:
+  en: 876be274c65b56d9
+  zh: c3adbf5a16e0e38e
+/moarvex-client-ui-conversation/temporary-composer-entries:
+  en: e581e353ae58f59a
+  zh: 8756631b506e52cb
+/moarvex-client-ui-conversation/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-client-ui-conversation/model-experience/manual-continuation-request:
+  en: 6a7ae99570c9c007
+  zh: 26e86063e97d82c7
+/moarvex-client-ui-conversation/model-experience/manual-continuation-request/what-the-model-sees:
+  en: 017391d7ad0f9eb7
+  zh: 2693ed29d44b1164
+/moarvex-client-ui-conversation/model-experience/manual-continuation-request/token-effect:
+  en: 517c56dbd522c929
+  zh: 55fa3a02d026e36a
+/moarvex-client-ui-conversation/model-experience/manual-continuation-request/kv-cache-effect:
+  en: f8621bbc481c26ae
+  zh: 5be844989dc80803
+/moarvex-client-ui-conversation/known-limitations-and-deferred-work:
+  en: 1f24834eb196212a
+  zh: 567046b031222549
+/moarvex-client-ui-conversation/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

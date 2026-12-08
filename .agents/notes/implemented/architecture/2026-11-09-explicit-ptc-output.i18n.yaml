@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-09-explicit-ptc-output.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-09-explicit-ptc-output.md
+/agent-note-explicit-text-and-image-output-in-ptc:
+  en: d3059dd106a24099
+  zh: 562e458c73d3ea4a
+/agent-note-explicit-text-and-image-output-in-ptc/problem:
+  en: 51667474a3f9053d
+  zh: 70c6af69e943f4f5
+/agent-note-explicit-text-and-image-output-in-ptc/decision:
+  en: 9aa9b74c66aef24b
+  zh: 2cc5c7e58b5cc911
+/agent-note-explicit-text-and-image-output-in-ptc/alternatives-considered:
+  en: cfbca328947567f3
+  zh: 3b2f619365d2250e
+/agent-note-explicit-text-and-image-output-in-ptc/consequences:
+  en: ddf8cc8192597c00
+  zh: 5065beb17112c0b7

@@ -1,0 +1,64 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/attachment/attachment-local/README.md
+/:
+  en: f235d0c0298d7d6b
+  zh: 37c67395a9edc51c
+/moarvex-attachment-local:
+  en: fb8b249b4567f239
+  zh: aaad16d5d8e3aa2b
+/moarvex-attachment-local/summary:
+  en: 6a5f7b45b9b9675e
+  zh: 06b3bf491c5ef3a8
+/moarvex-attachment-local/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-attachment-local/use-this-package:
+  en: 912a19be4b59ff8a
+  zh: 9c14694cf2ebbaf2
+/moarvex-attachment-local/use-this-package/minimal-configuration:
+  en: 74a6a7b564666866
+  zh: 5a33024fce3c2fc3
+/moarvex-attachment-local/use-this-package/where-your-images-are-stored-and-how-long-they-last:
+  en: 6e278a436dbb73e7
+  zh: ac9e9678b75f905f
+/moarvex-attachment-local/use-this-package/what-happens-when-you-attach-an-image:
+  en: 75ba799b1e4edba4
+  zh: 06c5f76200e8da8a
+/moarvex-attachment-local/use-this-package/request-image-byte-limits:
+  en: d2ad0b047828baf8
+  zh: 9c22a4b87fafdbec
+/moarvex-attachment-local/use-this-package/what-can-go-wrong:
+  en: 377696b2dc08b170
+  zh: 6b831ef31c93f712
+/moarvex-attachment-local/understand-the-implementation:
+  en: e44b0aa3e234a0ef
+  zh: b7dd6829478eb7f1
+/moarvex-attachment-local/understand-the-implementation/design-decisions:
+  en: dcd9857653645420
+  zh: a27259a09f17465d
+/moarvex-attachment-local/understand-the-implementation/write-and-read-paths:
+  en: 9b703bf522086b5b
+  zh: bd2bde0f0fb6edf2
+/moarvex-attachment-local/understand-the-implementation/source-map:
+  en: 05af85aa85934d01
+  zh: 1c89e80d496dc0a3
+/moarvex-attachment-local/further-exploration:
+  en: 393c25e49ecfb122
+  zh: 5445c5a9e3d77464
+/moarvex-attachment-local/model-experience:
+  en: 2e18b3dfbc5af126
+  zh: aaee1745632c561a
+/moarvex-attachment-local/model-experience/kv-cache-effect:
+  en: 64670486210bdab7
+  zh: 44c988dd6268c1ff
+/moarvex-attachment-local/known-limitations-and-deferred-work:
+  en: 46a33da5b3740127
+  zh: c3ac244228b81d8f
+/moarvex-attachment-local/known-limitations-and-deferred-work/dev-note:
+  en: d56846da29ad869c
+  zh: 41e655e01351fd1d
+/moarvex-attachment-local/known-limitations-and-deferred-work/dev-note/future-retention-and-remote-storage:
+  en: b3570c2a4551cf30
+  zh: 5919b7f39c370860

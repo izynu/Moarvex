@@ -1,0 +1,81 @@
+{
+  "name": "@moarvex/user-questions",
+  "description": "Abstract user-questions seam (ctx.userQuestions) for asking the human during agent runs",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/interaction/user-questions"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts",
+      "default": "./lib/types/types.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./typert": {
+      "types": "./lib/typert.host.d.ts",
+      "default": "./lib/typert.host.js"
+    },
+    "./remote": {
+      "types": "./lib/typert.remote-client.d.ts",
+      "default": "./lib/typert.remote-client.js"
+    },
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "lib/typert.host.js",
+    "lib/typert.host.d.ts",
+    "lib/typert.remote-client.js",
+    "lib/typert.remote-client.d.ts",
+    "lib/typert.remote-client.d.ts.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/scope": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/typert-protocol": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-projection": "workspace:*"
+  },
+  "devDependencies": {
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/error": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/scope": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/tool-registry-ptc": "workspace:*",
+    "@moarvex/typert-protocol": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/session-persistence-jsonl": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/brand": "workspace:*",
+    "zod": "4.6.6",
+    "@moarvex/schemastery": "workspace:~"
+  }
+}

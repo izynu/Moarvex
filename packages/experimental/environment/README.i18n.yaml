@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/environment/README.md
+/:
+  en: a7164eda1a483aec
+  zh: 70bba1f871d3091a
+/moarvex-environment:
+  en: ac6efa31e3114719
+  zh: 8d88a7280ff1f180
+/moarvex-environment/summary:
+  en: c7b7979eca6990bd
+  zh: 98d1bc8af194d894
+/moarvex-environment/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 5b6bd00fce5371c3
+/moarvex-environment/use-this-package:
+  en: 8a5b458d7a384603
+  zh: 477df7cf1bdcca43
+/moarvex-environment/use-this-package/configuration:
+  en: 519ae5e434ee7b41
+  zh: 9b63ec933f37bf4d
+/moarvex-environment/use-this-package/registry-and-execution:
+  en: a16e7c60928ccef2
+  zh: d6f9756c9c30bb48
+/moarvex-environment/use-this-package/cancellation-and-failures:
+  en: 99d31e6f99a7e16e
+  zh: 2b9e73c4e5d6ce80
+/moarvex-environment/use-this-package/execution-daemon:
+  en: fce17ca7483157e2
+  zh: f54e29a35099a56e
+/moarvex-environment/understand-the-implementation:
+  en: 38e9ae575bad2ee5
+  zh: 94e6fac12aba15f2
+/moarvex-environment/further-exploration:
+  en: 797c4e29d878ae9e
+  zh: 85a1d2376dca4b36
+/moarvex-environment/model-experience:
+  en: 1611b292afcdef51
+  zh: 6fa9b0421b7eeb89
+/moarvex-environment/model-experience/kv-cache-effect:
+  en: 4f912e6f343086de
+  zh: e47433bfe6f08594
+/moarvex-environment/known-limitations-and-deferred-work:
+  en: bbe19b1718392541
+  zh: 28f7d995425a2448
+/moarvex-environment/known-limitations-and-deferred-work/dev-note:
+  en: 5e19906a3406b890
+  zh: 8fefcc69bb469071

@@ -1,0 +1,86 @@
+{
+  "name": "@moarvex/client-ui-session-panel",
+  "description": "Floating Session panel opened from the Session header, composed of sections that plugins register",
+  "version": "0.2.3-alpha.4",
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/client/ui-session-panel"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/api-remotes": "workspace:*",
+    "@moarvex/api-session-controller": "workspace:*",
+    "@moarvex/api-workspace-controller": "workspace:*",
+    "@moarvex/client-connection": "workspace:*",
+    "@moarvex/client-locale": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-test-runtime": "workspace:*",
+    "@moarvex/client-ui-chat": "workspace:*",
+    "@moarvex/client-ui-context-menu": "workspace:*",
+    "@moarvex/client-ui-conversation": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "@moarvex/client-ui-renderer": "workspace:*",
+    "@moarvex/client-ui-session": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/util-workspace-path": "workspace:*",
+    "@moarvex/working-directory": "workspace:*",
+    "@moarvex/workspace": "workspace:*",
+    "@testing-library/react": "^16.3.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "@moarvex/client-ui-responsive": "workspace:*"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "moa": {
+    "client": {
+      "inject": [
+        "@moarvex/api-remotes",
+        "@moarvex/client-connection",
+        "@moarvex/client-locale",
+        "@moarvex/client-ui-chat",
+        "@moarvex/client-ui-context-menu",
+        "@moarvex/client-ui-conversation",
+        "@moarvex/client-ui-primitives",
+        "@moarvex/client-ui-responsive"
+      ],
+      "platform": "web"
+    }
+  }
+}

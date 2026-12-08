@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for 2026-08-25-session-observations-and-projection-owned-client-state.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-08-25-session-observations-and-projection-owned-client-state.md
+/agent-note-session-observations-and-projection-owned-client-state:
+  en: f8adcb70aa5e59ed
+  zh: 3799792a1ab82d03
+/agent-note-session-observations-and-projection-owned-client-state/problem:
+  en: af1f72affe6ae77e
+  zh: 3d76b6310bc572b1
+/agent-note-session-observations-and-projection-owned-client-state/decision:
+  en: 00e13f9c63b7820a
+  zh: b043556c3b8d9f50
+/agent-note-session-observations-and-projection-owned-client-state/decision/data-flow:
+  en: 480284ae1a6ce210
+  zh: d42c72ada9f019f8
+/agent-note-session-observations-and-projection-owned-client-state/decision/observation-is-the-point-read-unit:
+  en: b8d9a88181b59ee7
+  zh: 4a41015dc5bd77ca
+/agent-note-session-observations-and-projection-owned-client-state/decision/source-resolution-and-lifetime:
+  en: 7b5cac4872040d3c
+  zh: 93f1850bd19ca07c
+/agent-note-session-observations-and-projection-owned-client-state/decision/projection-execution-boundary:
+  en: fbf8a883197a75fd
+  zh: 4c5b323cefa1045d
+/agent-note-session-observations-and-projection-owned-client-state/decision/read-audiences:
+  en: c6769681ca0e7ce3
+  zh: aac0079dc1b68111
+/agent-note-session-observations-and-projection-owned-client-state/decision/replayable-client-facts-are-projection-owned:
+  en: efded09f0cd30a8e
+  zh: 5e16580a39ff3359
+/agent-note-session-observations-and-projection-owned-client-state/decision/client-merge-rules:
+  en: 91f22851de96bf06
+  zh: 62df84e6c3a3ae62
+/agent-note-session-observations-and-projection-owned-client-state/decision/domain-applications:
+  en: 4ac1e1e872eac4cc
+  zh: 969856ad9241ced8
+/agent-note-session-observations-and-projection-owned-client-state/decision/failure-and-readiness-boundaries:
+  en: 0f90a8bccedf9e71
+  zh: 8452dfdf0af00fb3
+/agent-note-session-observations-and-projection-owned-client-state/decision/ownership-matrix:
+  en: c5a6ce57e5676b2f
+  zh: f186f9d17dc017e1
+/agent-note-session-observations-and-projection-owned-client-state/decision/extension-rules:
+  en: 110ca8005f618ad1
+  zh: 8f3e83d59334b278
+/agent-note-session-observations-and-projection-owned-client-state/decision/relationship-to-existing-decisions:
+  en: 45441e6fe15fe78b
+  zh: 2c0cace7b2cfb2ae
+/agent-note-session-observations-and-projection-owned-client-state/verification:
+  en: 29f364d1031b7d85
+  zh: 2b193ceb52fb0406
+/agent-note-session-observations-and-projection-owned-client-state/alternatives-considered:
+  en: 90574351058d5d8c
+  zh: 6aa514cf47495ed2
+/agent-note-session-observations-and-projection-owned-client-state/consequences:
+  en: e1f8bd8fa68de603
+  zh: 5afcd06f2611bc1e

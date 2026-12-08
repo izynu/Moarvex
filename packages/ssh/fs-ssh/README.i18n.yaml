@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/ssh/fs-ssh/README.md
+/:
+  en: 7ee4b79f88be1b77
+  zh: 915152892d037c3c
+/moarvex-fs-ssh:
+  en: 389bd1b6ef38d9ef
+  zh: 35b82ae2ae9e325e
+/moarvex-fs-ssh/summary:
+  en: 4d2ebe2522fcd90a
+  zh: 62172411b552c1f0
+/moarvex-fs-ssh/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 725b47765ee8f30b
+/moarvex-fs-ssh/use-this-package:
+  en: 4232d40829a132da
+  zh: bc503d240a94470c
+/moarvex-fs-ssh/understand-the-implementation:
+  en: 98a20a5f808f2f09
+  zh: 8ecad8c3996386c3
+/moarvex-fs-ssh/further-exploration:
+  en: 4ebff7306fd22133
+  zh: b70ee75ede584ac2
+/moarvex-fs-ssh/model-experience:
+  en: f8b078c320d36749
+  zh: 5a0f4d1b72574d72
+/moarvex-fs-ssh/model-experience/kv-cache-effect:
+  en: 21f304c66e5ba98b
+  zh: 18185d5b164f8216
+/moarvex-fs-ssh/known-limitations-and-deferred-work:
+  en: 2e75cffd2ab863d6
+  zh: f8fdbabe27082f08
+/moarvex-fs-ssh/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

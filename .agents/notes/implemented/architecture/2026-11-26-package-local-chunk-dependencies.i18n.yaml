@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-11-26-package-local-chunk-dependencies.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-26-package-local-chunk-dependencies.md
+/agent-note-package-local-chunk-dependencies:
+  en: f10f102ff7ccf512
+  zh: 1f6bda99f41ce63e
+/agent-note-package-local-chunk-dependencies/problem:
+  en: 699e528c7269c0a8
+  zh: 3f542a914d3fbd16
+/agent-note-package-local-chunk-dependencies/decision:
+  en: 5e2b0cee4fa40650
+  zh: d017ebcaba19ee10
+/agent-note-package-local-chunk-dependencies/alternatives-considered:
+  en: fa1b734a16a83dad
+  zh: c0f51477e123a8f9
+/agent-note-package-local-chunk-dependencies/consequences:
+  en: 90a70c4127a31e0a
+  zh: 7874aabdd89159b2
+/agent-note-package-local-chunk-dependencies/testing:
+  en: 5efdb48c7772afa9
+  zh: f81468f7d27cac8d

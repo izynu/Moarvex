@@ -1,0 +1,76 @@
+{
+  "name": "@moarvex/client-ui-sidebar-browser",
+  "description": "Sandboxed Web browser tabs for the right Sidebar",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/client/ui-sidebar-browser"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "moa": {
+    "client": {
+      "inject": [
+        "@moarvex/api-workspace-controller",
+        "@moarvex/client-ui-sidebar-right",
+        "@moarvex/client-ui-session"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/api-workspace-controller": "workspace:*",
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/client-locale": "workspace:*",
+    "@moarvex/client-shortcuts": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-ui-dockkit": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "@moarvex/client-ui-renderer": "workspace:*",
+    "@moarvex/client-ui-session": "workspace:*",
+    "@moarvex/client-ui-sidebar-right": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@testing-library/react": "^16.3.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ]
+}

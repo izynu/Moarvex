@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for 2026-09-22-fatal-diagnostics-and-crash-reports.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-22-fatal-diagnostics-and-crash-reports.md
+/agent-note-fatal-diagnostics-and-desktop-crash-reports:
+  en: 8ccf12d8157b3292
+  zh: 0999cb29d10e0e6b
+/agent-note-fatal-diagnostics-and-desktop-crash-reports/problem:
+  en: dfa12c33fa2192c8
+  zh: fe21eaa2dceaa674
+/agent-note-fatal-diagnostics-and-desktop-crash-reports/decision:
+  en: 124e6ea46af1a56d
+  zh: 8c5f3483f02f7906
+/agent-note-fatal-diagnostics-and-desktop-crash-reports/relationship-to-earlier-decisions:
+  en: 8a92fe8b677eebbd
+  zh: 5b3442e03efdb0dc
+/agent-note-fatal-diagnostics-and-desktop-crash-reports/relationship-to-the-desktop-logging-design:
+  en: 5eca6e293b5d1529
+  zh: 6741df77d3fec387
+/agent-note-fatal-diagnostics-and-desktop-crash-reports/testing:
+  en: 1e650d50fbc788eb
+  zh: 80df9e7989da6b20
+/agent-note-fatal-diagnostics-and-desktop-crash-reports/consequences:
+  en: a9bf0176caf92221
+  zh: 169d31d00bd28585
+/agent-note-fatal-diagnostics-and-desktop-crash-reports/alternatives-considered:
+  en: 5b5cf601759d1ff1
+  zh: 2171128e2b3aa799

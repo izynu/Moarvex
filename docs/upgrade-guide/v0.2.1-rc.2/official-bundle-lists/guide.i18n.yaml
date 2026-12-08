@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.1-rc.2/official-bundle-lists/guide.md
+/:
+  en: 2c68b9da5f96112b
+  zh: b52fa3bfbfd4ba30
+/import-bundle-lists-from-moarvex-official-bundles:
+  en: c16fcb8966d4fbb5
+  zh: 26c54bfa2fbb6c8f
+/import-bundle-lists-from-moarvex-official-bundles/change:
+  en: 2b718ce4e60258aa
+  zh: ed374917c8a5f78e
+/import-bundle-lists-from-moarvex-official-bundles/migration:
+  en: 7b0a1fdb9a20ca35
+  zh: f0ddad11f0aee302

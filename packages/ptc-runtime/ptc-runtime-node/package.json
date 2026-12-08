@@ -1,0 +1,80 @@
+{
+  "name": "@moarvex/ptc-runtime-node",
+  "description": "Node PTC execution with async function, REPL, scoped REPL and VM Script evaluators and optional retained state",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/ptc-runtime/ptc-runtime-node"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json",
+    "./configuration": {
+      "types": "./lib/types/configuration.d.ts",
+      "default": "./lib/configuration.js"
+    },
+    "./process": {
+      "types": "./lib/types/process-entry.d.ts",
+      "default": "./lib/process.js"
+    },
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/configuration.js",
+    "lib/process.js",
+    "lib/persistent-process.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/ptc-runtime": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/timeout": "workspace:*",
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/subprocess": "workspace:*",
+    "@moarvex/sandbox": "workspace:*",
+    "@moarvex/sandbox-policy": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "acorn": "^8.18.0",
+    "acorn-walk": "^8.3.5",
+    "birpc": "4.2.0"
+  },
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/ptc-runtime": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/timeout": "workspace:*",
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/subprocess": "workspace:*",
+    "@moarvex/sandbox": "workspace:*",
+    "@moarvex/sandbox-policy": "workspace:*",
+    "@moarvex/fs-local": "workspace:*",
+    "@moarvex/subprocess-local": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/sandbox-local": "workspace:*",
+    "@moarvex/attachment": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*"
+  }
+}

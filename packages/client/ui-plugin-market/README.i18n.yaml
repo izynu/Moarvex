@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-plugin-market/README.md
+/:
+  en: 3685af81d8cbfba4
+  zh: 2ec4eeb51778e2c8
+/moarvex-client-ui-plugin-market:
+  en: b1f1cbd8f5f7711c
+  zh: 5cfb36dcd257eddb
+/moarvex-client-ui-plugin-market/summary:
+  en: 13a2d38deb447116
+  zh: 8664f6bfcc5dc66a
+/moarvex-client-ui-plugin-market/table-of-contents:
+  en: 76368b6b1da79c80
+  zh: 52384aee991ac542
+/moarvex-client-ui-plugin-market/use-this-package:
+  en: 7666c3e0dc607ac4
+  zh: 9206441c2c8cc558
+/moarvex-client-ui-plugin-market/understand-the-implementation:
+  en: 3b4c14791620a197
+  zh: 48318cb91fa9cd4d
+/moarvex-client-ui-plugin-market/model-experience:
+  en: 08d25ab9cbdd7567
+  zh: 26e6e75c123951ee
+/moarvex-client-ui-plugin-market/model-experience/kv-cache-effect:
+  en: 4f0eadf94828e66e
+  zh: 4f8a6ec170ebbfb6
+/moarvex-client-ui-plugin-market/known-limitations-and-deferred-work:
+  en: 1a06b23ccce41074
+  zh: 8c4f5d607b342ef9
+/moarvex-client-ui-plugin-market/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

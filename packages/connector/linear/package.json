@@ -1,0 +1,67 @@
+{
+  "name": "@moarvex/linear",
+  "description": "Linear plugin: Linear's hosted MCP server, authorized through the shared MCP manager",
+  "version": "0.2.3-alpha.4",
+  "icon": "./icon.svg",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/connector/linear"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "icon.svg",
+    "locale/*.json",
+    "docs",
+    "lib/index.js",
+    "cordis.patch.yml",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "moa": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "dependencies": {
+    "@moarvex/schemastery": "workspace:~"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/client-ui-connector-account": "workspace:*",
+    "@moarvex/credentials": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/mcp-account": "workspace:*",
+    "@moarvex/mcp-manager": "workspace:*",
+    "@moarvex/mcp-resources": "workspace:*",
+    "@moarvex/scope": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/tool-testkit": "workspace:*"
+  }
+}

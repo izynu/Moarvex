@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for 2026-07-05-prompt-variables-and-tool-guidance-ownership.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-07-05-prompt-variables-and-tool-guidance-ownership.md
+/agent-note-prompt-variables-and-tool-guidance-ownership:
+  en: 2453ac5be966891a
+  zh: 03f2bc32ba509aac
+/agent-note-prompt-variables-and-tool-guidance-ownership/problem:
+  en: 9dc5b4f3bcfbf5c2
+  zh: f9eb95e4654fe832
+/agent-note-prompt-variables-and-tool-guidance-ownership/decision:
+  en: 8d3c456a97365869
+  zh: 983421e09cc90d5e
+/agent-note-prompt-variables-and-tool-guidance-ownership/decision/assemble-context:
+  en: 4b9be528a590fb13
+  zh: 017f81a5a66c31cb
+/agent-note-prompt-variables-and-tool-guidance-ownership/decision/prompt-variables:
+  en: e774d1535be7c5f0
+  zh: a71f8f88d7db9b24
+/agent-note-prompt-variables-and-tool-guidance-ownership/decision/persona-as-the-order-0-section:
+  en: a03885df7ca9bea0
+  zh: 0ba930955915a286
+/agent-note-prompt-variables-and-tool-guidance-ownership/decision/tool-guidance-ownership:
+  en: 308c0d2ef4e41f56
+  zh: d38f84a517da20df
+/agent-note-prompt-variables-and-tool-guidance-ownership/decision/the-subagent-conversation-history-descriptor:
+  en: 35143b5a76921b2f
+  zh: b42d276071065981
+/agent-note-prompt-variables-and-tool-guidance-ownership/alternatives-considered:
+  en: ae0b546d2b0fac6f
+  zh: c590f8eb7ac2a9a4
+/agent-note-prompt-variables-and-tool-guidance-ownership/out-of-scope:
+  en: 06169acd6e002300
+  zh: 605cf02f81df48bc
+/agent-note-prompt-variables-and-tool-guidance-ownership/shipped-invariants:
+  en: 31ba63101fca5790
+  zh: af4ceefab2033142
+/agent-note-prompt-variables-and-tool-guidance-ownership/consequences:
+  en: c8df49ae0580af19
+  zh: 0ecd9a95c44fa7cb

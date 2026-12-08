@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/session-query/tool-session-list/README.md
+/:
+  en: 3475319e48226347
+  zh: 68361c3ff00d966f
+/moarvex-tool-session-list:
+  en: c4841d3cbe5180e8
+  zh: 5d9f846e8df5d73b
+/moarvex-tool-session-list/summary:
+  en: e4e61ecb4f56e250
+  zh: 815fd87f03e766f1
+/moarvex-tool-session-list/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 5acc0d3807846b6e
+/moarvex-tool-session-list/use-this-package:
+  en: 388849d88b975263
+  zh: df6db1e31c9bba7c
+/moarvex-tool-session-list/use-this-package/access-and-composition:
+  en: c82981490c479620
+  zh: 67270c008371a151
+/moarvex-tool-session-list/use-this-package/listing-behavior:
+  en: ae7ba107bdcb3815
+  zh: 9c0305825edecaf8
+/moarvex-tool-session-list/use-this-package/failures:
+  en: 95ee3e3c0ecedadd
+  zh: 933d267402ceec74
+/moarvex-tool-session-list/understand-the-implementation:
+  en: 320c6536caf92454
+  zh: a5285cb6dc9c51f1
+/moarvex-tool-session-list/further-exploration:
+  en: 69bc9d33d2e8339b
+  zh: 25189ab64d817e9d
+/moarvex-tool-session-list/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-tool-session-list/model-experience/tool-schemas-and-results:
+  en: cadc497841430a21
+  zh: af4cc374d7d16917
+/moarvex-tool-session-list/model-experience/tool-schemas-and-results/what-the-model-sees:
+  en: e9b6edb778cf3ada
+  zh: dffbc398e0204d40
+/moarvex-tool-session-list/model-experience/tool-schemas-and-results/token-effect:
+  en: e699317cafee83d9
+  zh: 912c0ce1a9f3957f
+/moarvex-tool-session-list/model-experience/tool-schemas-and-results/kv-cache-effect:
+  en: 0e201fbbe37798d8
+  zh: fd4bd41e7393c234
+/moarvex-tool-session-list/known-limitations-and-deferred-work:
+  en: 2c53c1fc603e0ff2
+  zh: 99a58f1e0e3c27fc
+/moarvex-tool-session-list/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-10-23-store-scoped-image-reads.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-23-store-scoped-image-reads.md
+/agent-note-image-reads-use-attachment-store-access:
+  en: 45f7e0a712bec958
+  zh: 76d34c5b64fb3547
+/agent-note-image-reads-use-attachment-store-access/problem:
+  en: ff8886cfa4634163
+  zh: 46dfdd50638b64c2
+/agent-note-image-reads-use-attachment-store-access/decision:
+  en: 33122efa59873ab4
+  zh: a98c26ccad3231d0
+/agent-note-image-reads-use-attachment-store-access/alternatives-considered:
+  en: 0c7a8319c0c91dc2
+  zh: 6b7b58b142839571
+/agent-note-image-reads-use-attachment-store-access/consequences:
+  en: 659f974339bfe220
+  zh: f0cdf130cbbba8b0
+/agent-note-image-reads-use-attachment-store-access/verification:
+  en: 89603b3a4c3e12df
+  zh: f1b01d166f399f87

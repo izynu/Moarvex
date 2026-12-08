@@ -1,0 +1,53 @@
+- id: llm-deepseek
+  name: '@moarvex/llm-deepseek-api-key'
+  disabled: true
+
+- id: agent-default-model
+  name: '@moarvex/agent-default-model'
+  config:
+    provider: deepseek-official
+    model: deepseek-v4-flash
+
+- id: session-persistence-jsonl
+  name: '@moarvex/session-persistence-jsonl'
+  config:
+    root: !!js moaHomePath('sessions')
+    compression: none
+
+- id: agent-instructions
+  name: '@moarvex/agent-instructions'
+  config:
+    maxBytes: 65536
+
+- id: tool-registry-native
+  disabled: false
+
+- id: tool-registry-ptc
+  disabled: true
+
+- id: system-prompt
+  name: '@moarvex/system-prompt'
+  config:
+    personaPrefix: |
+      You are a coding assistant powered by the {{model}} model.
+
+      Verify your work by running the code or tests. Keep answers brief and factual.
+
+- insert:
+    - id: cordis-host-runner
+      name: '@moarvex/cordis-host-runner'
+      config:
+        clientInspectTimeoutMs: 100
+    - id: tool-cordis
+      name: '@moarvex/tool-cordis'
+    - id: llm-replay
+      name: '@moarvex/llm-replay'
+      config:
+        providers:
+          - id: deepseek-official
+            name: DeepSeek
+            models:
+              - id: deepseek-v4-flash
+              - id: deepseek-v4-pro
+    - id: client-inspect-timeout-fixture
+      name: ./client-fixture.mjs

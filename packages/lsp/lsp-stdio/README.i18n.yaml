@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/lsp/lsp-stdio/README.md
+/:
+  en: c9eac4288ae5293a
+  zh: fb718ad3c2da3e49
+/moarvex-lsp-stdio:
+  en: e1b9aa5cb0344b2d
+  zh: 1f152a53d2aec3f0
+/moarvex-lsp-stdio/summary:
+  en: 87a0cf15ec48ba96
+  zh: 55c64a4d77f05c8a
+/moarvex-lsp-stdio/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-lsp-stdio/use-this-package:
+  en: c3447ca1414b9d48
+  zh: 74bae11340f3516e
+/moarvex-lsp-stdio/use-this-package/minimal-configuration:
+  en: dc8caf4f6dcee0fa
+  zh: 29e6ba96fd0e27c5
+/moarvex-lsp-stdio/use-this-package/what-a-query-does:
+  en: 41363baf8fdba020
+  zh: d1a6193b1aa813ba
+/moarvex-lsp-stdio/use-this-package/observable-success-and-failures:
+  en: 0f7f68bc3a32209f
+  zh: 149c1af765b9a0af
+/moarvex-lsp-stdio/use-this-package/security-boundary:
+  en: f1f7fef771bcaa6d
+  zh: f11dcf771a6fecfc
+/moarvex-lsp-stdio/understand-the-implementation:
+  en: 8a5efa64f5b12f88
+  zh: 451548c05c045c22
+/moarvex-lsp-stdio/understand-the-implementation/design-philosophy:
+  en: 7e5e63f993a287f2
+  zh: a5a01b22551e5d46
+/moarvex-lsp-stdio/understand-the-implementation/source-map:
+  en: 601baa446f830c66
+  zh: 8aaebaaae7081c82
+/moarvex-lsp-stdio/understand-the-implementation/protocol-behavior:
+  en: 0f9bac88ad9448b8
+  zh: f5d3a2e61a596003
+/moarvex-lsp-stdio/further-exploration:
+  en: b0a5ce14ff32b3b4
+  zh: 1b28905908f880ea
+/moarvex-lsp-stdio/model-experience:
+  en: 712378151cb0b92d
+  zh: 87bdbb616ba10e04
+/moarvex-lsp-stdio/model-experience/kv-cache-effect:
+  en: 339f2f79f4d504ea
+  zh: 4be3b1548a50d0c0
+/moarvex-lsp-stdio/known-limitations-and-deferred-work:
+  en: dc4fc5797b3b2d38
+  zh: f04e4159ce280218
+/moarvex-lsp-stdio/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

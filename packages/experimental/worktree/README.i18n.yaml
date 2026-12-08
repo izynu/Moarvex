@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/worktree/README.md
+/:
+  en: 734dfee12501df90
+  zh: f927271b878df1dc
+/moarvex-experimental-worktree:
+  en: f62c034916a9c135
+  zh: b4ae73130c0be206
+/moarvex-experimental-worktree/summary:
+  en: 2a42bb18e98089c3
+  zh: ca21002331357f8f
+/moarvex-experimental-worktree/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 2f8a621b991260a1
+/moarvex-experimental-worktree/use-this-package:
+  en: b988575ecacd9edc
+  zh: f59b88b2ac9cadf2
+/moarvex-experimental-worktree/understand-the-implementation:
+  en: 8ea3030a792177a0
+  zh: f953ee23511b5f37
+/moarvex-experimental-worktree/further-exploration:
+  en: bcbebd58f0a306d3
+  zh: 7ce1e1c8547d6807
+/moarvex-experimental-worktree/model-experience:
+  en: 4a3506885138c925
+  zh: 7ac65dc18dc5c292
+/moarvex-experimental-worktree/model-experience/kv-cache-effect:
+  en: 6826dfaadb24f3da
+  zh: 2e2ee715247fc015
+/moarvex-experimental-worktree/known-limitations-and-deferred-work:
+  en: bac16f2159b14d52
+  zh: 8d27a7f7e81a95e7
+/moarvex-experimental-worktree/known-limitations-and-deferred-work/dev-note:
+  en: ad12746a6cc96d8a
+  zh: 66275f30a35c88e4

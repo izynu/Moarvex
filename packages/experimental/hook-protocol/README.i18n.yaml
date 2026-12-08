@@ -1,0 +1,61 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/hook-protocol/README.md
+/:
+  en: 7cfe3761eedff848
+  zh: 80b0bed5743d0924
+/moarvex-hook-protocol:
+  en: 4125bc4d38129250
+  zh: d5f8c26ee95b3acc
+/moarvex-hook-protocol/summary:
+  en: dc88ad955b3c73d3
+  zh: 87a4587053de7caf
+/moarvex-hook-protocol/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-hook-protocol/use-this-package:
+  en: 277fb2e4bbc7f7d3
+  zh: 43543c9907231a3f
+/moarvex-hook-protocol/use-this-package/when-to-choose-it:
+  en: a84b5d87e756b30c
+  zh: ec4d573fe58135b1
+/moarvex-hook-protocol/use-this-package/what-a-hook-can-do:
+  en: 043f54b3a5b518a7
+  zh: a4115083a9b1cef1
+/moarvex-hook-protocol/use-this-package/what-you-see-when-hooks-run:
+  en: ba2d6ed1db063f53
+  zh: ab1b8d72dccd2ff1
+/moarvex-hook-protocol/understand-the-implementation:
+  en: 08b3960150e9c5e2
+  zh: 6bb2f236d697de01
+/moarvex-hook-protocol/understand-the-implementation/processing-pipeline:
+  en: 0e525d563483d88f
+  zh: 916644a22ef6d601
+/moarvex-hook-protocol/understand-the-implementation/hook-session-events:
+  en: b4f59f84cec8999f
+  zh: 430b546525b8feb5
+/moarvex-hook-protocol/understand-the-implementation/design-philosophy:
+  en: b79da23d1dce27af
+  zh: e2044e3104d471ac
+/moarvex-hook-protocol/understand-the-implementation/source-map:
+  en: 60f13bbc4bd35669
+  zh: a523f557a26dfade
+/moarvex-hook-protocol/further-exploration:
+  en: d5525d3e66a4dab9
+  zh: 946fc6ad06961ae0
+/moarvex-hook-protocol/model-experience:
+  en: 8a0621b724df807a
+  zh: bab0b2b43a15106f
+/moarvex-hook-protocol/model-experience/kv-cache-effect:
+  en: e290ccc9b3c92c08
+  zh: cb3c8823f41e7afe
+/moarvex-hook-protocol/known-limitations-and-deferred-work:
+  en: ead410397ae06ae6
+  zh: 6a236867499f04ba
+/moarvex-hook-protocol/known-limitations-and-deferred-work/dev-note:
+  en: ac1d08360a93382b
+  zh: 6c58749bae9a6e65
+/moarvex-hook-protocol/known-limitations-and-deferred-work/dev-note/future-run-level-halt:
+  en: bfb3db50de22c1d0
+  zh: 2a979359b0edbbe7

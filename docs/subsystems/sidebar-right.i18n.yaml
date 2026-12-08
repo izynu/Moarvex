@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for sidebar-right.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/sidebar-right.md
+/right-sidebar:
+  en: 6facf744c28a24a9
+  zh: 1c3d84354b0f2c52
+/right-sidebar/position-and-ownership:
+  en: 92940be2842a0ba6
+  zh: 1c72d1a1f9f48b64
+/right-sidebar/addresses:
+  en: 66b9b1badf107aab
+  zh: 29bdc4565198a405
+/right-sidebar/tab-type-registration:
+  en: 0bc8eb8627fc53ff
+  zh: 769fa2013b4e74c3
+/right-sidebar/navigation-ctx-sidebarright:
+  en: ca1b64e6a3896382
+  zh: 4d360d149b14bfc5
+/right-sidebar/slots-and-owner-props:
+  en: 03d356844e951f73
+  zh: e5c3f47e2467dee9
+/right-sidebar/document-renderers:
+  en: 4359d2de57ccc351
+  zh: 7c4b413de347cb95
+/right-sidebar/resource-model:
+  en: 03464ecb77451fa4
+  zh: 3e5e561eeadb99d1
+/right-sidebar/workspace-files:
+  en: 171a2a5ce0922f62
+  zh: a2b3e8ebc97ffbe0
+/right-sidebar/shipped-types:
+  en: c43a576dc857e503
+  zh: e6244e1fbdd0142f
+/right-sidebar/not-built:
+  en: 88d0f6526036ed9a
+  zh: 6d2b0efbde5f8c1e

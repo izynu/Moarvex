@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.2-rc.2/session-status-package/guide.md
+/:
+  en: 1b75b2d4a3fa9f4d
+  zh: 267502b1d9c85092
+/session-status-moves-to-moarvex-client-ui-session-status-and-completion-reminders-follow-host-reading-records:
+  en: b3b1bf0c8af4a4e9
+  zh: 650fc4fa2d214b06
+/session-status-moves-to-moarvex-client-ui-session-status-and-completion-reminders-follow-host-reading-records/change:
+  en: 0adceb3fdde30395
+  zh: 6e9f885f6a5bd0cb
+/session-status-moves-to-moarvex-client-ui-session-status-and-completion-reminders-follow-host-reading-records/migration:
+  en: 965633269ee4f657
+  zh: 1a15fe5e0c74d8bc

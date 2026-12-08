@@ -1,0 +1,27 @@
+- insert:
+    - id: preset-delegate-a
+      name: '@moarvex/agent-preset'
+      config:
+        id: delegate-a
+        plugins:
+          - name: '@moarvex/tool-subagent'
+            config:
+              provider: spawn
+              allowedAgentPresets: [standard, ptc, minimal]
+          - name: '@moarvex/tool-subagent'
+            config:
+              provider: fork
+              toolName: subagent_fork
+    - id: preset-delegate-b
+      name: '@moarvex/agent-preset'
+      config:
+        id: delegate-b
+        plugins:
+          - name: '@moarvex/tool-subagent'
+            config:
+              provider: spawn
+              allowedAgentPresets: [standard, ptc, minimal]
+          - name: '@moarvex/tool-subagent'
+            config:
+              provider: fork
+              toolName: subagent_fork

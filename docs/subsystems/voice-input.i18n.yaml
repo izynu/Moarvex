@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for voice-input.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/voice-input.md
+/voice-input:
+  en: 00d4003555fbef82
+  zh: 983856244113450b
+/voice-input/provider-selection:
+  en: 8250f1880a5b099f
+  zh: 7e10fe75049ec5db
+/voice-input/browser-and-host-ownership:
+  en: 404d67d8276522db
+  zh: f653397888d2e616
+/voice-input/preparation-and-settings:
+  en: 9350b2e58813262e
+  zh: c3b5e5cb100408af
+/voice-input/design-rationale:
+  en: 7647ccc281cdedc8
+  zh: ee21be832e3f5a9f

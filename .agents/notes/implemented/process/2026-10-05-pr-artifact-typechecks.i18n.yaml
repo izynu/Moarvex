@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-10-05-pr-artifact-typechecks.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/process/2026-10-05-pr-artifact-typechecks.md
+/agent-note-pr-artifact-builds-and-aggregate-typescript-checks:
+  en: ce6ef521bfdfecbd
+  zh: 27052483d9463be4
+/agent-note-pr-artifact-builds-and-aggregate-typescript-checks/problem:
+  en: e5c984fa32cc5e69
+  zh: 25d5742b2106d830
+/agent-note-pr-artifact-builds-and-aggregate-typescript-checks/decision:
+  en: 4e803e60d02ff85c
+  zh: 724ed9a79be067be
+/agent-note-pr-artifact-builds-and-aggregate-typescript-checks/alternatives-considered:
+  en: b514016d8b2520f3
+  zh: 899c38bca87093bb
+/agent-note-pr-artifact-builds-and-aggregate-typescript-checks/consequences:
+  en: e22e9863a11a9a74
+  zh: 52b817a8d89d76fb

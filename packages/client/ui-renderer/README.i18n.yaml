@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-renderer/README.md
+/:
+  en: 52f1eb0bd5613d42
+  zh: d0db519d80a44fc7
+/moarvex-client-ui-renderer:
+  en: 02a665513ec2d9f7
+  zh: 3fcfb45c3c02b247
+/moarvex-client-ui-renderer/summary:
+  en: a4889c7ee4889d34
+  zh: b91eb3fc90a41ddc
+/moarvex-client-ui-renderer/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-client-ui-renderer/use-this-package:
+  en: 03bbfbb5bb3e5ca7
+  zh: 3db40cdc3e71f853
+/moarvex-client-ui-renderer/use-this-package/what-mounting-does:
+  en: d6f0d5c795be936a
+  zh: dfbc8b6e1b7c646c
+/moarvex-client-ui-renderer/use-this-package/for-business-plugins:
+  en: 197c17930f44e13b
+  zh: e4cf607f09abb82a
+/moarvex-client-ui-renderer/use-this-package/scope-one-package-s-styles:
+  en: bd13c82b6df5c9e0
+  zh: 3a321ba545ccd2fb
+/moarvex-client-ui-renderer/understand-the-implementation:
+  en: 0de0a8ad857b93f6
+  zh: 98a0fae2d6606a7d
+/moarvex-client-ui-renderer/understand-the-implementation/activation-and-mount:
+  en: b19992fdc2dcb485
+  zh: 0ae1394d9d6b8810
+/moarvex-client-ui-renderer/understand-the-implementation/slot-bindings:
+  en: 6ab26cf5744a23d4
+  zh: 84a531322a724a84
+/moarvex-client-ui-renderer/understand-the-implementation/identity:
+  en: eacf6fb6674d0172
+  zh: 3b110f2d96179a14
+/moarvex-client-ui-renderer/further-exploration:
+  en: fc49ffc900757960
+  zh: b5374465e0cc838e
+/moarvex-client-ui-renderer/model-experience:
+  en: ca4e29db08d34e6d
+  zh: de6ec680414b1d54
+/moarvex-client-ui-renderer/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: de54f3467ef3b9be
+/moarvex-client-ui-renderer/known-limitations-and-deferred-work:
+  en: fbf0e9a88a5ea067
+  zh: 7d2ef260bced1988
+/moarvex-client-ui-renderer/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

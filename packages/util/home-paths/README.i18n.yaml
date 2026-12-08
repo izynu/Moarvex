@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/util/home-paths/README.md
+/:
+  en: 5397ad148b92808a
+  zh: 9eadab91a5d52f80
+/moarvex-home-paths:
+  en: ef8502d447d4e8df
+  zh: 71c43860f865623e
+/moarvex-home-paths/summary:
+  en: f8bbbb383ec64a5d
+  zh: 6b23452ff070c925
+/moarvex-home-paths/table-of-contents:
+  en: 80b31a934611cb4a
+  zh: 05f3f7f9cb2fd881
+/moarvex-home-paths/use-this-package:
+  en: 5322022224da2f27
+  zh: d5cba67f4ea3e429
+/moarvex-home-paths/use-this-package/resolving-the-home:
+  en: 8b7050a554ce19f9
+  zh: 7e2a0ca705496259
+/moarvex-home-paths/use-this-package/choosing-a-category-for-a-new-path:
+  en: 94d194857ae860bf
+  zh: 3682260cc80d3708
+/moarvex-home-paths/use-this-package/resolving-the-shared-agents-root:
+  en: 347f6a464c02903f
+  zh: 1e862a9f9abd90d3
+/moarvex-home-paths/use-this-package/displaying-a-home:
+  en: 4c66e7049505c76e
+  zh: e7db9fd7d4ecfccc
+/moarvex-home-paths/use-this-package/expanding-user-paths:
+  en: 80bf5dead177c1d8
+  zh: 6faf257afbb9c246
+/moarvex-home-paths/use-this-package/canonicalizing-watch-paths:
+  en: 55c5d8179de704c5
+  zh: b86395e9605807cd
+/moarvex-home-paths/understand-the-implementation:
+  en: 3f97bd4606e12d4a
+  zh: 8f09f108141a478e
+/moarvex-home-paths/understand-the-implementation/source-map:
+  en: 584610e67c4aa386
+  zh: 766f77e35c65193d
+/moarvex-home-paths/understand-the-implementation/resolution-rules:
+  en: f2ddade461be9eed
+  zh: 1b86f62e2fb86636
+/moarvex-home-paths/understand-the-implementation/canonicalization-mechanics:
+  en: a79aecd162317dc2
+  zh: 342f9bae0231c3de
+/moarvex-home-paths/further-exploration:
+  en: 492a82db8e4c4b19
+  zh: b49e0a62a653b41f
+/moarvex-home-paths/known-limitations-and-deferred-work:
+  en: aa4aecf31a596da0
+  zh: 22dea997610fae2d
+/moarvex-home-paths/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

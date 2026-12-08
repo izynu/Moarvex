@@ -1,0 +1,91 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/llm/llm-deepseek/README.md
+/:
+  en: c6924d7c0d7c82ff
+  zh: 95fbf06db428f532
+/moarvex-llm-deepseek:
+  en: 0708e3daedabb812
+  zh: c185aa1244320274
+/moarvex-llm-deepseek/summary:
+  en: 1d56f1b63d7b4660
+  zh: 58a37ae08fe78d80
+/moarvex-llm-deepseek/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-llm-deepseek/use-this-package:
+  en: 8313370d1a51daea
+  zh: 226c644faacc30d9
+/moarvex-llm-deepseek/use-this-package/when-to-choose-it:
+  en: f6aba85c51226960
+  zh: 6e1550eb2e0d7ca5
+/moarvex-llm-deepseek/use-this-package/minimal-configuration:
+  en: a11ba11c97f397be
+  zh: e9cb49ca3192e158
+/moarvex-llm-deepseek/use-this-package/endpoint-and-wire-format:
+  en: 178afc8bce726e67
+  zh: 7d541643ecd925c6
+/moarvex-llm-deepseek/use-this-package/account-credentials:
+  en: f8b44e777806fac5
+  zh: 902a96cfb6adedec
+/moarvex-llm-deepseek/use-this-package/streaming-with-thinking-and-images:
+  en: baab62ea4b39b382
+  zh: d00aca9dde9383bb
+/moarvex-llm-deepseek/use-this-package/dynamic-configuration:
+  en: 49290fc5647136b4
+  zh: 96fa9ce0f9e83c13
+/moarvex-llm-deepseek/use-this-package/provider-specific-request-fields:
+  en: 9a8bc2de0e6028ef
+  zh: e035d1995560351c
+/moarvex-llm-deepseek/use-this-package/failures-and-recovery:
+  en: d5c66cf0e976c83b
+  zh: 681c21af6b3519d0
+/moarvex-llm-deepseek/understand-the-implementation:
+  en: 1598ac8a8bb9b6bf
+  zh: fdd089c5ae7722cd
+/moarvex-llm-deepseek/understand-the-implementation/design-philosophy:
+  en: 829203c4c282dc46
+  zh: e05dada4a1420a95
+/moarvex-llm-deepseek/understand-the-implementation/source-map:
+  en: 584698e2c7686997
+  zh: 2aed9608d5317d7b
+/moarvex-llm-deepseek/understand-the-implementation/wire-flow:
+  en: ec5861a275f317c1
+  zh: b58be85ca4171c63
+/moarvex-llm-deepseek/further-exploration:
+  en: aaecfa0982af792b
+  zh: 58e6ff13c62a7dc2
+/moarvex-llm-deepseek/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-llm-deepseek/model-experience/deepseek-request:
+  en: 1dc50052999253c6
+  zh: 7abf968fc18bffcd
+/moarvex-llm-deepseek/model-experience/deepseek-request/what-the-model-sees:
+  en: 8a50c9ba0d8e5d6b
+  zh: e7f0e49fb0fe1942
+/moarvex-llm-deepseek/model-experience/deepseek-request/token-effect:
+  en: dcb6b928c83449b8
+  zh: 2916d2cdd492cd69
+/moarvex-llm-deepseek/model-experience/deepseek-request/kv-cache-effect:
+  en: d5829c148a2a7f36
+  zh: faaa3db1411f3c7c
+/moarvex-llm-deepseek/model-experience/deepseek-response:
+  en: 957d6665495e5ca5
+  zh: 0aa72b2c2dc07167
+/moarvex-llm-deepseek/model-experience/deepseek-response/what-the-model-sees:
+  en: 36a3d0297d6ca209
+  zh: bfc68b8300f61593
+/moarvex-llm-deepseek/model-experience/deepseek-response/token-effect:
+  en: 533309d1f93b89de
+  zh: 4cc0b86f05c9be53
+/moarvex-llm-deepseek/model-experience/deepseek-response/kv-cache-effect:
+  en: ddfbea043596878d
+  zh: 4fbf5864a684c053
+/moarvex-llm-deepseek/known-limitations-and-deferred-work:
+  en: 715b785d55cb95a1
+  zh: fd6609b355ac4bc1
+/moarvex-llm-deepseek/known-limitations-and-deferred-work/dev-note:
+  en: 656cc2d269557d77
+  zh: 55d1be0c2c808365

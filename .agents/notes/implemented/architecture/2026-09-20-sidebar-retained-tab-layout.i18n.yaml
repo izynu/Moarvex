@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for 2026-09-20-sidebar-retained-tab-layout.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-20-sidebar-retained-tab-layout.md
+/agent-note-stable-sidebar-tab-mounting-and-session-retention:
+  en: 6a2d3a51e725d8aa
+  zh: 2f93ac279d4f3550
+/agent-note-stable-sidebar-tab-mounting-and-session-retention/problem:
+  en: fd5b83cd022f1696
+  zh: fd14a1bc7f5d9119
+/agent-note-stable-sidebar-tab-mounting-and-session-retention/decision:
+  en: 3e604325fdf0e8b5
+  zh: ddf00764a68532d4
+/agent-note-stable-sidebar-tab-mounting-and-session-retention/decision/layout-ownership:
+  en: 7095df7c949b8e3c
+  zh: e7410e44eaa97797
+/agent-note-stable-sidebar-tab-mounting-and-session-retention/decision/session-and-tab-lifetime:
+  en: 14dfb86c9f786a44
+  zh: 268bd8bbfdb2a968
+/agent-note-stable-sidebar-tab-mounting-and-session-retention/decision/provider-responsibilities:
+  en: e730a1cb901155a0
+  zh: 79505ad281f5c84a
+/agent-note-stable-sidebar-tab-mounting-and-session-retention/decision/retention-versus-recovery:
+  en: fd3c9318d95456d8
+  zh: 5614a3af0d509650
+/agent-note-stable-sidebar-tab-mounting-and-session-retention/alternatives-considered:
+  en: 84cfe7613657bfdb
+  zh: 4a0a499eb5d36d22
+/agent-note-stable-sidebar-tab-mounting-and-session-retention/consequences:
+  en: 668de0f46fd60e86
+  zh: befe112d74771614
+/agent-note-stable-sidebar-tab-mounting-and-session-retention/verification:
+  en: 8d6fd48c494ba5f6
+  zh: 1aa02f822f58d73b

@@ -1,0 +1,68 @@
+{
+  "name": "@moarvex/client-modules",
+  "description": "Client module system, dual-face: node half composes the __MOARVEX_BOOT__ entry graph (incremental moa.client scan, bundle route, index tap, webPlugins service); browser half is the lazy-CJS module table the vendored cordis Loader consumes as its internal seam",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/client/modules"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "moa": {
+    "client": {
+      "platform": "web",
+      "inject": [],
+      "immediately": true
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/host-webserver": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/package-manifest": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-script-realm": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/client-config": "workspace:*",
+    "@moarvex/typert-protocol": "workspace:*"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  }
+}

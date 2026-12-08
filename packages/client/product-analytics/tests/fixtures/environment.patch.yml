@@ -1,0 +1,25 @@
+- id: session-telemetry-otel
+  disabled: true
+- id: headless-startup
+  disabled: true
+- id: headless-runner
+  disabled: true
+- insert:
+    - id: product-telemetry-otel
+      name: '@moarvex/host-product-telemetry-otel'
+      config:
+        endpoint: !!js process.env.MOARVEX_PRODUCT_TELEMETRY_TEST_ENDPOINT
+        serviceName: moa-environment-test
+        serviceVersion: synthetic-release
+        compression: none
+    - id: product-analytics
+      name: '@moarvex/client-product-analytics'
+      config:
+        enabled: true
+        appVersion: synthetic-release
+
+- id: sandbox-policy
+  inject: []
+  config:
+    mode: !!js process.env.MOARVEX_PERMISSION_MODE ?? 'workspace-write'
+    workspaceRoot: !!js process.cwd()

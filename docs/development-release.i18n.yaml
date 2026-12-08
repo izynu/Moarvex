@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for development-release.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/development-release.md
+/release-runbook:
+  en: 30672c0b09bdfd05
+  zh: 8ffd7b0f622752a3
+/release-runbook/what-the-repository-owns:
+  en: 5086be1a639fe534
+  zh: 18a68a7d37139784
+/release-runbook/steps-anyone-can-run:
+  en: 1382fe2179715600
+  zh: 3869bac6151e6811
+/release-runbook/steps-anyone-can-run/1-bump-the-version:
+  en: f5ce0ea9bb39e976
+  zh: 07a66d19f61876e8
+/release-runbook/steps-anyone-can-run/2-verify-the-baseline-and-the-publish-order:
+  en: 50a69bc5385d3b59
+  zh: 17514d9daada51a0
+/release-runbook/steps-anyone-can-run/3-rehearse-the-pack-without-credentials:
+  en: 50d5057003380491
+  zh: aaa0b085050753f1
+/release-runbook/steps-anyone-can-run/4-run-the-documentation-gates:
+  en: 8255a8eaf70657a8
+  zh: 598ac4702a2f32c4
+/release-runbook/steps-anyone-can-run/5-build-the-site-at-the-project-base:
+  en: 8477c6859d92af08
+  zh: dd6f320f6d4c16f9
+/release-runbook/steps-only-the-repository-owner-can-perform:
+  en: 685475fcde4dd404
+  zh: 4d783245c2a4d8e4
+/release-runbook/steps-only-the-repository-owner-can-perform/1-enable-github-pages:
+  en: 9812e4eb4ff2e55e
+  zh: b8eec0c8e77ae142
+/release-runbook/steps-only-the-repository-owner-can-perform/2-create-the-npm-token-and-the-secret:
+  en: 0d5e9a5f0f1d8f54
+  zh: b45ca760d22b4d9b
+/release-runbook/steps-only-the-repository-owner-can-perform/3-merge-tag-and-push:
+  en: a5fd5795aa02c397
+  zh: eb7e46962370ebc5
+/release-runbook/steps-only-the-repository-owner-can-perform/4-watch-the-two-workflows:
+  en: cfccd6724dcf8579
+  zh: 83c66566f7952c63
+/release-runbook/steps-only-the-repository-owner-can-perform/5-confirm-the-deployed-site:
+  en: ac1b589a5e3b7dc8
+  zh: b965c12ddb2242ab
+/release-runbook/notes:
+  en: 0cca35fc1f0b2481
+  zh: f166c81fb7d6c82c

@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for 2026-07-20-ptc-typed-tool-returns.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-07-20-ptc-typed-tool-returns.md
+/agent-note-typed-tool-returns-in-ptc-mode:
+  en: b222c04a28a647be
+  zh: c4edf085caf45dfe
+/agent-note-typed-tool-returns-in-ptc-mode/problem:
+  en: d20f01dc69b252a4
+  zh: 83e054d7d9e06aed
+/agent-note-typed-tool-returns-in-ptc-mode/decision:
+  en: 4b74a081070ff2dd
+  zh: c844f7afc368329c
+/agent-note-typed-tool-returns-in-ptc-mode/decision/generated-sdk:
+  en: 30583e9ac6715952
+  zh: 3a85c9482abf574c
+/agent-note-typed-tool-returns-in-ptc-mode/decision/binding-values-and-failures:
+  en: 8b10f08e67ca9323
+  zh: e57adb520049f407
+/agent-note-typed-tool-returns-in-ptc-mode/decision/outer-result-and-output-ledger:
+  en: 7a56d5db3a4a0a4e
+  zh: c29f15132decd157
+/agent-note-typed-tool-returns-in-ptc-mode/decision/typed-handles-and-lifetime:
+  en: b2eb7e371614589a
+  zh: d1c92c169e6610f2
+/agent-note-typed-tool-returns-in-ptc-mode/decision/persistence-metadata-and-spill:
+  en: 58ce212f4743478f
+  zh: 6e9a2a45f5f3e9be
+/agent-note-typed-tool-returns-in-ptc-mode/testing:
+  en: 81a4355914c918cf
+  zh: 36aa414cd382ff9c
+/agent-note-typed-tool-returns-in-ptc-mode/alternatives-considered:
+  en: 069a1e170c7d1dfb
+  zh: 14ce5a56e602595c
+/agent-note-typed-tool-returns-in-ptc-mode/consequences:
+  en: 16cb8d972867b62f
+  zh: d253114975e96fe8
+/agent-note-typed-tool-returns-in-ptc-mode/known-limitations-and-deferred-work:
+  en: 19828c2e5796df2d
+  zh: 2ef63df81fca7a72

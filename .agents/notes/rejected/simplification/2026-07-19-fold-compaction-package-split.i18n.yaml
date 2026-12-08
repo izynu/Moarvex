@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-07-19-fold-compaction-package-split.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/rejected/simplification/2026-07-19-fold-compaction-package-split.md
+/agent-note-fold-the-single-compaction-backend-into-its-service-package:
+  en: eecf3f19d0ece18d
+  zh: 7090ff4a311b1cef
+/agent-note-fold-the-single-compaction-backend-into-its-service-package/problem:
+  en: 510683d885919600
+  zh: 861cd4819df306cd
+/agent-note-fold-the-single-compaction-backend-into-its-service-package/proposal:
+  en: 3f5125cf18e053b7
+  zh: 536d7e8d1b674740
+/agent-note-fold-the-single-compaction-backend-into-its-service-package/alternatives-considered:
+  en: 0c7f4bd4b7745c96
+  zh: 9bf5a98dd485dbbd
+/agent-note-fold-the-single-compaction-backend-into-its-service-package/acceptance-criteria:
+  en: 9eacc187bbe5ce2f
+  zh: e00dcc9a4c7deb5b
+/agent-note-fold-the-single-compaction-backend-into-its-service-package/risks:
+  en: 4082d304e1779a0d
+  zh: d3eb39c898c1163b

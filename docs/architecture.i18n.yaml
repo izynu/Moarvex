@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for architecture.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/architecture.md
+/moarvex-architecture:
+  en: 65a75b249c777c85
+  zh: 423a89ccff54e688
+/moarvex-architecture/cordis:
+  en: 423bdb17b5fb892c
+  zh: 88dca41cda115a0a
+/moarvex-architecture/profiles-and-bundles:
+  en: c1fbbc755b193fd9
+  zh: ddf340f42b719494
+/moarvex-architecture/application-launch:
+  en: e7a82113cc799e02
+  zh: 4f1a89d54e0e3fd0
+/moarvex-architecture/desktop-application:
+  en: db90707fad2aec57
+  zh: 00ce29440044def6
+/moarvex-architecture/core-packages:
+  en: db9715b16c2de25d
+  zh: 8cadc8e575f0abfb
+/moarvex-architecture/events:
+  en: ea1cc505a6ff17f2
+  zh: b19efa9df286d507
+/moarvex-architecture/turn-flow:
+  en: 97a6d5a9c8fcbd44
+  zh: e57f99afc35c145d
+/moarvex-architecture/session-log:
+  en: 019cad5549de3a38
+  zh: 27df6cac8feef24a
+/moarvex-architecture/capability-seams:
+  en: 4d090533b8624331
+  zh: e7d2a663512527e8
+/moarvex-architecture/where-new-behavior-goes:
+  en: 51d40a622c5f45da
+  zh: 2967c8dcaef57b37

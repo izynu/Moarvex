@@ -1,0 +1,80 @@
+{
+  "name": "@moarvex/client-ui-attachment",
+  "description": "Dynamic attachment presentation plugin for conversation input, message-image, and trajectory image slots",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/client/ui-attachment"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "moa": {
+    "client": {
+      "inject": [
+        "@moarvex/client-locale",
+        "@moarvex/client-ui-chat",
+        "@moarvex/client-ui-conversation",
+        "@moarvex/client-ui-renderer",
+        "@moarvex/client-ui-trajectory",
+        "@moarvex/client-ui-tool",
+        "@moarvex/client-ui-file-drag",
+        "@moarvex/client-ui-context-menu"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/client-locale": "workspace:*",
+    "@moarvex/client-ui-chat": "workspace:*",
+    "@moarvex/client-ui-conversation": "workspace:*",
+    "@moarvex/client-ui-trajectory": "workspace:*",
+    "@moarvex/client-ui-renderer": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "@moarvex/attachment": "workspace:*",
+    "@moarvex/client-ui-tool": "workspace:*",
+    "clsx": "^2.0.0",
+    "@moarvex/client-ui-file-drag": "workspace:*",
+    "@moarvex/util-file-drag": "workspace:*",
+    "@moarvex/client-ui-context-menu": "workspace:*"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  }
+}

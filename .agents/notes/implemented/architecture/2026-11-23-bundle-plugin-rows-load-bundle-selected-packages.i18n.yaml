@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for 2026-11-23-bundle-plugin-rows-load-bundle-selected-packages.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-23-bundle-plugin-rows-load-bundle-selected-packages.md
+/agent-note-load-bundle-plugin-rows-from-the-packages-their-bundles-select:
+  en: c493672dd4744e87
+  zh: 83112dee13ab6bd8
+/agent-note-load-bundle-plugin-rows-from-the-packages-their-bundles-select/problem:
+  en: cffd22002c79d0d5
+  zh: a87d9f5b9230e23d
+/agent-note-load-bundle-plugin-rows-from-the-packages-their-bundles-select/decision:
+  en: e213e3b1ab018127
+  zh: a483931c5766d7a9
+/agent-note-load-bundle-plugin-rows-from-the-packages-their-bundles-select/decision/binding:
+  en: 3a15a7aa10d8b475
+  zh: 894e113c48de2a63
+/agent-note-load-bundle-plugin-rows-from-the-packages-their-bundles-select/decision/matching:
+  en: 014bfc1145b833b9
+  zh: b07eefaf1b851fb8
+/agent-note-load-bundle-plugin-rows-from-the-packages-their-bundles-select/decision/successor-generations:
+  en: 0df3497888a8143e
+  zh: e864e13665c7af4a
+/agent-note-load-bundle-plugin-rows-from-the-packages-their-bundles-select/alternatives-considered:
+  en: b99f6a5eb6c2f94f
+  zh: bed62ded29ebd57d
+/agent-note-load-bundle-plugin-rows-from-the-packages-their-bundles-select/consequences:
+  en: 5ef9947d9941d7d2
+  zh: f7c9a94203e1945d

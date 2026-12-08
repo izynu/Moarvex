@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for 2026-10-29-web-provider-selection.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-29-web-provider-selection.md
+/agent-note-web-provider-selection-independent-menus-over-registered-providers:
+  en: 6ee1943eb8f29d4d
+  zh: e3fa11de094129d2
+/agent-note-web-provider-selection-independent-menus-over-registered-providers/problem:
+  en: a9026bf1ad77809c
+  zh: 4caea6e4120fcf10
+/agent-note-web-provider-selection-independent-menus-over-registered-providers/decision:
+  en: e243a7d535022011
+  zh: fd1dd8634b9603cf
+/agent-note-web-provider-selection-independent-menus-over-registered-providers/decision/registered-providers-are-observable-availability-is-not:
+  en: 7e2437cb773d0ca4
+  zh: 313f2ab4740f3600
+/agent-note-web-provider-selection-independent-menus-over-registered-providers/decision/independent-selection:
+  en: c0df959cdba78e41
+  zh: 2862b81c07a5917f
+/agent-note-web-provider-selection-independent-menus-over-registered-providers/decision/credential-resolution:
+  en: 3822905e6773f14c
+  zh: 583a7e956fa68414
+/agent-note-web-provider-selection-independent-menus-over-registered-providers/decision/defaults-and-stored-selections:
+  en: 6167bd5700423452
+  zh: 47329a27a205cfbe
+/agent-note-web-provider-selection-independent-menus-over-registered-providers/decision/legacy-messages-search:
+  en: 573f206c98fb2de5
+  zh: 9ec06ad20199ab73
+/agent-note-web-provider-selection-independent-menus-over-registered-providers/alternatives-considered:
+  en: 3ffd91df2363290a
+  zh: b3c4a135021b934d
+/agent-note-web-provider-selection-independent-menus-over-registered-providers/consequences:
+  en: 849eb7f07f0a5416
+  zh: fe210ba8ec5cb84b
+/agent-note-web-provider-selection-independent-menus-over-registered-providers/verification:
+  en: a8f08dc7ec5845fd
+  zh: a491c4a93db41c3f

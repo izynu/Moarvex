@@ -1,0 +1,76 @@
+{
+  "name": "@moarvex/tool-web",
+  "description": "Model-facing web tools (web_search, web_fetch) over the Moarvex web capability seam (ctx.web)",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/web/tool-web"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/web": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/output-retention": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "@joplin/turndown-plugin-gfm": "^1.0.67",
+    "turndown": "^7.2.4"
+  },
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/spill-local": "workspace:*",
+    "@moarvex/spill-policy": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/tool-call-timeout-policy": "workspace:*",
+    "@moarvex/tool-registry-native": "workspace:*",
+    "@moarvex/tool-testkit": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/web": "workspace:*",
+    "@moarvex/web-deepseek-api": "workspace:*",
+    "@moarvex/web-fetch-http": "workspace:*",
+    "@types/turndown": "^5.0.6",
+    "@moarvex/scope": "workspace:*",
+    "@moarvex/token-meter": "workspace:*",
+    "@moarvex/launch-environment": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/deepseek-auth": "workspace:*",
+    "@moarvex/agent-preset-registry": "workspace:*",
+    "@moarvex/credentials": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "@moarvex/session-title-first-prompt-llm",
+  "description": "First-message LLM provider plugin for Moarvex session titles",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/session/session-title-first-prompt-llm"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-title": "workspace:*",
+    "@moarvex/session-title-llm": "workspace:*",
+    "@moarvex/cordis": "workspace:~"
+  },
+  "dependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/schemastery": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/cordis-plugin-include": "workspace:~",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/llm-deepseek": "workspace:*",
+    "@moarvex/llm-deepseek-api-key": "workspace:*",
+    "@moarvex/llm-pi-ai": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-title": "workspace:*",
+    "@moarvex/session-title-llm": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/agent-loop": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/deepseek-auth": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "name": "@moarvex/client-ui-workflow-run",
+  "description": "Durable workflow-run Conversation Node and nested member disclosure for moa web",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/client/ui-workflow-run"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "moa": {
+    "client": {
+      "inject": [
+        "@moarvex/api-session-controller",
+        "@moarvex/client-locale",
+        "@moarvex/client-ui-chat",
+        "@moarvex/client-ui-conversation",
+        "@moarvex/client-ui-renderer",
+        "@moarvex/client-ui-session",
+        "@moarvex/client-ui-session-status",
+        "@moarvex/client-ui-workspace"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/api-session-controller": "workspace:*",
+    "@moarvex/client-locale": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-test-runtime": "workspace:*",
+    "@moarvex/client-ui-chat": "workspace:*",
+    "@moarvex/client-ui-conversation": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@moarvex/client-ui-renderer": "workspace:*",
+    "@moarvex/client-ui-session": "workspace:*",
+    "@moarvex/client-ui-session-status": "workspace:*",
+    "@moarvex/client-ui-workspace": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/tool-workflow": "workspace:*",
+    "@moarvex/workflow": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "react": "^19.3.1"
+  }
+}

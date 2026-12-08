@@ -1,0 +1,75 @@
+{
+  "name": "@moarvex/client-locale",
+  "description": "Locale plugin: Host-backed preference, extensible language catalog, browser fallback, and typed built-in dictionaries",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/client/locale"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "moa": {
+    "client": {
+      "inject": [
+        "@moarvex/client-connection",
+        "@moarvex/client-ui-renderer",
+        "@moarvex/client-ui-settings",
+        "@moarvex/api-remotes"
+      ],
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/api-remotes": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-test-runtime": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "@moarvex/client-ui-renderer": "workspace:*",
+    "@moarvex/client-ui-settings": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@moarvex/package-manifest": "workspace:*",
+    "react": "^19.3.1",
+    "@moarvex/client-connection": "workspace:*",
+    "@moarvex/settings": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/schemastery": "workspace:~"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  }
+}

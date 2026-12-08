@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/util/values/README.md
+/:
+  en: 6b543e93639271ad
+  zh: 397ce501111fc943
+/moarvex-util-values:
+  en: bc4baf7a77e8cd3c
+  zh: ea8f6c30ab9a31cb
+/moarvex-util-values/summary:
+  en: 7c7e9304b1266973
+  zh: 68dd911e2a80d7a8
+/moarvex-util-values/table-of-contents:
+  en: 80b31a934611cb4a
+  zh: 05f3f7f9cb2fd881
+/moarvex-util-values/use-this-package:
+  en: bbff250eba0f1b89
+  zh: 0a618f05cc88ee2b
+/moarvex-util-values/use-this-package/validate-or-snapshot-json-data:
+  en: 4735ebea586791b3
+  zh: 90dd42c5019f520d
+/moarvex-util-values/use-this-package/read-streamed-arguments:
+  en: c53d8e94245c2378
+  zh: de0308a325b17dad
+/moarvex-util-values/use-this-package/publish-compare-or-retain-keyed-values:
+  en: 13628af2abe3eea6
+  zh: e284bb8d3ebe38ea
+/moarvex-util-values/use-this-package/close-a-discriminated-union:
+  en: f21b7bd8040a72eb
+  zh: 19548d3e537c0b5b
+/moarvex-util-values/understand-the-implementation:
+  en: b4b4f5bf1f554b97
+  zh: 8b01c6f8c0df1df4
+/moarvex-util-values/understand-the-implementation/source-map:
+  en: c2009e51c6f64c0e
+  zh: 3a848671bb98e07c
+/moarvex-util-values/further-exploration:
+  en: d98d4ef71fed50df
+  zh: 139fe1682e2b79d3
+/moarvex-util-values/known-limitations-and-deferred-work:
+  en: dc3626bb369e1230
+  zh: e292836d13ee512c
+/moarvex-util-values/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

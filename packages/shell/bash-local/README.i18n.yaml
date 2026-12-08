@@ -1,0 +1,61 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/shell/bash-local/README.md
+/:
+  en: f70a1e0bb1e0d56d
+  zh: 927e75bc75573410
+/moarvex-bash-local:
+  en: 44cd39ff88a54357
+  zh: e61416f4ec6de665
+/moarvex-bash-local/summary:
+  en: 8f1ea13ae514755e
+  zh: 5c57e339002276f9
+/moarvex-bash-local/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-bash-local/use-this-package:
+  en: 95ae7843275778ca
+  zh: 43b5069075a99625
+/moarvex-bash-local/use-this-package/minimal-configuration:
+  en: cca5471dedaeee0c
+  zh: a510d70b1b1ce167
+/moarvex-bash-local/use-this-package/running-commands:
+  en: a27f24e1c9908612
+  zh: 4183e0c89aebb96c
+/moarvex-bash-local/use-this-package/background-processes:
+  en: 3c580842cc8452af
+  zh: 5a156670a7cacc2a
+/moarvex-bash-local/use-this-package/adjusting-budgets-at-runtime:
+  en: 1098db4c932a48f8
+  zh: 33f78ab65dbfeb1d
+/moarvex-bash-local/understand-the-implementation:
+  en: 05e2abe4a25886fd
+  zh: 3f7f1326dc3c1d3f
+/moarvex-bash-local/understand-the-implementation/design-concept:
+  en: ec84e5746de85fe0
+  zh: 1c353325eeae87c6
+/moarvex-bash-local/understand-the-implementation/source-map:
+  en: 762bafaf8fb721c2
+  zh: cd5dd95212f7c270
+/moarvex-bash-local/understand-the-implementation/main-flow:
+  en: 723bbaedc34e58f3
+  zh: d0239dcfdd8a53c6
+/moarvex-bash-local/understand-the-implementation/invariants-and-ownership:
+  en: 700d57d3dd93b270
+  zh: 1cf728be475bea61
+/moarvex-bash-local/further-exploration:
+  en: 11f64cbd15476a11
+  zh: 848877f344ef0040
+/moarvex-bash-local/model-experience:
+  en: 8e05a480ac5c53b0
+  zh: 61dca4984615bf3e
+/moarvex-bash-local/model-experience/kv-cache-effect:
+  en: 40294c1c31b74824
+  zh: 788a4799b1d65a8b
+/moarvex-bash-local/known-limitations-and-deferred-work:
+  en: a890833bb2a09dca
+  zh: 3eec9c6bd763ce25
+/moarvex-bash-local/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

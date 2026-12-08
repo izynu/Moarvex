@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-chat/README.md
+/:
+  en: d88f75fc0178ba53
+  zh: 52bc7ae9551ab1cf
+/moarvex-client-ui-chat:
+  en: 7b99e7ba3546fd76
+  zh: e43c0965226a961a
+/moarvex-client-ui-chat/summary:
+  en: 4f2d50107db6c4f8
+  zh: ea7ccfcce8f1849e
+/moarvex-client-ui-chat/table-of-contents:
+  en: 5ee429751fcbeb4f
+  zh: 981a37018b6cae3a
+/moarvex-client-ui-chat/reference-previews:
+  en: a9c1e8a276899338
+  zh: fb9e48d3353d4631
+/moarvex-client-ui-chat/hidden-chat-rows:
+  en: a2311391ed2d2dad
+  zh: 52c5e450af746c8d
+/moarvex-client-ui-chat/command-and-failure-rows:
+  en: 01562fc73a16c6a4
+  zh: eab53ed552144bcc
+/moarvex-client-ui-chat/inherited-history-divider:
+  en: 52dde81602bcae8a
+  zh: 74c6252254057b4b
+/moarvex-client-ui-chat/turn-token-usage:
+  en: 3c5a488907d9c3d8
+  zh: b6de36313a8ac393
+/moarvex-client-ui-chat/completed-turn-footer:
+  en: 382821ca3ffa60dd
+  zh: 9840ffa07c13082a
+/moarvex-client-ui-chat/turn-process-folding:
+  en: 6e4d4d745ec0add3
+  zh: 381d8833d868f68f
+/moarvex-client-ui-chat/grouped-rendering:
+  en: 8427d6fe61d5e549
+  zh: ae1b79aaac71db07
+/moarvex-client-ui-chat/scroll-ownership:
+  en: 801f716772ea26eb
+  zh: cce887a7cd645d25
+/moarvex-client-ui-chat/model-experience:
+  en: c17b4dd43a61c569
+  zh: f7414309810c3a08
+/moarvex-client-ui-chat/model-experience/kv-cache-effect:
+  en: 15a7151ff9268f15
+  zh: 6eae68c718be579b
+/moarvex-client-ui-chat/known-limitations-and-deferred-work:
+  en: 0f0fe230b47757c4
+  zh: 0a7bce518c2166a9
+/moarvex-client-ui-chat/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

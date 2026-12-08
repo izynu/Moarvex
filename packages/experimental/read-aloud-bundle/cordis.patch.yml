@@ -1,0 +1,11 @@
+- insert:
+    - id: text-to-speech
+      name: '@moarvex/text-to-speech'
+      config:
+        defaultProvider: deepseek-tts
+    - id: text-to-speech-deepseek
+      name: '@moarvex/text-to-speech-deepseek'
+    - id: read-aloud
+      name: '@moarvex/read-aloud'
+    - id: ui-read-aloud
+      name: '@moarvex/client-ui-read-aloud'

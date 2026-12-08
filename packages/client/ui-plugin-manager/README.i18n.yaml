@@ -1,0 +1,67 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-plugin-manager/README.md
+/:
+  en: 65c981be6a40344b
+  zh: 468873de4e2db85f
+/moarvex-client-ui-plugin-manager:
+  en: b8f444ae057f7c3a
+  zh: 0cd5de8d484a1aca
+/moarvex-client-ui-plugin-manager/summary:
+  en: 3c168fb38c18d523
+  zh: 13c37617819af3fe
+/moarvex-client-ui-plugin-manager/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-client-ui-plugin-manager/use-this-package:
+  en: 37ef270131913c61
+  zh: 53500501b673cef8
+/moarvex-client-ui-plugin-manager/use-this-package/installing-a-bundle:
+  en: d019745b98b164fb
+  zh: a1f2d819ae510a7a
+/moarvex-client-ui-plugin-manager/use-this-package/updating-a-bundle:
+  en: a0eb36d5e480e391
+  zh: 8065e7473b11d079
+/moarvex-client-ui-plugin-manager/use-this-package/switching-a-bundle:
+  en: e635efe2cceca35b
+  zh: 263f1928135a68c2
+/moarvex-client-ui-plugin-manager/use-this-package/switching-one-row-of-a-bundle:
+  en: 472a852656724353
+  zh: c75249a1637b2df8
+/moarvex-client-ui-plugin-manager/use-this-package/configuration-pages:
+  en: 0150f5a1c4d0230d
+  zh: b0a1050f68864119
+/moarvex-client-ui-plugin-manager/use-this-package/detail-page-extension-points:
+  en: 16dbfb0ab558c951
+  zh: adf098c0751a7144
+/moarvex-client-ui-plugin-manager/use-this-package/page-tabs:
+  en: 0453d250cb2275fd
+  zh: a9d28a6328a87bad
+/moarvex-client-ui-plugin-manager/understand-the-implementation:
+  en: 203168fc87e939bd
+  zh: 72d0ccd2c54f3f44
+/moarvex-client-ui-plugin-manager/understand-the-implementation/registration:
+  en: 93871919adaf1082
+  zh: 67c9ef0b500e6917
+/moarvex-client-ui-plugin-manager/understand-the-implementation/the-store:
+  en: ef7ab41b4119c7b9
+  zh: 3166661bf84415e5
+/moarvex-client-ui-plugin-manager/understand-the-implementation/configuration-slots:
+  en: 44981c52937821d0
+  zh: 8decb8f7ca1b0940
+/moarvex-client-ui-plugin-manager/further-exploration:
+  en: 0ca6dd4ba0f51de1
+  zh: f1cfba00007da951
+/moarvex-client-ui-plugin-manager/model-experience:
+  en: 8dcc6c6fbfb567d2
+  zh: 43690ae350f1d6a7
+/moarvex-client-ui-plugin-manager/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: 2064958b0754647e
+/moarvex-client-ui-plugin-manager/known-limitations-and-deferred-work:
+  en: 5b8ea1f2716cd982
+  zh: 396787113066a554
+/moarvex-client-ui-plugin-manager/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-12-forge-status-briefs.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-12-forge-status-briefs.md
+/agent-note-forge-status-briefs:
+  en: ea5f5bc4cca1a55b
+  zh: 4d409491c570df6b
+/agent-note-forge-status-briefs/problem:
+  en: e936750f7bc233b8
+  zh: a356091c7d83c9fc
+/agent-note-forge-status-briefs/decision:
+  en: 7e02aac70c8ba4b2
+  zh: 964d659d16d1ce50
+/agent-note-forge-status-briefs/alternatives-considered:
+  en: 4dfbe3ae83d89e7a
+  zh: 74ded5f0f1b8c5b3
+/agent-note-forge-status-briefs/consequences:
+  en: 2b4e5ebfef68df7e
+  zh: 72e774ad90908f21

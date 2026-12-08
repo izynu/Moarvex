@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-10-15-plugin-detail-documents.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-10-15-plugin-detail-documents.md
+/agent-note-plugin-detail-documents:
+  en: 9fdd9bd951865d96
+  zh: 1cb67c0882e81a74
+/agent-note-plugin-detail-documents/problem:
+  en: 729f9c73d354a770
+  zh: 23c40c9d9f00f936
+/agent-note-plugin-detail-documents/decision:
+  en: bd7fb27f6242b4c0
+  zh: e25309b30eafde29
+/agent-note-plugin-detail-documents/alternatives-considered:
+  en: 791b7839125f9f99
+  zh: f75e3abeb9777494
+/agent-note-plugin-detail-documents/consequences:
+  en: 0a37ee01fc43ff26
+  zh: 156571e1d3181015

@@ -1,0 +1,79 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write apps/desktop/README.md
+/:
+  en: 0d36989eb614345d
+  zh: a0a1a18c07621393
+/moarvex-desktop:
+  en: 298dff88cde31d44
+  zh: 3abecafcea71b10d
+/moarvex-desktop/summary:
+  en: 7bc8bf30de693222
+  zh: e85993d8852b6cab
+/moarvex-desktop/table-of-contents:
+  en: 7359ceba08becbc7
+  zh: 8d5ee3953214ceab
+/moarvex-desktop/application-overview:
+  en: fe5ad972439afee4
+  zh: ab63bbe19d02f576
+/moarvex-desktop/terminal-command:
+  en: 6cee5999931d0bf4
+  zh: 8dec821ad818277c
+/moarvex-desktop/closing-the-window-and-quitting:
+  en: df3c7c375a3fd646
+  zh: 48028fa0f24543d7
+/moarvex-desktop/key-technical-decisions:
+  en: 330e535ca7361981
+  zh: 293499d6ab0ce62f
+/moarvex-desktop/key-technical-decisions/bundled-workspace-dependencies:
+  en: 2b89d5db89bba9fc
+  zh: 6e5381e99a649cf6
+/moarvex-desktop/bundled-command-runtime:
+  en: 1f45ed1f3f09963f
+  zh: c1f09f6de78cfd62
+/moarvex-desktop/installation-ownership:
+  en: 996b0e41d780b16f
+  zh: 4536c20d00395434
+/moarvex-desktop/installation-ownership/runtime-and-plugin-activation:
+  en: 1d20ce1267a110ea
+  zh: a62e4ed428e0c9e4
+/moarvex-desktop/installation-ownership/host-environment:
+  en: 0b761baa16d85bbf
+  zh: 7fcf2a528ace8c42
+/moarvex-desktop/develop:
+  en: 245340990729f5df
+  zh: 7522fafebb751686
+/moarvex-desktop/develop/startup-onboarding:
+  en: 2732c442a5849be1
+  zh: 72777ca674961f1b
+/moarvex-desktop/develop/welcome-window-appearance:
+  en: a135b5081b2f5d78
+  zh: 2ddfe621fc9676d2
+/moarvex-desktop/package:
+  en: 3726baf62a0d2f08
+  zh: 77ce15f19cdd0116
+/moarvex-desktop/windows-installer-interface:
+  en: e5acf785719deb90
+  zh: f180158b058dc4af
+/moarvex-desktop/updates:
+  en: 3288d6fb3f2a566a
+  zh: 2ea1c991b0154ffa
+/moarvex-desktop/updates/local-desktop-settings:
+  en: 9bee722c691fd8ff
+  zh: 572ec0927f77b568
+/moarvex-desktop/updates/mandatory-update-policy:
+  en: d7cfc0d0617adb74
+  zh: 5fd7e53d99afeaf9
+/moarvex-desktop/updates/local-updater-qualification:
+  en: 0109ccfe22ad2603
+  zh: 34fc48fb2bba9553
+/moarvex-desktop/low-level-development-overrides:
+  en: 58672cc19230d90e
+  zh: 1e60c3678d6e4ad0
+/moarvex-desktop/known-limitations:
+  en: c89a3b24000f9d1d
+  zh: 90814a6bff303ef3
+/moarvex-desktop/dev-note:
+  en: a7a6362059bca2d0
+  zh: 9cf44455b09cad72

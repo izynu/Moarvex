@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for 2026-08-05-agent-teams.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-08-05-agent-teams.md
+/agent-note-durable-agent-teams-over-continuable-children:
+  en: 504ad2d0c5ea08aa
+  zh: a6ac683e39d27647
+/agent-note-durable-agent-teams-over-continuable-children/problem:
+  en: 4db2988fed6f1836
+  zh: b869d49a02298762
+/agent-note-durable-agent-teams-over-continuable-children/decision:
+  en: 45a8187230b3f363
+  zh: 4bf399ee88860e2f
+/agent-note-durable-agent-teams-over-continuable-children/profile-delegation:
+  en: 2110455794d9bfc3
+  zh: ddd3255041f5db35
+/agent-note-durable-agent-teams-over-continuable-children/team-identity:
+  en: 4e088a6f7519301f
+  zh: f956ff0be3412a02
+/agent-note-durable-agent-teams-over-continuable-children/provisioning-and-recovery:
+  en: 1423108fb54feffa
+  zh: a9da3c7c7a2c7b08
+/agent-note-durable-agent-teams-over-continuable-children/mailbox-and-task-transactions:
+  en: 59ae5c2bee00799d
+  zh: 3cb673b1adc662bd
+/agent-note-durable-agent-teams-over-continuable-children/shared-checkout-boundary:
+  en: ef30cc1c50c13040
+  zh: b955bcc5e8823ed2
+/agent-note-durable-agent-teams-over-continuable-children/web-projection:
+  en: 1dc1386f5033e83b
+  zh: 533803da51f3716f
+/agent-note-durable-agent-teams-over-continuable-children/alternatives-considered:
+  en: 960459e34f7ab161
+  zh: 0d8d40e6e3397b6d
+/agent-note-durable-agent-teams-over-continuable-children/testing:
+  en: 6590f73b6b323b86
+  zh: f01d580310e70205
+/agent-note-durable-agent-teams-over-continuable-children/consequences:
+  en: c071fa2ccdb911b5
+  zh: 3b8cf0d3303a4d40

@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for 2026-09-19-windows-acl-mandatory-integrity-confinement.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-09-19-windows-acl-mandatory-integrity-confinement.md
+/agent-note-windows-sandbox-delete-confinement-mandatory-integrity-plus-an-ambient-delete-deny:
+  en: b2f6066dc9cdb5c1
+  zh: 781fe515b8121497
+/agent-note-windows-sandbox-delete-confinement-mandatory-integrity-plus-an-ambient-delete-deny/problem:
+  en: f74ccc253eb22b01
+  zh: 30fb5934919e11b0
+/agent-note-windows-sandbox-delete-confinement-mandatory-integrity-plus-an-ambient-delete-deny/decision:
+  en: 08406f9c720d66c1
+  zh: b9c81901488d73b5
+/agent-note-windows-sandbox-delete-confinement-mandatory-integrity-plus-an-ambient-delete-deny/alternatives-considered:
+  en: 6119e2aff3b6be5a
+  zh: 4237c596c10e1ee9
+/agent-note-windows-sandbox-delete-confinement-mandatory-integrity-plus-an-ambient-delete-deny/alternatives-considered/why-not-make-the-label-revocable-per-session:
+  en: 198f33d224035c53
+  zh: 63068271658034e7
+/agent-note-windows-sandbox-delete-confinement-mandatory-integrity-plus-an-ambient-delete-deny/alternatives-considered/why-not-untrusted-integrity-for-read-only-mode:
+  en: 5f53545a83ccd02c
+  zh: f8fd05c1f3440e41
+/agent-note-windows-sandbox-delete-confinement-mandatory-integrity-plus-an-ambient-delete-deny/alternatives-considered/why-not-deny-file-delete-child-with-oi-ci:
+  en: bcc218945d35ca85
+  zh: 30c9f0700f37b4b5
+/agent-note-windows-sandbox-delete-confinement-mandatory-integrity-plus-an-ambient-delete-deny/alternatives-considered/why-not-drop-the-confinement-layer-and-document-the-escape:
+  en: 9ff963493255783c
+  zh: 41b5577792e977cd
+/agent-note-windows-sandbox-delete-confinement-mandatory-integrity-plus-an-ambient-delete-deny/alternatives-considered/why-not-give-each-workspace-its-own-integrity-level:
+  en: c39c82f7b745d672
+  zh: 7b38d3c4b889dac6
+/agent-note-windows-sandbox-delete-confinement-mandatory-integrity-plus-an-ambient-delete-deny/consequences:
+  en: fc4a42f30c60576f
+  zh: 2826e846e9753b8e
+/agent-note-windows-sandbox-delete-confinement-mandatory-integrity-plus-an-ambient-delete-deny/testing:
+  en: 6c1deeacdbff418d
+  zh: 4d7c546e19da5e53
+/agent-note-windows-sandbox-delete-confinement-mandatory-integrity-plus-an-ambient-delete-deny/related:
+  en: 221130ad3ec58385
+  zh: ac4fbc864bc01962

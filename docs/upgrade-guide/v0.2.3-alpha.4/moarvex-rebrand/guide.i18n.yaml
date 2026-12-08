@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.3-alpha.4/moarvex-rebrand/guide.md
+/:
+  en: 3374eca4e9bd7494
+  zh: 09d1581d9794e8e0
+/migrating-from-moarvex:
+  en: fdcaba8e02d1ebe4
+  zh: c65e0d50652f3cf2
+/migrating-from-moarvex/change:
+  en: 21f67e54e71ad96b
+  zh: f46d0b097f27f95d
+/migrating-from-moarvex/migration:
+  en: 77a45e99483b6164
+  zh: 7406f22509780da7

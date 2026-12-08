@@ -1,0 +1,60 @@
+{
+  "name": "@moarvex/experimental-browser-use-playwright-mcp",
+  "description": "Experimental per-Session Chromium browser tools through @playwright/mcp",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/experimental/browser-use-playwright-mcp"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@moarvex/experimental-browser-use-runtime": "workspace:*",
+    "@playwright/mcp": "0.0.80"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/browser-use": "workspace:*",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/working-directory": "workspace:*"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/cordis-plugin-include": "workspace:~",
+    "@moarvex/browser-use": "workspace:*",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/agent-loop": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/working-directory": "workspace:*"
+  }
+}

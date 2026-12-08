@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-10-29-windows-file-tool-directory-grants.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-29-windows-file-tool-directory-grants.md
+/agent-note-windows-additional-directory-grants-stay-in-file-tools:
+  en: db99d9d5e913d685
+  zh: 2c95d4c6a56ac54a
+/agent-note-windows-additional-directory-grants-stay-in-file-tools/problem:
+  en: 6b1e9e64dd4ff325
+  zh: 069782557d730816
+/agent-note-windows-additional-directory-grants-stay-in-file-tools/decision:
+  en: 39d48475500f1184
+  zh: d70c7a246de2487f
+/agent-note-windows-additional-directory-grants-stay-in-file-tools/alternatives-considered:
+  en: 09d6cceef8004a65
+  zh: e9009eb5bbae1d87
+/agent-note-windows-additional-directory-grants-stay-in-file-tools/consequences:
+  en: a37925f508bb5644
+  zh: f5a6cb4e099f94c6

@@ -1,0 +1,73 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/extensions/cordis-host-runner/README.md
+/:
+  en: ac7eacf5f9b1e727
+  zh: 61461cb68f91fcce
+/moarvex-cordis-host-runner:
+  en: 864057fbcbe4aa96
+  zh: 944f693a3bac8bbd
+/moarvex-cordis-host-runner/summary:
+  en: cf0da7fc4aa66f8f
+  zh: 825eaee542839195
+/moarvex-cordis-host-runner/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-cordis-host-runner/use-this-package:
+  en: a52faa043c3b253f
+  zh: adf53bb005915e18
+/moarvex-cordis-host-runner/use-this-package/minimal-configuration:
+  en: c0095379c61dcf1d
+  zh: e6afefc7f483be7f
+/moarvex-cordis-host-runner/use-this-package/host-inspect-providers:
+  en: 84f9802c0c428492
+  zh: bdd9151d640e6042
+/moarvex-cordis-host-runner/use-this-package/client-inspection:
+  en: 020438ac524974b4
+  zh: 9f073882a68df78c
+/moarvex-cordis-host-runner/use-this-package/what-a-run-does:
+  en: a3c86c081974a710
+  zh: 180e1b7824c070d4
+/moarvex-cordis-host-runner/use-this-package/what-happens-to-definitions:
+  en: efa6222fe868860d
+  zh: b44cdfd210660faf
+/moarvex-cordis-host-runner/use-this-package/trust-stance:
+  en: bdfacfb85df6fe83
+  zh: f652122740b6b51f
+/moarvex-cordis-host-runner/understand-the-implementation:
+  en: b0a536c0d00cbdb8
+  zh: 08e5d813aa6a612a
+/moarvex-cordis-host-runner/understand-the-implementation/design-philosophy:
+  en: 2193b1c446b388fc
+  zh: 6173e0e3e2df6812
+/moarvex-cordis-host-runner/understand-the-implementation/source-map:
+  en: 74b58af9244c13f3
+  zh: 2308bb25beb303ce
+/moarvex-cordis-host-runner/understand-the-implementation/how-a-run-flows:
+  en: 30d356fd28ffb970
+  zh: da9c127f33c8d694
+/moarvex-cordis-host-runner/further-exploration:
+  en: ef4ee590b0e76771
+  zh: a0b5bda17da03757
+/moarvex-cordis-host-runner/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-cordis-host-runner/model-experience/run-outcomes-refusals-and-diagnostics-relayed-to-the-owning-session:
+  en: f53130bb645f50df
+  zh: 603361c566527789
+/moarvex-cordis-host-runner/model-experience/run-outcomes-refusals-and-diagnostics-relayed-to-the-owning-session/what-the-model-sees:
+  en: b4e777c3227397c4
+  zh: ef97a60f3833f072
+/moarvex-cordis-host-runner/model-experience/run-outcomes-refusals-and-diagnostics-relayed-to-the-owning-session/token-effect:
+  en: c7ef63dd8179a97e
+  zh: e66545088d00956a
+/moarvex-cordis-host-runner/model-experience/run-outcomes-refusals-and-diagnostics-relayed-to-the-owning-session/kv-cache-effect:
+  en: bbc4338c3035757a
+  zh: f51f4848786d5606
+/moarvex-cordis-host-runner/known-limitations-and-deferred-work:
+  en: d6a71409b13abe23
+  zh: 67102759635dea31
+/moarvex-cordis-host-runner/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

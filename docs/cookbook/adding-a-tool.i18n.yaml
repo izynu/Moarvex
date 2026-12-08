@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for adding-a-tool.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cookbook/adding-a-tool.md
+/tool-authoring-reference:
+  en: baa65dde681a8991
+  zh: 948c925c9ba59fb1
+/tool-authoring-reference/the-minimal-shape:
+  en: 2cc80a2a79e23005
+  zh: 87e43383055890ce
+/tool-authoring-reference/rules-of-the-execute-contract:
+  en: e0598726cf2bde09
+  zh: 85722293df5ee473
+/tool-authoring-reference/long-running-work:
+  en: 59e2d65abcfddd80
+  zh: 75b5d1d5275ca792
+/tool-authoring-reference/execution-policy-and-observation:
+  en: da637b395845f903
+  zh: 84b49fd2fb29ead2
+/tool-authoring-reference/ptc-mode-reaches-your-tool-for-free:
+  en: 83eec5b04257bf0c
+  zh: 8041fe0852f0e0e4
+/tool-authoring-reference/how-your-tool-renders-in-a-ui:
+  en: 905e7e8d181b3e71
+  zh: 643ce10d1ceeb580
+/tool-authoring-reference/web-client-presentation:
+  en: 664748a0e16ac6b3
+  zh: 225eec45e7ac3929
+/tool-authoring-reference/verification:
+  en: 6cf1b2bf7929653c
+  zh: 4adfe42961be2b1b

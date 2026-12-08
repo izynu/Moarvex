@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/feedback/message-feedback/README.md
+/:
+  en: f3648275facc4888
+  zh: 110c0e8aedf63e4e
+/moarvex-message-feedback:
+  en: ba938f6ebaee9f17
+  zh: ec468b5925c50585
+/moarvex-message-feedback/summary:
+  en: 5df7cf190639010a
+  zh: c5ed03b778744063
+/moarvex-message-feedback/table-of-contents:
+  en: 122f0d41696980b1
+  zh: 528864635b577290
+/moarvex-message-feedback/use-this-package:
+  en: 73d9de422323ee2d
+  zh: 85c40d5d69ce14d2
+/moarvex-message-feedback/use-this-package/configuration:
+  en: 68d5e2059f1d4873
+  zh: 6ce515d1fde761a1
+/moarvex-message-feedback/use-this-package/reading-and-changing-feedback:
+  en: 635c97027fe0c4c3
+  zh: aa0515eb9ae4ca83
+/moarvex-message-feedback/understand-the-implementation:
+  en: ee4615a04fa6503d
+  zh: ee2c5fb2204a43cf
+/moarvex-message-feedback/understand-the-implementation/canonical-log-and-durability:
+  en: 61d2a12bd43d35b7
+  zh: 45e87697aa54c487
+/moarvex-message-feedback/understand-the-implementation/source-map:
+  en: 3afdb7fd0023501b
+  zh: 70a4b9834a2025b4
+/moarvex-message-feedback/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-message-feedback/model-experience/message-feedback:
+  en: 73eacb58a40342f6
+  zh: 1ee3049173128f61
+/moarvex-message-feedback/model-experience/message-feedback/what-the-model-sees:
+  en: 3928187c2f20ec0f
+  zh: fd5273ee1a885bde
+/moarvex-message-feedback/model-experience/message-feedback/token-effect:
+  en: 5ff6c3ac5017b3ef
+  zh: 4ccd5af39b37dd1c
+/moarvex-message-feedback/model-experience/message-feedback/kv-cache-effect:
+  en: 2bdd13dcb4078358
+  zh: 591328cf1a061fca
+/moarvex-message-feedback/known-limitations-and-deferred-work:
+  en: bf6039708a05998e
+  zh: 2a9f7011ff061906
+/moarvex-message-feedback/known-limitations-and-deferred-work/dev-note:
+  en: 688a6984cb1c512c
+  zh: 088403c5ec81b79c

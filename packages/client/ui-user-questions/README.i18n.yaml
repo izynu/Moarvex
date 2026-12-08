@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-user-questions/README.md
+/:
+  en: ac139a7fc8732ce2
+  zh: 0c10bec312168dbf
+/moarvex-client-ui-user-questions:
+  en: 1e768980cdb67a6e
+  zh: 30cc4eec8e8506f9
+/moarvex-client-ui-user-questions/summary:
+  en: 1aa6291852d48a08
+  zh: 414eed268fb2cf1f
+/moarvex-client-ui-user-questions/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-client-ui-user-questions/use-this-package:
+  en: 6dbd638e3bd98347
+  zh: 2009f93cc7f004d5
+/moarvex-client-ui-user-questions/use-this-package/answering:
+  en: 8900fbf9cbd72083
+  zh: 67a951d58a029a58
+/moarvex-client-ui-user-questions/use-this-package/reading-a-settled-question-back:
+  en: d51f61aec8981c28
+  zh: 9973db6ce3fe6b72
+/moarvex-client-ui-user-questions/use-this-package/the-plan-review-card:
+  en: e5c3e0975c3d59f4
+  zh: 9efb62800c0e1ba2
+/moarvex-client-ui-user-questions/use-this-package/failure-and-recovery:
+  en: b0183dae5eb982a9
+  zh: 28696354340c56a8
+/moarvex-client-ui-user-questions/understand-the-implementation:
+  en: 77e1b2585acdf67b
+  zh: d433ec185c6b8f57
+/moarvex-client-ui-user-questions/understand-the-implementation/reopening-a-panel:
+  en: 2890655e68be61d8
+  zh: 56da2b2fa6c9fc78
+/moarvex-client-ui-user-questions/understand-the-implementation/intent-surface-election:
+  en: 126a889edbc42edd
+  zh: 7e08968cd61d42a2
+/moarvex-client-ui-user-questions/understand-the-implementation/copy-and-locale:
+  en: 5ca251aeff0f97ed
+  zh: 3f43f0d8c3774c7f
+/moarvex-client-ui-user-questions/further-exploration:
+  en: e42100b9e4bd6400
+  zh: e3f956621e8cdd8b
+/moarvex-client-ui-user-questions/model-experience:
+  en: 3e3175823f327162
+  zh: 583f6ac665063538
+/moarvex-client-ui-user-questions/model-experience/kv-cache-effect:
+  en: 261cf2a966feae87
+  zh: 95e242ee7cd97bff
+/moarvex-client-ui-user-questions/known-limitations-and-deferred-work:
+  en: d61767a407077aaf
+  zh: 891e7bffa61f3017
+/moarvex-client-ui-user-questions/known-limitations-and-deferred-work/dev-note:
+  en: 4ff0c667c1b130df
+  zh: 3f42eaff797dc46d

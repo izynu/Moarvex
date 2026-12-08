@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/preset/agent-preset/README.md
+/:
+  en: a3eb6ca39858c3d0
+  zh: 6fc16750d5f06034
+/moarvex-agent-preset:
+  en: c972c25370a69d17
+  zh: fbf4140f14dcd020
+/moarvex-agent-preset/summary:
+  en: af8933f035049563
+  zh: ab7a5f3dc562e84d
+/moarvex-agent-preset/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: b3ad7867f23dad1c
+/moarvex-agent-preset/use-this-package:
+  en: 0fd53debdef99ad9
+  zh: f8fcbfa9a7eae858
+/moarvex-agent-preset/understand-the-implementation:
+  en: b0009cf2c9ab2d14
+  zh: a63848cff185115a
+/moarvex-agent-preset/further-exploration:
+  en: 5985f474d1600b14
+  zh: 72e6dbe8eb972263
+/moarvex-agent-preset/model-experience:
+  en: e982cd210104c513
+  zh: cbde971d870c7ca5
+/moarvex-agent-preset/model-experience/kv-cache-effect:
+  en: 4644bd5f0c865667
+  zh: 9aedc8ac43fb8b61
+/moarvex-agent-preset/known-limitations-and-deferred-work:
+  en: d4dbce86236e8e91
+  zh: 11766aef5d0ff536
+/moarvex-agent-preset/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

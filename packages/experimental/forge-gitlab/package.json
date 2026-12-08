@@ -1,0 +1,71 @@
+{
+  "name": "@moarvex/forge-gitlab",
+  "description": "GitLab provider for the experimental forge registry, read and written through the GitLab CLI on the host",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/experimental/forge-gitlab"
+  },
+  "dependencies": {
+    "@moarvex/timeout": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "diff": "^9.0.0",
+    "execa": "^10.0.1",
+    "p-limit": "7.3.3",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/experimental-forge": "workspace:*",
+    "@moarvex/experimental-forge-session": "workspace:*",
+    "@moarvex/subprocess": "workspace:*",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/settings": "workspace:*"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/experimental-forge": "workspace:*",
+    "@moarvex/experimental-forge-session": "workspace:*",
+    "@moarvex/subprocess": "workspace:*",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/settings": "workspace:*"
+  },
+  "peerDependenciesMeta": {
+    "@moarvex/experimental-forge-session": {
+      "optional": true
+    },
+    "@moarvex/cordis-plugin-loader": {
+      "optional": true
+    },
+    "@moarvex/settings": {
+      "optional": true
+    }
+  }
+}

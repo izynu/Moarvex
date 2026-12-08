@@ -1,0 +1,136 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/shell/tool-bash/README.md
+/:
+  en: aa0f6a31440050d2
+  zh: 388fc575115b9a4f
+/moarvex-tool-bash:
+  en: 13882bfd566ec3d9
+  zh: 5578045c418ce05a
+/moarvex-tool-bash/summary:
+  en: 2a2b01f9e2d58f36
+  zh: a7c0adc4ece9a13e
+/moarvex-tool-bash/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-tool-bash/use-this-package:
+  en: 92c566ddfffb1ede
+  zh: 76dc4e28a5a6bbd4
+/moarvex-tool-bash/use-this-package/minimal-configuration:
+  en: 1354815b9f0c5928
+  zh: 3d779f8911476d4a
+/moarvex-tool-bash/use-this-package/running-a-command:
+  en: 7610fa7c373e339a
+  zh: e3001ca072f53734
+/moarvex-tool-bash/use-this-package/running-long-commands-in-the-background:
+  en: 5ef9cf0e2bfdd7c2
+  zh: b8e97679a0e7a295
+/moarvex-tool-bash/use-this-package/foreground-commands-as-jobs:
+  en: d6da2d08afdca324
+  zh: 606b7b1da7447874
+/moarvex-tool-bash/use-this-package/sandboxed-execution-and-escalation:
+  en: d34f3a5e7cb97080
+  zh: 425ff69cd0e54263
+/moarvex-tool-bash/use-this-package/running-in-a-remote-execution-environment:
+  en: a7858857acde6dfb
+  zh: 1f097bd70383a8c5
+/moarvex-tool-bash/use-this-package/remote-background-commands:
+  en: 5d6a8aba6a07ff06
+  zh: 0f514f8dccd7e8b7
+/moarvex-tool-bash/use-this-package/remote-confinement:
+  en: db378b5f8d2c14ce
+  zh: 48f232c4701f2c53
+/moarvex-tool-bash/use-this-package/what-can-go-wrong:
+  en: b7b913ac702d1466
+  zh: 1afd510f6d35aee7
+/moarvex-tool-bash/understand-the-implementation:
+  en: 165313776a851b51
+  zh: 828f48807036aff0
+/moarvex-tool-bash/understand-the-implementation/design-philosophy:
+  en: 1c2a734d7c8367aa
+  zh: 7c782f20d997a71b
+/moarvex-tool-bash/understand-the-implementation/source-map:
+  en: 53c99357332a1385
+  zh: cb2b84949bb144db
+/moarvex-tool-bash/understand-the-implementation/request-resolution:
+  en: 4ec549c109066c2b
+  zh: 5a6b2aba23f53bf1
+/moarvex-tool-bash/understand-the-implementation/rendering-story:
+  en: 6ca117dabd975557
+  zh: bdfe8d714202828b
+/moarvex-tool-bash/further-exploration:
+  en: 7e05a091068be1d1
+  zh: 4d9e8e6187f5e8c1
+/moarvex-tool-bash/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-tool-bash/model-experience/system-prompt:
+  en: cf78b9dd5596495f
+  zh: bd44560f8c2435e8
+/moarvex-tool-bash/model-experience/system-prompt/what-the-model-sees:
+  en: f8173d0103e0c6b6
+  zh: ed8b92539ee74156
+/moarvex-tool-bash/model-experience/system-prompt/what-the-model-sees/bash-guidance:
+  en: 2d65d6ca9b82df1d
+  zh: 016a14eee33eba62
+/moarvex-tool-bash/model-experience/system-prompt/token-effect:
+  en: a38d59e3e6d8a1c9
+  zh: 96d60abecd38307b
+/moarvex-tool-bash/model-experience/system-prompt/kv-cache-effect:
+  en: 06f29b209347522f
+  zh: 4dd39a5a3b738c59
+/moarvex-tool-bash/model-experience/tool-schemas:
+  en: 3039bc5e7a796b21
+  zh: 6b7a9eaf69c9ea53
+/moarvex-tool-bash/model-experience/tool-schemas/what-the-model-sees:
+  en: ba85fe5b92daee6b
+  zh: ff9de885e3fff347
+/moarvex-tool-bash/model-experience/tool-schemas/token-effect:
+  en: cdbd4262314e6856
+  zh: e8c12c0cf5492386
+/moarvex-tool-bash/model-experience/tool-schemas/kv-cache-effect:
+  en: 8b821a8b34948af9
+  zh: 858244c080bfc5cb
+/moarvex-tool-bash/model-experience/foreground-result:
+  en: d83f1f25a3719c54
+  zh: 445ca808e28dc936
+/moarvex-tool-bash/model-experience/foreground-result/what-the-model-sees:
+  en: 03346d3f6069b67d
+  zh: 28c9c3bb401fe354
+/moarvex-tool-bash/model-experience/foreground-result/token-effect:
+  en: b2018adbda15b8a7
+  zh: 79521073a45c7f80
+/moarvex-tool-bash/model-experience/foreground-result/kv-cache-effect:
+  en: f5d5f97a153f7c70
+  zh: 31911b4f3506d6c8
+/moarvex-tool-bash/model-experience/background-job-context-and-results:
+  en: 38ce70c1818a5694
+  zh: ed3ad10f12ed1b8e
+/moarvex-tool-bash/model-experience/background-job-context-and-results/what-the-model-sees:
+  en: a36af6729bb27b04
+  zh: 32c29d318f98d1a9
+/moarvex-tool-bash/model-experience/background-job-context-and-results/token-effect:
+  en: 3a0d2d43640158d6
+  zh: 45ae711aedaa1d41
+/moarvex-tool-bash/model-experience/background-job-context-and-results/kv-cache-effect:
+  en: f5d5f97a153f7c70
+  zh: 31911b4f3506d6c8
+/moarvex-tool-bash/model-experience/tool-errors:
+  en: 2d4f2c8605eccab3
+  zh: 67f1f0218f73c6bf
+/moarvex-tool-bash/model-experience/tool-errors/what-the-model-sees:
+  en: ab63977179d41f03
+  zh: 15949bed2c571d53
+/moarvex-tool-bash/model-experience/tool-errors/token-effect:
+  en: a3a78ef476ec5e56
+  zh: dd2c8ad0f69e8ff1
+/moarvex-tool-bash/model-experience/tool-errors/kv-cache-effect:
+  en: f5d5f97a153f7c70
+  zh: 31911b4f3506d6c8
+/moarvex-tool-bash/known-limitations-and-deferred-work:
+  en: 89aeb39b89488aee
+  zh: 6d35f42e2f0d50a4
+/moarvex-tool-bash/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

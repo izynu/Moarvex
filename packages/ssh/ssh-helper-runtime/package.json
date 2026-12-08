@@ -1,0 +1,67 @@
+{
+  "name": "@moarvex/ssh-helper-runtime",
+  "description": "Private executable carrier for the POSIX SSH helper and managed workers",
+  "version": "0.2.3-alpha.4",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/app-boot": "workspace:*",
+    "@moarvex/fs-ssh": "workspace:*",
+    "@moarvex/subprocess-ssh": "workspace:*",
+    "@moarvex/sandbox-ssh": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/cosmokit": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/fs-local": "workspace:*",
+    "@moarvex/fs-sandbox": "workspace:*",
+    "@moarvex/http-proxy": "workspace:*",
+    "@moarvex/lazy-require": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/ptc-runtime": "workspace:*",
+    "@moarvex/ptc-runtime-node": "workspace:*",
+    "@moarvex/sandbox": "workspace:*",
+    "@moarvex/sandbox-local": "workspace:*",
+    "@moarvex/sandbox-policy": "workspace:*",
+    "@moarvex/sandbox-windows-acl": "workspace:*",
+    "@moarvex/scope": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/skill": "workspace:*",
+    "@moarvex/ssh": "workspace:*",
+    "@moarvex/subprocess": "workspace:*",
+    "@moarvex/subprocess-local": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/timeout": "workspace:*",
+    "@moarvex/typert-protocol": "workspace:*",
+    "@moarvex/util-crypto": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/win32-process": "workspace:*",
+    "@moarvex/node-addon-system": "workspace:~",
+    "@moarvex/schemastery": "workspace:~"
+  }
+}

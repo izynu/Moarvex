@@ -1,0 +1,106 @@
+{
+  "name": "@moarvex/client-ui-plugin-manager",
+  "description": "Plugin management for the moa web client: the sidebar Plugins panel installs, enables, disables, retries, and composes installed plugin packages",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/client/ui-plugin-manager"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./typert": {
+      "types": "./lib/typert.host.d.ts",
+      "default": "./lib/typert.host.js"
+    },
+    "./remote": {
+      "types": "./lib/typert.remote-client.d.ts",
+      "default": "./lib/typert.remote-client.js"
+    },
+    "./locale/*.json": "./locale/*.json"
+  },
+  "moa": {
+    "client": {
+      "inject": [
+        "@moarvex/api-remotes",
+        "@moarvex/client-locale",
+        "@moarvex/client-modules",
+        "@moarvex/client-ui-conversation",
+        "@moarvex/client-ui-input-trigger",
+        "@moarvex/client-ui-layout",
+        "@moarvex/client-ui-sidebar"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/api-remote-access": "workspace:*",
+    "@moarvex/api-remotes": "workspace:*",
+    "@moarvex/client-locale": "workspace:*",
+    "@moarvex/client-modules": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-test-runtime": "workspace:*",
+    "@moarvex/client-ui-conversation": "workspace:*",
+    "@moarvex/client-ui-input-trigger": "workspace:*",
+    "@moarvex/client-ui-layout": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "@moarvex/client-ui-renderer": "workspace:*",
+    "@moarvex/client-ui-sidebar": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@moarvex/official-bundles": "workspace:*",
+    "@moarvex/package-manifest": "workspace:*",
+    "@testing-library/react": "^16.3.3",
+    "clsx": "^2.1.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "@moarvex/util-crypto": "workspace:*",
+    "@moarvex/client-ui-settings": "workspace:*",
+    "@moarvex/plugin-manager": "workspace:*",
+    "@moarvex/client-product-analytics": "workspace:*",
+    "@moarvex/util-text-search": "workspace:*"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "lib/typert.host.js",
+    "lib/typert.host.d.ts",
+    "lib/typert.remote-client.js",
+    "lib/typert.remote-client.d.ts",
+    "lib/typert.remote-client.d.ts.map",
+    "src"
+  ],
+  "dependencies": {
+    "@moarvex/timeout": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "zod": "4.6.6",
+    "@moarvex/typert-protocol": "workspace:*"
+  }
+}

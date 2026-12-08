@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-10-deepseek-request-authentication.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-10-deepseek-request-authentication.md
+/agent-note-deepseek-request-authentication-one-service-releases-the-api-key-or-the-account-sign-in-to-every-deepseek-consumer:
+  en: cf2e352d9d35c23b
+  zh: 30d735b13b873cec
+/agent-note-deepseek-request-authentication-one-service-releases-the-api-key-or-the-account-sign-in-to-every-deepseek-consumer/problem:
+  en: 6f37ffe84db5c7b0
+  zh: 9298f76b6568208a
+/agent-note-deepseek-request-authentication-one-service-releases-the-api-key-or-the-account-sign-in-to-every-deepseek-consumer/decision:
+  en: 3864ffc4f470ff83
+  zh: 3d86b2e1c94b3810
+/agent-note-deepseek-request-authentication-one-service-releases-the-api-key-or-the-account-sign-in-to-every-deepseek-consumer/alternatives-considered:
+  en: cc69fcf05243e67c
+  zh: 49dde98fa99d9185
+/agent-note-deepseek-request-authentication-one-service-releases-the-api-key-or-the-account-sign-in-to-every-deepseek-consumer/consequences:
+  en: dab053d505ffe52d
+  zh: fa34de2aa3d56810

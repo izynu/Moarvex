@@ -1,0 +1,88 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/modules/README.md
+/:
+  en: 97d39db1617684ea
+  zh: de11ba354583a044
+/moarvex-client-modules:
+  en: a71b570e149f23e9
+  zh: 7540e4136dbff085
+/moarvex-client-modules/summary:
+  en: 393821345e6f6a9b
+  zh: d0c95f6f36ec8789
+/moarvex-client-modules/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-client-modules/use-this-package:
+  en: 7ecbe40f0282a08d
+  zh: e249ba4af29c803f
+/moarvex-client-modules/use-this-package/declaring-a-client-plugin:
+  en: 6cb58a992a0f920e
+  zh: 350908d712d3a34c
+/moarvex-client-modules/use-this-package/package-assets:
+  en: d8e7a6567cf154dc
+  zh: 7f54cfc48fa4b6b2
+/moarvex-client-modules/use-this-package/what-the-browser-loads:
+  en: 3402ce993a0f4a1d
+  zh: 683a4f16b64210b6
+/moarvex-client-modules/use-this-package/live-plugin-composition:
+  en: 09ed5277078f44ee
+  zh: 3643210476149b2a
+/moarvex-client-modules/use-this-package/synced-plugin-configuration:
+  en: d394c9a6d9508a13
+  zh: bddfd82e6bd9ab97
+/moarvex-client-modules/use-this-package/host-release-changes:
+  en: 5c0aa6f1d8df8e1c
+  zh: 34005131c9bdce3b
+/moarvex-client-modules/use-this-package/sharing-modules:
+  en: c5dbbca08846bb95
+  zh: be9053e7fc4e2834
+/moarvex-client-modules/use-this-package/build-requirements:
+  en: b6a4d3b901c89efe
+  zh: 615b5f3eec41f281
+/moarvex-client-modules/understand-the-implementation:
+  en: 7ab11d2c2bdc6eaa
+  zh: 54c3c9091cf59711
+/moarvex-client-modules/understand-the-implementation/design-concept:
+  en: f6607338ef3d68bf
+  zh: 41d77672a80db47d
+/moarvex-client-modules/understand-the-implementation/lazy-cjs-model:
+  en: 623c835cb3ffb1de
+  zh: c1a56e84a8487ecd
+/moarvex-client-modules/understand-the-implementation/provided-module-ids:
+  en: 92a37bdd4140a9c3
+  zh: 91fa68ae49969732
+/moarvex-client-modules/understand-the-implementation/main-execution-environment:
+  en: 8e539a210818e811
+  zh: e422d350f2098356
+/moarvex-client-modules/understand-the-implementation/testing-package-isolation:
+  en: eda57e643d7fffd1
+  zh: 951a46ecae5e9168
+/moarvex-client-modules/understand-the-implementation/incremental-composition:
+  en: 3a7dd27007868416
+  zh: c16100ab2124689a
+/moarvex-client-modules/understand-the-implementation/boot-manifest-injection:
+  en: 253d9f265cd83ed0
+  zh: 9d0f8df84d9d3ac9
+/moarvex-client-modules/understand-the-implementation/entry-ownership:
+  en: a0d8dbb15e079ec0
+  zh: 7d215cb85fa8b2c7
+/moarvex-client-modules/understand-the-implementation/source-map:
+  en: 201f1897488db5b9
+  zh: 6d32ba96fb347c3b
+/moarvex-client-modules/further-exploration:
+  en: 67a19dd3f03945c1
+  zh: d2bc9f627778da1a
+/moarvex-client-modules/model-experience:
+  en: abb2fc0416e1482c
+  zh: 0e8a913d424a0c28
+/moarvex-client-modules/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: de54f3467ef3b9be
+/moarvex-client-modules/known-limitations-and-deferred-work:
+  en: ad0d5966181357f0
+  zh: cc647b4857fa4f6f
+/moarvex-client-modules/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

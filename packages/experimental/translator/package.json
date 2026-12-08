@@ -1,0 +1,80 @@
+{
+  "name": "@moarvex/experimental-translator",
+  "description": "Machine translation with reusable Session results",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/experimental/translator"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./types": {
+      "types": "./lib/types/types.d.ts",
+      "default": "./lib/types/types.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/schemastery": "workspace:~"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/timeout": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-persistence": "workspace:*",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/credentials": "workspace:*",
+    "@moarvex/launch-environment": "workspace:*"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/app-boot": "workspace:*",
+    "@moarvex/timeout": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-persistence": "workspace:*",
+    "@moarvex/session-persistence-jsonl": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/credentials": "workspace:*",
+    "@moarvex/launch-environment": "workspace:*",
+    "@moarvex/llm-deepseek": "workspace:*",
+    "@moarvex/llm-deepseek-api-key": "workspace:*",
+    "@moarvex/llm-deepseek-account": "workspace:*",
+    "@moarvex/deepseek-account": "workspace:*",
+    "@moarvex/deepseek-llm-api-extensions": "workspace:*",
+    "@moarvex/session-log-deepseek": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/session-query-sqlite": "workspace:*",
+    "@moarvex/deepseek-auth": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*"
+  }
+}

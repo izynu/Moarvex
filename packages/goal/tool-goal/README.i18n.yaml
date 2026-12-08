@@ -1,0 +1,79 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/goal/tool-goal/README.md
+/:
+  en: 1965bb8d690c2163
+  zh: ccbb80e24190cb70
+/moarvex-tool-goal:
+  en: 6c9c6e87dc5ced37
+  zh: 99b9190c732685a8
+/moarvex-tool-goal/summary:
+  en: 9b3690e61aa1d07c
+  zh: dd89c3338ba2e1e6
+/moarvex-tool-goal/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-tool-goal/use-this-package:
+  en: 50c549ac6d2ba57c
+  zh: e08077ad94868dd1
+/moarvex-tool-goal/use-this-package/tools:
+  en: 48dce14f274a98d2
+  zh: c856cdbc582172cf
+/moarvex-tool-goal/use-this-package/configure-it:
+  en: 2567afe1cdbf28ca
+  zh: 17345b55a575e203
+/moarvex-tool-goal/use-this-package/authority-rules:
+  en: a00f0dac577c3e9e
+  zh: 5dedb3dfcce449bc
+/moarvex-tool-goal/understand-the-implementation:
+  en: 4e9fdb5a89f4baa3
+  zh: 50d182467ae1f3a7
+/moarvex-tool-goal/understand-the-implementation/design:
+  en: 9bbd0b9c29849809
+  zh: 339551d63c3e1204
+/moarvex-tool-goal/understand-the-implementation/source-map:
+  en: 15e47240760a7e46
+  zh: 7fa57e3ac0943359
+/moarvex-tool-goal/understand-the-implementation/tool-output:
+  en: 79e54f40e0bfbe2b
+  zh: 895f7ba22749bc07
+/moarvex-tool-goal/further-exploration:
+  en: a233bdf18e05a143
+  zh: 7c2cbbaa9fcd7e53
+/moarvex-tool-goal/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-tool-goal/model-experience/system-prompt:
+  en: cf78b9dd5596495f
+  zh: bd44560f8c2435e8
+/moarvex-tool-goal/model-experience/system-prompt/what-the-model-sees:
+  en: c4ddc481746664fc
+  zh: f86e0ba3bb0043be
+/moarvex-tool-goal/model-experience/system-prompt/what-the-model-sees/goal-policy:
+  en: 452e35a67b130e54
+  zh: ad6030b6cb0eaabc
+/moarvex-tool-goal/model-experience/system-prompt/token-effect:
+  en: 0ca47969efda70ab
+  zh: bfb6dd046182bcfe
+/moarvex-tool-goal/model-experience/system-prompt/kv-cache-effect:
+  en: 1228efe95b389486
+  zh: 0eb2e21c6ab3bc33
+/moarvex-tool-goal/model-experience/tool-schemas-and-results:
+  en: cadc497841430a21
+  zh: af4cc374d7d16917
+/moarvex-tool-goal/model-experience/tool-schemas-and-results/what-the-model-sees:
+  en: 9884a074f11ceeab
+  zh: 314ade2bc9f89b3a
+/moarvex-tool-goal/model-experience/tool-schemas-and-results/token-effect:
+  en: 636b06a2958786bd
+  zh: 4bb09f24ef382b3b
+/moarvex-tool-goal/model-experience/tool-schemas-and-results/kv-cache-effect:
+  en: c2d2e98ce08fb40e
+  zh: 54d278190a1a9ed5
+/moarvex-tool-goal/known-limitations-and-deferred-work:
+  en: 5714447f554ff0ce
+  zh: f6b3764e00d30b33
+/moarvex-tool-goal/known-limitations-and-deferred-work/dev-note:
+  en: 47101daa04549489
+  zh: 1a3babd48193c068

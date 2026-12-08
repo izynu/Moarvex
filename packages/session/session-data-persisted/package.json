@@ -1,0 +1,52 @@
+{
+  "name": "@moarvex/session-data-persisted",
+  "description": "Persisted SessionData service (ctx.sessionData): in-memory Session logs stored through the mounted session persistence backend",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/session/session-data-persisted"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/error": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-data": "workspace:*",
+    "@moarvex/session-persistence": "workspace:*",
+    "@moarvex/session-store": "workspace:*"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/error": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-data": "workspace:*",
+    "@moarvex/session-persistence": "workspace:*",
+    "@moarvex/session-persistence-jsonl": "workspace:*",
+    "@moarvex/session-store": "workspace:*"
+  }
+}

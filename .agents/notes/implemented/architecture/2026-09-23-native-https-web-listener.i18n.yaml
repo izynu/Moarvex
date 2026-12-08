@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-09-23-native-https-web-listener.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-23-native-https-web-listener.md
+/agent-note-native-https-on-the-web-listener:
+  en: f8cd70f4318f4e36
+  zh: 6f400b826b42acc5
+/agent-note-native-https-on-the-web-listener/problem:
+  en: 685a00e6f84f642d
+  zh: 404e463f56ec5a1f
+/agent-note-native-https-on-the-web-listener/decision:
+  en: 1600e0e87ded3674
+  zh: b55df9f1ef1e470b
+/agent-note-native-https-on-the-web-listener/alternatives-considered:
+  en: 44c051936dd2529e
+  zh: 7588669ec4c302ef
+/agent-note-native-https-on-the-web-listener/consequences:
+  en: 6337a2fbc2c3cb88
+  zh: 1712c71218f59de8
+/agent-note-native-https-on-the-web-listener/testing:
+  en: f92f7ec224dba94d
+  zh: 0f0e0304c834f0af

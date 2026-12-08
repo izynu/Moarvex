@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/forge-bundle/README.md
+/:
+  en: 75db4d505f21f46f
+  zh: a0e463c38ed59efa
+/moarvex-experimental-forge-bundle:
+  en: 77ecc81d4fd7d85f
+  zh: 0f81328c715103ab
+/moarvex-experimental-forge-bundle/summary:
+  en: 8d8189bb9a91f049
+  zh: 27f02215d6919b3d
+/moarvex-experimental-forge-bundle/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 2f8a621b991260a1
+/moarvex-experimental-forge-bundle/use-this-package:
+  en: 5d5c216ab1a1cd45
+  zh: 9a163c84f0f2a0e7
+/moarvex-experimental-forge-bundle/understand-the-implementation:
+  en: 3afaeb5efc183949
+  zh: c916499192d320f3
+/moarvex-experimental-forge-bundle/further-exploration:
+  en: b7dceb76c0f3fc69
+  zh: 52d75d41c48b2a0a
+/moarvex-experimental-forge-bundle/model-experience:
+  en: ce539eb588a29814
+  zh: 65dcc246a055b43d
+/moarvex-experimental-forge-bundle/model-experience/kv-cache-effect:
+  en: 14e6f920219dc301
+  zh: 46ad0a9875949387
+/moarvex-experimental-forge-bundle/known-limitations-and-deferred-work:
+  en: a549dc26183cfd1b
+  zh: 276db5b1c911766d
+/moarvex-experimental-forge-bundle/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-10-09-cua-shared-native-helper.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-09-cua-shared-native-helper.md
+/agent-note-shared-native-cua-process-with-agent-scoped-state:
+  en: c345b9ca1f41ad30
+  zh: 3d4fe07072f0ec40
+/agent-note-shared-native-cua-process-with-agent-scoped-state/problem:
+  en: 386864a282e5ad58
+  zh: a4ea75ec70eb7778
+/agent-note-shared-native-cua-process-with-agent-scoped-state/decision:
+  en: 5f9270cf7d93cf66
+  zh: 687c59a0c67c4903
+/agent-note-shared-native-cua-process-with-agent-scoped-state/alternatives-considered:
+  en: 01cb71547508b75a
+  zh: 8f7a10c15e4a3865
+/agent-note-shared-native-cua-process-with-agent-scoped-state/consequences:
+  en: 518a4abf2c4c95be
+  zh: 72bf2b9817975368

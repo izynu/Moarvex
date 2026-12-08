@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/environment-local/README.md
+/:
+  en: 1fad08808577a8b4
+  zh: e11ec74ca16b4273
+/moarvex-environment-local:
+  en: c042f4af35e3abb9
+  zh: 0bd48cf6f92f025d
+/moarvex-environment-local/summary:
+  en: 7a0175f431af36bf
+  zh: f2c14d3cd004b640
+/moarvex-environment-local/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 48ba698e3bec8c5a
+/moarvex-environment-local/use-this-package:
+  en: 7adf54de46d312ad
+  zh: 3832d4e82a357595
+/moarvex-environment-local/understand-the-implementation:
+  en: d3e1e7bbdbb3a508
+  zh: 14c73287eb3bf4e1
+/moarvex-environment-local/further-exploration:
+  en: 35fbf1c3fa70ba1e
+  zh: 6a5e824c4753b57b
+/moarvex-environment-local/model-experience:
+  en: 720f75fdf763d201
+  zh: 3e002feec9acc990
+/moarvex-environment-local/model-experience/kv-cache-effect:
+  en: 4f912e6f343086de
+  zh: 617803c558367430
+/moarvex-environment-local/known-limitations-and-deferred-work:
+  en: 54cc9f18156f3fce
+  zh: 5d429bd61f34bc81
+/moarvex-environment-local/known-limitations-and-deferred-work/dev-note:
+  en: c4c9d35466ba707f
+  zh: e150ce2c3e0eb63f

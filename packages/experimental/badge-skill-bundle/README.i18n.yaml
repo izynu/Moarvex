@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/badge-skill-bundle/README.md
+/:
+  en: f96e8288173635d3
+  zh: 085daea965f2af8b
+/moarvex-experimental-badge-skill-bundle:
+  en: ec305cae0d3ba4eb
+  zh: f74f8f68be254224
+/moarvex-experimental-badge-skill-bundle/summary:
+  en: b3286a8335cd6a0d
+  zh: 786209ea72508d13
+/moarvex-experimental-badge-skill-bundle/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 988e839059414d27
+/moarvex-experimental-badge-skill-bundle/use-this-package:
+  en: 8bc418783dc73274
+  zh: e431c18794e19827
+/moarvex-experimental-badge-skill-bundle/understand-the-implementation:
+  en: 5e03f128b76fed12
+  zh: 1f7e8c21849073f6
+/moarvex-experimental-badge-skill-bundle/further-exploration:
+  en: 981465eb14d7386f
+  zh: 210de981fb17f70d
+/moarvex-experimental-badge-skill-bundle/model-experience:
+  en: d47a74e738cd116d
+  zh: 96a026aed989fbd4
+/moarvex-experimental-badge-skill-bundle/model-experience/kv-cache-effect:
+  en: 1b2209bbbf869b1a
+  zh: 5b9de62271343e4e
+/moarvex-experimental-badge-skill-bundle/known-limitations-and-deferred-work:
+  en: b27c0eb9ccdcaa0d
+  zh: 7d51470bec70861a
+/moarvex-experimental-badge-skill-bundle/known-limitations-and-deferred-work/dev-note:
+  en: 279d01435256cd2a
+  zh: 83780964e5de2f54

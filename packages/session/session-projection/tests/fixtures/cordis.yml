@@ -1,0 +1,3 @@
+- name: '@moarvex/session-store'
+- name: '@moarvex/session-projection'
+- name: './legacy-plugin.ts'

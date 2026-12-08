@@ -1,0 +1,51 @@
+{
+  "name": "@moarvex/fs-local",
+  "description": "Local-filesystem implementation of the Moarvex filesystem seam (ctx.fs)",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/fs/fs-local"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/cordis": "workspace:~"
+  },
+  "dependencies": {
+    "chokidar": "5.0.0",
+    "koffi": "3.1.1",
+    "@moarvex/schemastery": "workspace:~",
+    "@moarvex/fs-patch": "workspace:*",
+    "@moarvex/util-file-operations": "workspace:*"
+  },
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/cordis": "workspace:~"
+  }
+}

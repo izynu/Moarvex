@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-10-26-cross-deployment-office-kit.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-26-cross-deployment-office-kit.md
+/agent-note-office-skills-in-every-deployment-with-one-office-kit-package:
+  en: 93b766b76ecca8b5
+  zh: 3f62680419d3215a
+/agent-note-office-skills-in-every-deployment-with-one-office-kit-package/problem:
+  en: 0b0041e5386fb2a4
+  zh: c93aab6e0a95b751
+/agent-note-office-skills-in-every-deployment-with-one-office-kit-package/decision:
+  en: 808f36229710fba4
+  zh: 865e5afda9dfbcdc
+/agent-note-office-skills-in-every-deployment-with-one-office-kit-package/alternatives-considered:
+  en: 167c52da0171028f
+  zh: 9c87c2370d0719df
+/agent-note-office-skills-in-every-deployment-with-one-office-kit-package/consequences:
+  en: 5fa1bc5e4069db80
+  zh: 50f48abcf743738e

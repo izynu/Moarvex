@@ -1,0 +1,54 @@
+{
+  "name": "@moarvex/skill-office",
+  "description": "Bundled Word, PowerPoint, and Excel workflows and Office operation guidance",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/skill/skill-office"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "assets",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/skill": "workspace:*",
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/skill": "workspace:*",
+    "@moarvex/tool-registry-native": "workspace:*",
+    "@moarvex/tool-registry-ptc": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/cordis-plugin-include": "workspace:~",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/schemastery": "workspace:~",
+    "yaml": "^2.4.2"
+  }
+}

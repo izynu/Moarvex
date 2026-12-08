@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for development.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/development.md
+/development-guide:
+  en: c980e900e68424d6
+  zh: 26f58931b0139d95
+/development-guide/setup-tutorial:
+  en: 5207d17725c07a27
+  zh: 258884c4300ac63a
+/development-guide/setup-tutorial/prerequisites:
+  en: 74e2194163a578d6
+  zh: b82f3a61c32a4c44
+/development-guide/setup-tutorial/windows-and-wsl-2:
+  en: e86be579be6f1813
+  zh: 14f6a220337d0861
+/development-guide/setup-tutorial/first-time-setup:
+  en: d9a70218791d4c23
+  zh: dc2204c99c195dbf
+/development-guide/contributor-reference:
+  en: 3221d1076554001f
+  zh: 29f166be6a5c04d9
+/development-guide/contributor-reference/typescript-project-layout:
+  en: 9e73791163d2e757
+  zh: fccf7ef99339e70e
+/development-guide/contributor-reference/environment-variables:
+  en: ff450b896874c7b1
+  zh: 11058f14bbad1f18
+/development-guide/contributor-reference/git-integrations:
+  en: e68a6a9b92abe3d8
+  zh: 28f6c5317a9fee4c
+/development-guide/contributor-reference/ci-gates:
+  en: 0e12c9f7950f8276
+  zh: d3d1a3ae0449835a
+/development-guide/contributor-reference/daily-commands:
+  en: 08aa6ec1cdabfeb7
+  zh: dcce5ae9d3c829d0
+/development-guide/contributor-reference/profile-runs:
+  en: 7ce6264a6a06dc4a
+  zh: e12b684f2bef942b
+/development-guide/contributor-reference/application-commands:
+  en: 2449d059c052f44a
+  zh: 7004cf339535fe1b
+/development-guide/contributor-reference/todo-markers:
+  en: 85b38f78d87fc88f
+  zh: 00d5eb625e7dfb61
+/development-guide/contributor-reference/documenting-types-verbatim-ts-type-equiv:
+  en: a5972c51d0f44a04
+  zh: ad792ca4984c7897

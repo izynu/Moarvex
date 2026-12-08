@@ -1,0 +1,67 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/shell/shell/README.md
+/:
+  en: 4a173bf52227a3b6
+  zh: 76bb85595252765c
+/moarvex-shell:
+  en: ba33a9a0d3b2790d
+  zh: 46135280ac93a665
+/moarvex-shell/summary:
+  en: bb40932744bc4b80
+  zh: 22e2af1327b2f835
+/moarvex-shell/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-shell/use-this-package:
+  en: b81fffe9eb713a49
+  zh: ac37478e7f1f7499
+/moarvex-shell/use-this-package/foreground-commands:
+  en: cf38f6bc0e150602
+  zh: 2ff6cfb0ce48a7b8
+/moarvex-shell/use-this-package/background-processes:
+  en: 277c543917453017
+  zh: d2c100e37944f151
+/moarvex-shell/use-this-package/deadlines-and-bounded-waits:
+  en: 719b0708bf3cf1cf
+  zh: 044f53d543960f42
+/moarvex-shell/use-this-package/requests-and-resolved-specs:
+  en: c4379b44ed4a7a15
+  zh: 59a1c1fbbc1fed5d
+/moarvex-shell/use-this-package/choosing-and-composing-an-executor:
+  en: fd29f9228431c24d
+  zh: b84a4f35442457af
+/moarvex-shell/use-this-package/the-shared-exit-status-contract:
+  en: f4125282c1deab36
+  zh: 46b8ee789ae68a9a
+/moarvex-shell/understand-the-implementation:
+  en: d2192b68c2faf92b
+  zh: 7678a2fd356d8587
+/moarvex-shell/understand-the-implementation/design-philosophy:
+  en: 89afdcf846d3db04
+  zh: 04927ee5bcfc84c1
+/moarvex-shell/understand-the-implementation/source-map:
+  en: 1e9231bae2662059
+  zh: 2bac2b8e8fc08eb9
+/moarvex-shell/understand-the-implementation/settings-namespace:
+  en: a5b81ecee7fe9938
+  zh: 25fcf060b48e14cf
+/moarvex-shell/understand-the-implementation/background-lifecycle-and-ownership:
+  en: 63853c610719e1bb
+  zh: 09668e6fd34c9161
+/moarvex-shell/further-exploration:
+  en: d4d0b2424dd9c58a
+  zh: 7b22f9ee2b7ec9ec
+/moarvex-shell/model-experience:
+  en: 84191fef7db67bff
+  zh: ef4710a07ebed65b
+/moarvex-shell/model-experience/kv-cache-effect:
+  en: 40294c1c31b74824
+  zh: 788a4799b1d65a8b
+/moarvex-shell/known-limitations-and-deferred-work:
+  en: 331d49939d48542d
+  zh: 0917aa95a5d677ed
+/moarvex-shell/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3c8bbe93d71a3377

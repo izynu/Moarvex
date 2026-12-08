@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-sidebar-documentpreview/README.md
+/:
+  en: ef50065f5ff17aa1
+  zh: ee5d2b7986739fca
+/moarvex-client-ui-sidebar-documentpreview:
+  en: a32a665149af9a79
+  zh: 05e1d30ba3dd4c91
+/moarvex-client-ui-sidebar-documentpreview/summary:
+  en: a74c16667d0baada
+  zh: 4fd709ff9f98b84f
+/moarvex-client-ui-sidebar-documentpreview/table-of-contents:
+  en: 0dd8c3a22e28aacf
+  zh: c27c11bf4b5cceba
+/moarvex-client-ui-sidebar-documentpreview/what-it-registers:
+  en: 65f1ccc7fb9a0685
+  zh: 41e1a4d1880835b0
+/moarvex-client-ui-sidebar-documentpreview/addresses:
+  en: a1bc52fbaf4659a2
+  zh: 5bb05838ac229dbc
+/moarvex-client-ui-sidebar-documentpreview/how-it-reads:
+  en: a503ba2514912e5f
+  zh: f786814c7e7dffe4
+/moarvex-client-ui-sidebar-documentpreview/excel-preview:
+  en: 4d13dcbc818a4d6d
+  zh: 515289674a807de4
+/moarvex-client-ui-sidebar-documentpreview/office-preview:
+  en: 3125f558eac4c8d5
+  zh: cef7088137e1e595
+/moarvex-client-ui-sidebar-documentpreview/navigation:
+  en: 5cfa69e15300546f
+  zh: edeb24c72fa38d0c
+/moarvex-client-ui-sidebar-documentpreview/model-experience:
+  en: ca1deb99d0e44755
+  zh: f285fc56cee669ec
+/moarvex-client-ui-sidebar-documentpreview/model-experience/kv-cache-effect:
+  en: 7edb4c0bb5f13847
+  zh: ae5d0bbebe4aa563
+/moarvex-client-ui-sidebar-documentpreview/known-limitations-and-deferred-work:
+  en: 006cd2ad68189910
+  zh: 5300bdf4e66b2f52
+/moarvex-client-ui-sidebar-documentpreview/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

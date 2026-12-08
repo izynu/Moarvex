@@ -1,0 +1,121 @@
+{
+  "name": "@moarvex/client-ui-conversation",
+  "description": "Target-neutral Conversation assembly, shell, composer, queue, and view navigation",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/client/ui-conversation"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "moa": {
+    "client": {
+      "inject": [
+        "@moarvex/api-session-controller",
+        "@moarvex/client-file-upload",
+        "@moarvex/client-locale",
+        "@moarvex/client-ui-layout",
+        "@moarvex/client-ui-renderer",
+        "@moarvex/client-ui-session",
+        "@moarvex/client-ui-session-status",
+        "@moarvex/client-ui-settings",
+        "@moarvex/client-ui-workspace",
+        "@moarvex/client-ui-context-menu",
+        "@moarvex/client-ui-responsive"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@moarvex/schemastery": "workspace:~"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/api-remotes": "workspace:*",
+    "@moarvex/api-session-controller": "workspace:*",
+    "@moarvex/api-workspace-controller": "workspace:*",
+    "@moarvex/attachment": "workspace:*",
+    "@moarvex/client-locale": "workspace:*",
+    "@moarvex/client-file-upload": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-test-runtime": "workspace:*",
+    "@moarvex/client-ui-layout": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "@moarvex/client-ui-renderer": "workspace:*",
+    "@moarvex/client-ui-session": "workspace:*",
+    "@moarvex/client-ui-session-status": "workspace:*",
+    "@moarvex/client-ui-settings": "workspace:*",
+    "@moarvex/client-ui-workspace": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@moarvex/commands": "workspace:*",
+    "@moarvex/goal": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/llm-retry": "workspace:*",
+    "@moarvex/plan-mode": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/token-meter": "workspace:*",
+    "@moarvex/tool-todo": "workspace:*",
+    "@moarvex/util-crypto": "workspace:*",
+    "@moarvex/workspace": "workspace:*",
+    "@moarvex/file-reference": "workspace:*",
+    "@moarvex/util-workspace-path": "workspace:*",
+    "react": "^19.3.1",
+    "@lexical/headless": "^0.49.0",
+    "react-dom": "^19.3.1",
+    "lexical": "^0.49.0",
+    "clsx": "^2.0.0",
+    "@lexical/utils": "^0.49.0",
+    "@lexical/text": "^0.49.0",
+    "@lexical/plain-text": "^0.49.0",
+    "@lexical/history": "^0.49.0",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/settings": "workspace:*",
+    "@moarvex/client-shortcuts": "workspace:*",
+    "@moarvex/client-product-analytics": "workspace:*",
+    "@moarvex/message-quotes": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/brand": "workspace:*",
+    "zod": "4.6.6",
+    "@moarvex/client-ui-context-menu": "workspace:*",
+    "@moarvex/client-config": "workspace:*",
+    "@moarvex/client-ui-responsive": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ]
+}

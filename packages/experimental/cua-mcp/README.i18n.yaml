@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/cua-mcp/README.md
+/:
+  en: 837f60ce18bd6470
+  zh: cb329560601b38a4
+/moarvex-cua-mcp:
+  en: e2c836cc96fd1232
+  zh: 0ec5175d31f6e4fc
+/moarvex-cua-mcp/summary:
+  en: b8906df60d5b7d1f
+  zh: bd24934294e519cc
+/moarvex-cua-mcp/table-of-contents:
+  en: dcb583a860af8206
+  zh: 0a0d02b6e7e4e0b6
+/moarvex-cua-mcp/use-this-package:
+  en: bbff250eba0f1b89
+  zh: 0a618f05cc88ee2b
+/moarvex-cua-mcp/use-this-package/start-the-server:
+  en: 0f2965d345b34094
+  zh: e26ec862e48d2d40
+/moarvex-cua-mcp/use-this-package/connect-a-client:
+  en: c588b1fb72866a7d
+  zh: 9c068490fc9f67e4
+/moarvex-cua-mcp/use-this-package/what-you-get:
+  en: 1c706013fb87ec94
+  zh: d3dba60de8d63c36
+/moarvex-cua-mcp/configuration:
+  en: 03d790750ca180ed
+  zh: f948200d15f6ef81
+/moarvex-cua-mcp/understand-the-implementation:
+  en: b9085464a2824e4a
+  zh: a2aec87b8d96e9f2
+/moarvex-cua-mcp/further-exploration:
+  en: 2f96e954ab1ec844
+  zh: b8e485017111d509
+/moarvex-cua-mcp/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-cua-mcp/model-experience/external-harness-model:
+  en: 75ba5b40dac5fdbc
+  zh: 690d784248b15542
+/moarvex-cua-mcp/model-experience/external-harness-model/what-the-model-sees:
+  en: 76bd524c8f69a018
+  zh: 2526c9a94e43e95c
+/moarvex-cua-mcp/model-experience/external-harness-model/token-effect:
+  en: 60d4ec42de2bdbb1
+  zh: f4984ffcc4262457
+/moarvex-cua-mcp/model-experience/external-harness-model/kv-cache-effect:
+  en: 0b0c63281111993b
+  zh: 45716a56b5a5ad12
+/moarvex-cua-mcp/known-limitations-and-deferred-work:
+  en: 49f1f8e8377323ac
+  zh: e8c7bb07a196325d
+/moarvex-cua-mcp/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.1-alpha.1/python-ptc-sandbox/guide.md
+/:
+  en: 37441fc2c29e3ee9
+  zh: de434de0f9da7d40
+/python-ptc-applies-the-shared-file-sandbox:
+  en: a1ce91fcf546c5f8
+  zh: d1f67191fa303492
+/python-ptc-applies-the-shared-file-sandbox/change:
+  en: 034f70a4a0c88b48
+  zh: f672e0b9339846e3
+/python-ptc-applies-the-shared-file-sandbox/migration:
+  en: 7fc7125745585459
+  zh: b24525c9e284dd84

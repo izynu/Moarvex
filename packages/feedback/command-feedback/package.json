@@ -1,0 +1,77 @@
+{
+  "name": "@moarvex/command-feedback",
+  "description": "Log-only session feedback: the record event, the sessionFeedback Host Remote, and the human-facing slash command",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/feedback/command-feedback"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts",
+      "default": "./lib/types/types.js"
+    },
+    "./typert": {
+      "types": "./lib/typert.host.d.ts",
+      "default": "./lib/typert.host.js"
+    },
+    "./remote": {
+      "types": "./lib/typert.remote-client.d.ts",
+      "default": "./lib/typert.remote-client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "lib/typert.host.js",
+    "lib/typert.host.d.ts",
+    "lib/typert.remote-client.js",
+    "lib/typert.remote-client.d.ts",
+    "lib/typert.remote-client.d.ts.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/commands": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/anonymous-user-id": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/typert-protocol": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/brand": "workspace:*",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@moarvex/cordis-plugin-include": "workspace:~",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/commands": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/anonymous-user-id": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/typert-protocol": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  }
+}

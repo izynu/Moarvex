@@ -1,0 +1,79 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/session/session-format-v2-to-v3/README.md
+/:
+  en: d0920097a4f82e1c
+  zh: 49c1486c7342011b
+/moarvex-session-format-v2-to-v3:
+  en: 8a5b8628c9e562da
+  zh: 27ce603dd0a0a62a
+/moarvex-session-format-v2-to-v3/summary:
+  en: f07931a0033c4f9b
+  zh: aa126cc8c9a2c0df
+/moarvex-session-format-v2-to-v3/table-of-contents:
+  en: a53318ab96519b9a
+  zh: 5c0df2c9278c518f
+/moarvex-session-format-v2-to-v3/use-this-package:
+  en: bbff250eba0f1b89
+  zh: 0a618f05cc88ee2b
+/moarvex-session-format-v2-to-v3/use-this-package/when-to-use-it:
+  en: 27b0d26c7732b201
+  zh: fe60a2de0ff7637d
+/moarvex-session-format-v2-to-v3/use-this-package/entry-point:
+  en: cf279bb38c21951b
+  zh: 4f1da5348acbcc8b
+/moarvex-session-format-v2-to-v3/v2-to-v3-specification:
+  en: 0132dbed9ea34acb
+  zh: 40eb4b1bb39504b8
+/moarvex-session-format-v2-to-v3/v2-to-v3-specification/header-and-preset-references:
+  en: 04c39412c6bd4f0f
+  zh: e8143eaeb44ede63
+/moarvex-session-format-v2-to-v3/v2-to-v3-specification/system-head-and-message-identities:
+  en: 485f3e235dffb4b6
+  zh: 3487dd8e7057f682
+/moarvex-session-format-v2-to-v3/v2-to-v3-specification/sequence-references-and-inheritance:
+  en: 5a93128360de269c
+  zh: ca8364e14c8817f3
+/moarvex-session-format-v2-to-v3/v2-to-v3-specification/ptc-vocabulary:
+  en: 00a5c78a2b461538
+  zh: 7af981f092f34f1f
+/moarvex-session-format-v2-to-v3/v2-to-v3-specification/canonical-envelopes-and-tool-errors:
+  en: b95b6f9c72de67c7
+  zh: 0a8a8e43a4a17e3f
+/moarvex-session-format-v2-to-v3/v2-to-v3-specification/delivery-guards:
+  en: deb9d987126fea8b
+  zh: f332e6746753b34a
+/moarvex-session-format-v2-to-v3/v2-to-v3-specification/source-audit-and-refusal:
+  en: 32a16980bf3b1090
+  zh: aebed8681dcfbeca
+/moarvex-session-format-v2-to-v3/native-v3-admission:
+  en: 2f9127759a38289f
+  zh: d3c7b539f5e3c670
+/moarvex-session-format-v2-to-v3/understand-the-implementation:
+  en: 5446fc03fc9cae00
+  zh: a280d221f12d9e80
+/moarvex-session-format-v2-to-v3/further-exploration:
+  en: f9cc24d154a289d1
+  zh: 163d7b6ed13638fa
+/moarvex-session-format-v2-to-v3/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-session-format-v2-to-v3/model-experience/historical-restoration:
+  en: e63dd8ef6de7cf7c
+  zh: 2d2a6b61f5e5eb70
+/moarvex-session-format-v2-to-v3/model-experience/historical-restoration/what-the-model-sees:
+  en: c9e089fffc6995fe
+  zh: 47b1f772b65eafa3
+/moarvex-session-format-v2-to-v3/model-experience/historical-restoration/token-effect:
+  en: b4d1aba0150e8f4e
+  zh: 54729a19efe235a2
+/moarvex-session-format-v2-to-v3/model-experience/historical-restoration/kv-cache-effect:
+  en: 2b3f89391a5d5369
+  zh: 8ee03de5e07cd67d
+/moarvex-session-format-v2-to-v3/known-limitations-and-deferred-work:
+  en: b15a9a254b3255ee
+  zh: 26f77edbb32d0220
+/moarvex-session-format-v2-to-v3/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

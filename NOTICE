@@ -1,0 +1,21 @@
+Moarvex
+
+Moarvex is a derivative work of DeepSeek Harness.
+
+Upstream project: DeepSeek Harness
+Upstream repository: https://github.com/deepseek-ai/deepseek-harness
+Upstream license: MIT
+Upstream copyright: Copyright (c) 2026 DeepSeek
+
+The upstream MIT license requires that its copyright notice and permission
+notice accompany copies of the work and of substantial portions of it. The
+full text is in LICENSE, which retains the original DeepSeek notice beside
+the Moarvex notice.
+
+Third-party dependencies remain under their own licenses; see
+THIRD_PARTY_NOTICES.md.
+
+Moarvex is an independent project. It is not affiliated with, endorsed by, or
+sponsored by DeepSeek, and it is not presented as an official DeepSeek
+product. Model providers are third-party services the user configures
+themselves; Moarvex sends data only to the provider the user selects.

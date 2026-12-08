@@ -1,0 +1,98 @@
+{
+  "name": "@moarvex/client-ui-open-in-app",
+  "description": "Session application submenus and native opening controls for directories and previewed files",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/client/ui-open-in-app"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "moa": {
+    "client": {
+      "inject": [
+        "@moarvex/api-gateway",
+        "@moarvex/api-remotes",
+        "@moarvex/api-session-controller",
+        "@moarvex/client-locale",
+        "@moarvex/client-shortcuts",
+        "@moarvex/client-ui-conversation",
+        "@moarvex/client-ui-layout",
+        "@moarvex/client-ui-renderer",
+        "@moarvex/client-ui-session",
+        "@moarvex/client-ui-sidebar-documentpreview",
+        "@moarvex/client-ui-context-menu",
+        "@moarvex/client-ui-sidebar-right",
+        "@moarvex/api-workspace-files",
+        "@moarvex/client-ui-workspace"
+      ],
+      "platform": "web"
+    }
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/api-gateway": "workspace:*",
+    "@moarvex/api-remotes": "workspace:*",
+    "@moarvex/api-session-controller": "workspace:*",
+    "@moarvex/client-locale": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-test-runtime": "workspace:*",
+    "@moarvex/client-ui-conversation": "workspace:*",
+    "@moarvex/client-ui-layout": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "@moarvex/client-ui-renderer": "workspace:*",
+    "@moarvex/client-ui-session": "workspace:*",
+    "@moarvex/client-ui-sidebar-documentpreview": "workspace:*",
+    "@moarvex/client-ui-sidebar-files": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@moarvex/host-open-in-app": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "react": "^19.3.1",
+    "@moarvex/client-ui-deliverables": "workspace:*",
+    "@moarvex/native-command": "workspace:*",
+    "@moarvex/client-shortcuts": "workspace:*",
+    "@moarvex/client-ui-context-menu": "workspace:*",
+    "@moarvex/client-ui-file-actions": "workspace:*",
+    "@moarvex/util-workspace-path": "workspace:*",
+    "@moarvex/client-ui-sidebar-right": "workspace:*",
+    "@moarvex/api-workspace-files": "workspace:*",
+    "@moarvex/client-ui-sidebar-browser": "workspace:*",
+    "@moarvex/client-ui-workspace": "workspace:*"
+  }
+}

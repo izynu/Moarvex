@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-10-05-official-on-demand-bundles.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-05-official-on-demand-bundles.md
+/agent-note-discover-official-bundles-without-installing-their-runtimes:
+  en: 2e13d7925dc2c5d6
+  zh: 35b9ff3f086b9050
+/agent-note-discover-official-bundles-without-installing-their-runtimes/problem:
+  en: 42b928e7c5212914
+  zh: b66676a200c4fddd
+/agent-note-discover-official-bundles-without-installing-their-runtimes/decision:
+  en: 8246d420e061f5d4
+  zh: 105487b346234fcc
+/agent-note-discover-official-bundles-without-installing-their-runtimes/alternatives-considered:
+  en: 42cb0f808a145871
+  zh: 225012615d1ecdf5
+/agent-note-discover-official-bundles-without-installing-their-runtimes/consequences:
+  en: 293286dcd7e3325e
+  zh: c6c15212e85d050b

@@ -1,0 +1,67 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/context/tmux-context/README.md
+/:
+  en: d1bef1216dfe10fa
+  zh: aee241b6eed43293
+/moarvex-tmux-context:
+  en: 48f66bb93511cd64
+  zh: db0e671b6d815c80
+/moarvex-tmux-context/summary:
+  en: fe6cc5aa553ec435
+  zh: bd72b58b0877747c
+/moarvex-tmux-context/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-tmux-context/use-this-package:
+  en: 872d46d8bbbcda8d
+  zh: 9d14bbdb45851c07
+/moarvex-tmux-context/use-this-package/what-the-model-gets:
+  en: 8d594d379878de46
+  zh: cfa52a5e0b297a6d
+/moarvex-tmux-context/use-this-package/configuration:
+  en: 55483e4b49c73553
+  zh: 528294e1f7efd21e
+/moarvex-tmux-context/use-this-package/when-the-location-is-known:
+  en: 360821e2ef8f3d50
+  zh: 691d23a188558e9f
+/moarvex-tmux-context/understand-the-implementation:
+  en: 2d21fa2aad5a729d
+  zh: cfbfada0eb647435
+/moarvex-tmux-context/understand-the-implementation/design-concept:
+  en: 1902de51becf7c7d
+  zh: 130e673b471c38c4
+/moarvex-tmux-context/understand-the-implementation/source-map:
+  en: 14bc5e3279f9da27
+  zh: 90953dfbf892033a
+/moarvex-tmux-context/understand-the-implementation/main-flow:
+  en: ffe590c1e3c46225
+  zh: 5c0acd97c4bad094
+/moarvex-tmux-context/further-exploration:
+  en: 88d13d2851f18417
+  zh: d14e907d0679aded
+/moarvex-tmux-context/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-tmux-context/model-experience/preparation-time-tmux-location:
+  en: 9c9825ee622e4b92
+  zh: b9edc0c529612fe6
+/moarvex-tmux-context/model-experience/preparation-time-tmux-location/what-the-model-sees:
+  en: 8697059219e2ab02
+  zh: d321f11003c93de9
+/moarvex-tmux-context/model-experience/preparation-time-tmux-location/what-the-model-sees/changed-turn-reading:
+  en: efdd843a7c1aa9d7
+  zh: 533b6f25b583363e
+/moarvex-tmux-context/model-experience/preparation-time-tmux-location/token-effect:
+  en: 6a0348385ba38e7e
+  zh: 02af00a2c5aea469
+/moarvex-tmux-context/model-experience/preparation-time-tmux-location/kv-cache-effect:
+  en: 2fbf2175168e8244
+  zh: b70653f9cbe2a47b
+/moarvex-tmux-context/known-limitations-and-deferred-work:
+  en: af80ce3c69f582ab
+  zh: da5ad546c19d7d56
+/moarvex-tmux-context/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

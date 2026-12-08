@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/plugin-market-bundle/README.md
+/:
+  en: 62daa554fb436201
+  zh: 8e898dbaa5c557f8
+/moarvex-experimental-plugin-market-bundle:
+  en: fd3b404b7dd73d6b
+  zh: f199129972f4c929
+/moarvex-experimental-plugin-market-bundle/summary:
+  en: 7d05904eeb15fad5
+  zh: 876f6b0d56d79cec
+/moarvex-experimental-plugin-market-bundle/table-of-contents:
+  en: 76368b6b1da79c80
+  zh: 434cf3c1f5db33cd
+/moarvex-experimental-plugin-market-bundle/use-this-package:
+  en: 3d5ce910eefa477e
+  zh: 2e91918831dce12b
+/moarvex-experimental-plugin-market-bundle/understand-the-implementation:
+  en: 6cdb2c0f794b001f
+  zh: f18ba67b927b09b8
+/moarvex-experimental-plugin-market-bundle/model-experience:
+  en: 992213ad12d8f691
+  zh: 228a13cebe1f08e0
+/moarvex-experimental-plugin-market-bundle/model-experience/kv-cache-effect:
+  en: dc60f12c8d3b0e79
+  zh: 6eb3928424a7f783
+/moarvex-experimental-plugin-market-bundle/known-limitations-and-deferred-work:
+  en: b0a99603b2467fc5
+  zh: 5d0f908e5f3609a5
+/moarvex-experimental-plugin-market-bundle/known-limitations-and-deferred-work/dev-note:
+  en: 0225ba087c5266f3
+  zh: 4e706f1b2b984e63

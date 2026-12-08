@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/util/file-operations/README.md
+/:
+  en: fbcd7bdf5e6ac9d5
+  zh: 6de6874a8e8b4baf
+/moarvex-util-file-operations:
+  en: 5c7720cd0b0f787a
+  zh: 76947efa91501685
+/moarvex-util-file-operations/summary:
+  en: 850d88281458b87a
+  zh: b0625f1d9111800d
+/moarvex-util-file-operations/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-util-file-operations/use-this-package:
+  en: faa407d29df444de
+  zh: 2917c431fa883b2d
+/moarvex-util-file-operations/use-this-package/when-to-use-it:
+  en: 060a222d180b2605
+  zh: aa5760952f3bdd68
+/moarvex-util-file-operations/use-this-package/entry-point:
+  en: 22173557ab392b77
+  zh: 547f5a56ca1afa62
+/moarvex-util-file-operations/understand-the-implementation:
+  en: 0aa4116a052c750d
+  zh: 2b593ed29f93d7db
+/moarvex-util-file-operations/understand-the-implementation/source-map:
+  en: 06e58bef146dfd65
+  zh: 9a99dd5c078391fd
+/moarvex-util-file-operations/understand-the-implementation/one-function-per-machine:
+  en: af52641992e039f9
+  zh: 386d89c1df1a405f
+/moarvex-util-file-operations/understand-the-implementation/methods-on-a-runner:
+  en: 0a3a82daa4746178
+  zh: 436dbdc32551ea2c
+/moarvex-util-file-operations/further-exploration:
+  en: 12a1500dd7a1cec3
+  zh: 06802ad7b7a5710f
+/moarvex-util-file-operations/model-experience:
+  en: 3b69fd1c8303564f
+  zh: 89ef3a1f7cb92f97
+/moarvex-util-file-operations/model-experience/kv-cache-effect:
+  en: 40294c1c31b74824
+  zh: 0857e9b4dd363e0a
+/moarvex-util-file-operations/known-limitations-and-deferred-work:
+  en: 4b5504311c2d3d73
+  zh: 648705b126c00b51
+/moarvex-util-file-operations/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

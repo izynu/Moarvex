@@ -1,0 +1,54 @@
+{
+  "name": "@moarvex/fs-sandbox",
+  "description": "Sandbox-enforcing implementation of the Moarvex filesystem seam: fences write/edit by the per-call sandbox mode (read-only denies mutation, workspace-write contains it to the workspace + temp roots) while reads pass through",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/fs/fs-sandbox"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/fs-local": "workspace:*",
+    "@moarvex/sandbox": "workspace:*",
+    "@moarvex/sandbox-policy": "workspace:*",
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/fs-local": "workspace:*",
+    "@moarvex/sandbox": "workspace:*",
+    "@moarvex/sandbox-policy": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  }
+}

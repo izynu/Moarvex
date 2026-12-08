@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for 2026-08-23-installed-python-wheel-black-box-ci.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/testing/2026-08-23-installed-python-wheel-black-box-ci.md
+/agent-note-installed-wheel-python-runtime-pull-request-validation:
+  en: cb03993df3e25f32
+  zh: 306e4537683505ab
+/agent-note-installed-wheel-python-runtime-pull-request-validation/problem:
+  en: a8679e0c46ab5294
+  zh: 1c3b4edd7263d8a9
+/agent-note-installed-wheel-python-runtime-pull-request-validation/decision:
+  en: a15c7c13f167e5ac
+  zh: a15c7c13f167e5ac
+/agent-note-installed-wheel-python-runtime-pull-request-validation/decision/installed-artifact-boundary:
+  en: 45d84b452597aeaf
+  zh: 6dce81a17cef3101
+/agent-note-installed-wheel-python-runtime-pull-request-validation/decision/keyless-behavior:
+  en: cc905d2e91cd4f24
+  zh: 8cef5724e23031f6
+/agent-note-installed-wheel-python-runtime-pull-request-validation/decision/real-deepseek-api:
+  en: 0f98f5b5f78b5603
+  zh: 95ee8bafa66d6b1b
+/agent-note-installed-wheel-python-runtime-pull-request-validation/decision/required-targets:
+  en: ea45c18e02ea5586
+  zh: f91029c0381149cc
+/agent-note-installed-wheel-python-runtime-pull-request-validation/existing-decisions-and-supersession:
+  en: aa765ed977c6281a
+  zh: 309a04e5763575d9
+/agent-note-installed-wheel-python-runtime-pull-request-validation/alternatives-considered:
+  en: 360a7e4cd0f6e1ec
+  zh: 53beb38864ff052d
+/agent-note-installed-wheel-python-runtime-pull-request-validation/consequences:
+  en: 6161aae704abdd20
+  zh: 4c81c9f6d1bef7d4

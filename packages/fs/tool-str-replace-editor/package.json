@@ -1,0 +1,66 @@
+{
+  "name": "@moarvex/tool-str-replace-editor",
+  "description": "Model-facing view, create, literal replace, and line insert tool over the Harness filesystem service",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/fs/tool-str-replace-editor"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/output-retention": "workspace:*",
+    "@moarvex/sandbox": "workspace:*",
+    "@moarvex/sandbox-policy": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/cordis": "workspace:~"
+  },
+  "dependencies": {
+    "@moarvex/schemastery": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/fs-local": "workspace:*",
+    "@moarvex/fs-observation-policy": "workspace:*",
+    "@moarvex/fs-sandbox": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/output-retention": "workspace:*",
+    "@moarvex/sandbox": "workspace:*",
+    "@moarvex/sandbox-policy": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/tool-registry-native": "workspace:*",
+    "@moarvex/tool-testkit": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  }
+}

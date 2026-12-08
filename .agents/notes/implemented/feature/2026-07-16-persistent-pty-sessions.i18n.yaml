@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for 2026-07-16-persistent-pty-sessions.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-07-16-persistent-pty-sessions.md
+/agent-note-persistent-pty-sessions:
+  en: a6579ec8fdf693bf
+  zh: 9f58b8517a6909f6
+/agent-note-persistent-pty-sessions/problem:
+  en: f90d5e95788ac76c
+  zh: 2261796d70fcdfc1
+/agent-note-persistent-pty-sessions/decision:
+  en: db7bbf238cff921d
+  zh: 1fd8d3849aea756d
+/agent-note-persistent-pty-sessions/decision/package-topology:
+  en: 9af411b1d571e93d
+  zh: 7711b4de710e43f9
+/agent-note-persistent-pty-sessions/decision/agent-ownership-and-identity:
+  en: 851ee18dd33d878b
+  zh: fa465aeb9d87ae72
+/agent-note-persistent-pty-sessions/decision/security-and-process-boundary:
+  en: f5754e02cc095eed
+  zh: 1d6a32cf7896b545
+/agent-note-persistent-pty-sessions/decision/six-model-facing-tools:
+  en: fa9df97303fdfa2d
+  zh: c596a58b06a1b5ec
+/agent-note-persistent-pty-sessions/decision/local-readiness-detection:
+  en: e7378aadf9dc8a66
+  zh: adc97c0ff24a92c8
+/agent-note-persistent-pty-sessions/decision/model-visible-output-and-durability:
+  en: 1b504ab41b47216d
+  zh: 8fb3d360b3a4e6a1
+/agent-note-persistent-pty-sessions/decision/process-tree-teardown:
+  en: e96a972845bc3513
+  zh: d76d7dfb80985e9d
+/agent-note-persistent-pty-sessions/decision/composition-and-rollout:
+  en: f317cee37f3d05a4
+  zh: 48ca8dc076a48a62
+/agent-note-persistent-pty-sessions/decision/deferred-work:
+  en: c0ae6d86dd5c0635
+  zh: 737bd3fda903d5e3
+/agent-note-persistent-pty-sessions/alternatives-considered:
+  en: 0f5a1319fb30ea1d
+  zh: 5291374cb07e00cf
+/agent-note-persistent-pty-sessions/verification:
+  en: 08cd5f0369ee69e9
+  zh: 3e9b13ba1f8b6bff
+/agent-note-persistent-pty-sessions/consequences:
+  en: 33afd8ba31c5077b
+  zh: 2b7daa79f8ebdd47

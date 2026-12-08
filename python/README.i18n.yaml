@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write python/README.md
+/moarvex-python-sdk:
+  en: 688212fa8c3d9ce2
+  zh: c84f6b86a61747f1
+/moarvex-python-sdk/packages:
+  en: 5d67c6963c70251b
+  zh: 3d20893a3cf118b5
+/moarvex-python-sdk/behavior:
+  en: f3ade5ff556ffb9a
+  zh: b6bb2283fc174088
+/moarvex-python-sdk/contributor-workflows:
+  en: fd85b3b39d04cedc
+  zh: aa676900b9bc5897

@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.2-alpha.3/office-kit-package/guide.md
+/:
+  en: d0827096f8570de1
+  zh: 2069c333876a4f21
+/moarvex-office-kit-replaces-moarvex-office-to-pdf:
+  en: 7e6538afb513c7e3
+  zh: 7bc7f3e5b25f6535
+/moarvex-office-kit-replaces-moarvex-office-to-pdf/change:
+  en: 37c0a4863f9be4bd
+  zh: de5aa9faa8bae5c5
+/moarvex-office-kit-replaces-moarvex-office-to-pdf/migration:
+  en: 12bc34b3f6d45fd3
+  zh: 8623168ee699712d

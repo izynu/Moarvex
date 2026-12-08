@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/client-ui-read-aloud/README.md
+/:
+  en: 53bfbaa76ffa8574
+  zh: 634566f846736f61
+/moarvex-client-ui-read-aloud:
+  en: a9063c276c4d739f
+  zh: ec5849c87309c91e
+/moarvex-client-ui-read-aloud/summary:
+  en: 6293223a9e3cbc9b
+  zh: d38492c54930c9d0
+/moarvex-client-ui-read-aloud/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 364c80ee00a374ff
+/moarvex-client-ui-read-aloud/use-this-package:
+  en: 69c777efa165c4ab
+  zh: 0be7edc7c65b3c8d
+/moarvex-client-ui-read-aloud/understand-the-implementation:
+  en: 834de5b505150da3
+  zh: 6efc4e568bab1fb4
+/moarvex-client-ui-read-aloud/further-exploration:
+  en: d6870d430d54de5d
+  zh: 8b1ed0c679f036ed
+/moarvex-client-ui-read-aloud/model-experience:
+  en: f82854c98d04c406
+  zh: 134035463327bf3e
+/moarvex-client-ui-read-aloud/model-experience/kv-cache-effect:
+  en: 66be37e1b3abcae7
+  zh: a4b8524ebbb39ca9
+/moarvex-client-ui-read-aloud/known-limitations-and-deferred-work:
+  en: bf469cdcea54044d
+  zh: 557122382f43649a
+/moarvex-client-ui-read-aloud/known-limitations-and-deferred-work/dev-note:
+  en: 17b8fcbe7da13908
+  zh: c96b162f809c9bea

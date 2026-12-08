@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-10-26-session-writable-directory-effects.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-26-session-writable-directory-effects.md
+/agent-note-session-writable-directory-effects:
+  en: 8a6c685a9139b775
+  zh: 8371f284d5d65925
+/agent-note-session-writable-directory-effects/problem:
+  en: 2a32db1f27371403
+  zh: 89cf04705ef66769
+/agent-note-session-writable-directory-effects/decision:
+  en: 6058db07a91feea6
+  zh: 57fdf1887cade054
+/agent-note-session-writable-directory-effects/alternatives-considered:
+  en: dad77744dea17bde
+  zh: bb3838f9f9099944
+/agent-note-session-writable-directory-effects/consequences:
+  en: 5aebbadad944d870
+  zh: d0d72a223cb0d4e3

@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for 2026-10-02-plugin-market-index-format.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-10-02-plugin-market-index-format.md
+/agent-note-plugin-market-index-format:
+  en: 340e97b950c291ee
+  zh: d3edaa367b616b67
+/agent-note-plugin-market-index-format/problem:
+  en: 4429d4af3cf1f858
+  zh: 9433c1b521ac3a25
+/agent-note-plugin-market-index-format/decision:
+  en: b5d3e8c95a08f204
+  zh: 8db6ecc4cbe680e3
+/agent-note-plugin-market-index-format/decision/example:
+  en: aa1532e55ff5df5a
+  zh: 95e45cef9feb71e1
+/agent-note-plugin-market-index-format/decision/root-fields:
+  en: 1723f6d4f6ff1b67
+  zh: 02021e246a8f7d9f
+/agent-note-plugin-market-index-format/decision/plugin-fields:
+  en: d083215d5f5f94b8
+  zh: e0175c8869be6ff4
+/agent-note-plugin-market-index-format/decision/version-fields:
+  en: 3ea323656af7e998
+  zh: 55e737bbfd9e25a6
+/agent-note-plugin-market-index-format/decision/install-arguments:
+  en: c87bf56458d51338
+  zh: 368b0818dae8f347
+/agent-note-plugin-market-index-format/decision/moa-compatibility:
+  en: 2747a674d59a0c84
+  zh: 854d2fffc491a598
+/agent-note-plugin-market-index-format/decision/generator-obligations:
+  en: f7ee3c7138eb3af3
+  zh: 6dcd92d019f61423
+/agent-note-plugin-market-index-format/decision/reader-rules:
+  en: ef321021085e330a
+  zh: 28658f8fbe171360
+/agent-note-plugin-market-index-format/alternatives-considered:
+  en: 5990a1a3f34bf155
+  zh: 5ef5c1d17fbefde9
+/agent-note-plugin-market-index-format/consequences:
+  en: 17c4b298795e877a
+  zh: 8261cb43e2844963
+/agent-note-plugin-market-index-format/risks:
+  en: c03bee63368040b3
+  zh: 4c30b2a296bb12af

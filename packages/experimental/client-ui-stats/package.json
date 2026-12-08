@@ -1,0 +1,84 @@
+{
+  "name": "@moarvex/experimental-client-ui-stats",
+  "description": "Per-turn and per-step context, timing, cache, and tool-cost table contributed as an experimental conversation View",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/experimental/client-ui-stats"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "moa": {
+    "client": {
+      "inject": [
+        "@moarvex/api-session-controller",
+        "@moarvex/client-locale",
+        "@moarvex/client-ui-conversation",
+        "@moarvex/client-ui-renderer"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent-team": "workspace:*",
+    "@moarvex/api-session-controller": "workspace:*",
+    "@moarvex/attachment": "workspace:*",
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/client-locale": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-test-runtime": "workspace:*",
+    "@moarvex/client-ui-conversation": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "@moarvex/client-ui-renderer": "workspace:*",
+    "@moarvex/client-ui-session": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/llm-retry": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/tool-registry-ptc": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@testing-library/react": "^16.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "@moarvex/compaction": "workspace:*",
+    "@moarvex/session-stats": "workspace:*",
+    "@moarvex/token-meter": "workspace:*",
+    "@moarvex/user-approval": "workspace:*"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ]
+}

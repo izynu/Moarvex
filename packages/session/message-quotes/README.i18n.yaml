@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/session/message-quotes/README.md
+/:
+  en: 3747c4c75b3f49e0
+  zh: 5b0b9248cb91d91b
+/moarvex-message-quotes:
+  en: e21322d8339d977a
+  zh: dbe71edba60e8fdf
+/moarvex-message-quotes/summary:
+  en: a832e67151079889
+  zh: b263c5d0f29c5771
+/moarvex-message-quotes/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 405b30feaf48c087
+/moarvex-message-quotes/use-this-package:
+  en: 5a2c3edf0a026abe
+  zh: aec2f54b6d833591
+/moarvex-message-quotes/understand-the-implementation:
+  en: cdd8deaf7351032b
+  zh: 395dfe31e07dccba
+/moarvex-message-quotes/further-exploration:
+  en: 5a6cb270023867c9
+  zh: 3aa57ccc19f2a275
+/moarvex-message-quotes/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-message-quotes/model-experience/quoted-message-text:
+  en: 4570ae90b328ddf5
+  zh: 5c2c95075c5e0fa4
+/moarvex-message-quotes/model-experience/quoted-message-text/what-the-model-sees:
+  en: 5660189cb47f6d54
+  zh: 32c3379567e259e7
+/moarvex-message-quotes/model-experience/quoted-message-text/token-effect:
+  en: af92deb8bf69432b
+  zh: 2582520fcb9b982e
+/moarvex-message-quotes/model-experience/quoted-message-text/kv-cache-effect:
+  en: 626c54bc58b74f8f
+  zh: 82a5a8a445734d64
+/moarvex-message-quotes/known-limitations-and-deferred-work:
+  en: 4d2c9783f0268d55
+  zh: 40d6d48ceed3194c
+/moarvex-message-quotes/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

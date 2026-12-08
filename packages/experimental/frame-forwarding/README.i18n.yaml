@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/frame-forwarding/README.md
+/:
+  en: 8fe2cfa62e9d1917
+  zh: f2ce6265d95593a3
+/moarvex-frame-forwarding:
+  en: 90cfd9f28aaadbbc
+  zh: 990c5419746b135f
+/moarvex-frame-forwarding/summary:
+  en: fa4f498cad277b75
+  zh: 340124c143f3b066
+/moarvex-frame-forwarding/table-of-contents:
+  en: 5163cf3b0e765765
+  zh: 81a0600301a417d5
+/moarvex-frame-forwarding/use-this-package:
+  en: 19d9d350233fd892
+  zh: f2f4d0aad7b95884
+/moarvex-frame-forwarding/security-semantics:
+  en: 9cccff102b695d1a
+  zh: 87cb99ad17da182f
+/moarvex-frame-forwarding/understand-the-implementation:
+  en: e8fac1856d812d18
+  zh: 4415018ec30b6587
+/moarvex-frame-forwarding/model-experience:
+  en: f2b63814794ab9f8
+  zh: 9ecf4374968f6448
+/moarvex-frame-forwarding/model-experience/kv-cache-effect:
+  en: 4f0eadf94828e66e
+  zh: 97d3eb3e79199354
+/moarvex-frame-forwarding/known-limitations-and-deferred-work:
+  en: 99b71de6555d4190
+  zh: f21a549f85c94ac4
+/moarvex-frame-forwarding/known-limitations-and-deferred-work/dev-note:
+  en: 426d6a6ebbabdab1
+  zh: bba1861c2b9e536d

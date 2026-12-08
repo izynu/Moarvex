@@ -1,0 +1,64 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/locale/README.md
+/:
+  en: 5dea50fae7364d1e
+  zh: dc788b9ce6ffd101
+/moarvex-client-locale:
+  en: 6b406026b24fba68
+  zh: 3fe4c955a7c209fc
+/moarvex-client-locale/summary:
+  en: 67fca682e4b6c553
+  zh: 888db034420af5db
+/moarvex-client-locale/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: bda879a892f240f0
+/moarvex-client-locale/use-this-package:
+  en: 7fedfbcbc3ad8cea
+  zh: e29ba5230e0b9ecb
+/moarvex-client-locale/use-this-package/choosing-a-language:
+  en: 132db4a46aa84918
+  zh: 97dc371c7f50ae56
+/moarvex-client-locale/use-this-package/registering-a-dictionary:
+  en: f19407c3ce8a94cc
+  zh: 3e5300ce7fa02987
+/moarvex-client-locale/use-this-package/resolving-package-text:
+  en: b0fd62ecef79896f
+  zh: b01ffd7871201631
+/moarvex-client-locale/use-this-package/registering-a-language-pack:
+  en: aa4e9c70523339cc
+  zh: 3359eddc4e9ef15e
+/moarvex-client-locale/use-this-package/what-the-host-half-does:
+  en: 2d0dfc8d09d389da
+  zh: 511fdc5a194bfd3d
+/moarvex-client-locale/understand-the-implementation:
+  en: 288d8db39f9acfc5
+  zh: d65cf2ffae8ad35c
+/moarvex-client-locale/understand-the-implementation/design-concept:
+  en: 28659d11daa4af30
+  zh: b897beeefe56b4ac
+/moarvex-client-locale/understand-the-implementation/preference-resolution:
+  en: d602d957654641c6
+  zh: 2db822b746a6471d
+/moarvex-client-locale/understand-the-implementation/dictionary-lookup:
+  en: 68373e745761494c
+  zh: 43a5b8c19d03268a
+/moarvex-client-locale/understand-the-implementation/source-map:
+  en: 6f329e4872398634
+  zh: 9d8364dc4c03d055
+/moarvex-client-locale/further-exploration:
+  en: b5e6eb106b72e2c2
+  zh: 4516795e25cfd044
+/moarvex-client-locale/model-experience:
+  en: 209321ba2d2e6710
+  zh: 21deb6c973f69b66
+/moarvex-client-locale/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: de54f3467ef3b9be
+/moarvex-client-locale/known-limitations-and-deferred-work:
+  en: 500ede048ef44c6a
+  zh: f741fae55b29a627
+/moarvex-client-locale/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

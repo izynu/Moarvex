@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for 2026-08-27-adjacent-agent-steer-messaging.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-08-27-adjacent-agent-steer-messaging.md
+/agent-note-adjacent-agents-share-one-steer-send-message-operation:
+  en: bb3d3be2c03a4450
+  zh: 4c04459e0c95d279
+/agent-note-adjacent-agents-share-one-steer-send-message-operation/problem:
+  en: 5dc4c218f648c27e
+  zh: b48531fac94b25db
+/agent-note-adjacent-agents-share-one-steer-send-message-operation/decision:
+  en: 36d639db80c212e3
+  zh: 36915208811b4114
+/agent-note-adjacent-agents-share-one-steer-send-message-operation/decision/one-model-tool-and-one-return-instruction:
+  en: 62284bd7dd804188
+  zh: b3a8dfebffc01bdb
+/agent-note-adjacent-agents-share-one-steer-send-message-operation/decision/complete-removal-and-reintroduction-condition:
+  en: 5a53341792e0c69b
+  zh: 49979161df44b1f8
+/agent-note-adjacent-agents-share-one-steer-send-message-operation/alternatives-considered:
+  en: 7386e88e7051dce7
+  zh: dcea5b9e30374be3
+/agent-note-adjacent-agents-share-one-steer-send-message-operation/consequences:
+  en: 1966024b955c56e7
+  zh: e39aa62dd930de84

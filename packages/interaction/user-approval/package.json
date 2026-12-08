@@ -1,0 +1,65 @@
+{
+  "name": "@moarvex/user-approval",
+  "description": "User-approval seam (ctx.approval) for the Moarvex: one-shot permission decisions dispatched to composed answerers over the approval/request waterfall, fail-closed by default",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/interaction/user-approval"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts",
+      "default": "./lib/types/types.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/scope": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/session-projection": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/scope": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*"
+  }
+}

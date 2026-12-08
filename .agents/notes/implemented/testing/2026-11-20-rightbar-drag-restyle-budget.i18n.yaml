@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-11-20-rightbar-drag-restyle-budget.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/testing/2026-11-20-rightbar-drag-restyle-budget.md
+/agent-note-right-sidebar-drag-restyle-budget:
+  en: a76cec765486303c
+  zh: b6dd4badd70a7565
+/agent-note-right-sidebar-drag-restyle-budget/problem:
+  en: 693e8d1e4423b78f
+  zh: c63608002d762c12
+/agent-note-right-sidebar-drag-restyle-budget/decision:
+  en: 9887cae670b1190a
+  zh: 1cc85db041044473
+/agent-note-right-sidebar-drag-restyle-budget/calibration:
+  en: 843539a8446bbe65
+  zh: 806c97cb8fecdb61
+/agent-note-right-sidebar-drag-restyle-budget/alternatives-considered:
+  en: 721cbfb3276fcb5b
+  zh: 9557ee132f77f5a6
+/agent-note-right-sidebar-drag-restyle-budget/consequences:
+  en: 8efe7bc510ccabc8
+  zh: 7c3bca6253797e40

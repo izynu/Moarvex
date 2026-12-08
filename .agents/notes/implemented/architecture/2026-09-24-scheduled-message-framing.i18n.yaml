@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-09-24-scheduled-message-framing.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-24-scheduled-message-framing.md
+/agent-note-delivered-reminders-are-framed-as-scheduled-messages-from-the-user:
+  en: 90091e6b666a6404
+  zh: 86d4173b0384038e
+/agent-note-delivered-reminders-are-framed-as-scheduled-messages-from-the-user/problem:
+  en: 57f2fb0a35f6a420
+  zh: 7174afde673c62d6
+/agent-note-delivered-reminders-are-framed-as-scheduled-messages-from-the-user/decision:
+  en: 79d75f47a8e92dbd
+  zh: 628c27fdd0773153
+/agent-note-delivered-reminders-are-framed-as-scheduled-messages-from-the-user/alternatives-considered:
+  en: 49cc4e396052fc09
+  zh: adb8b01f29ce76fb
+/agent-note-delivered-reminders-are-framed-as-scheduled-messages-from-the-user/consequences:
+  en: 55c346fbd5feb417
+  zh: 29631345d447f643

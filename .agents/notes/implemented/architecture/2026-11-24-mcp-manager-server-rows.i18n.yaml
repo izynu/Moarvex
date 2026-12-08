@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-11-24-mcp-manager-server-rows.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-24-mcp-manager-server-rows.md
+/agent-note-server-rows-beside-the-mcp-manager-s-servers-dictionary:
+  en: a2f2342f0866bb10
+  zh: 1ef9529cfa8398da
+/agent-note-server-rows-beside-the-mcp-manager-s-servers-dictionary/problem:
+  en: 03fc50eb712515c8
+  zh: cac18d16baeae6b8
+/agent-note-server-rows-beside-the-mcp-manager-s-servers-dictionary/decision:
+  en: e2c79b1af349a259
+  zh: 60f4bbf03e2a8b1d
+/agent-note-server-rows-beside-the-mcp-manager-s-servers-dictionary/alternatives-considered:
+  en: f21d3128592d0b32
+  zh: 1eb9908fc7026d3e
+/agent-note-server-rows-beside-the-mcp-manager-s-servers-dictionary/consequences:
+  en: 234268fb6f6d36e9
+  zh: 608a4c96829ad941
+/agent-note-server-rows-beside-the-mcp-manager-s-servers-dictionary/testing:
+  en: 2e77cccd636d7ea8
+  zh: ebddc64223cc0a45

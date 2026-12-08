@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for filesystem.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/filesystem.md
+/filesystem:
+  en: f1560615159f7244
+  zh: c8b0c759149258c6
+/filesystem/target-identity-and-metadata-provider-contract:
+  en: 1e55f1c74f0ade3f
+  zh: faecf389a2fb0a93
+/filesystem/patch-syntax-records:
+  en: 191292adb78c0b40
+  zh: 9cb58eb39dca6184
+/filesystem/write-and-edit-guards-provider-contract:
+  en: 375198363fbe34b7
+  zh: 1732e208d8fb9523
+/filesystem/the-fs-policy-events-provider-contract-vocabulary:
+  en: 3bec2ef7180ed598
+  zh: 91fb9b5773721707
+/filesystem/execution-context-policy-plugin:
+  en: 007a110538aa31b7
+  zh: b289b808e7b452b1
+/filesystem/read-outcome-consumer-read-rendering:
+  en: 33f40b1827de618d
+  zh: 1e55409ebb1ed29b
+/filesystem/observed-file-state-policy-plugin:
+  en: 050d6a3884126575
+  zh: f0baba90e7727515
+/filesystem/patch-execution-consumer:
+  en: 7293d248a7f84935
+  zh: ee2f0f864a66a1d8
+/filesystem/error-taxonomy-provider-contract:
+  en: 7dac015d42d061ba
+  zh: 7293bb8eefb6b46f
+/filesystem/no-timeouts-on-file-io:
+  en: aeb43c391d45fc4b
+  zh: 4a2bdd1782b3d19e
+/filesystem/the-service-and-the-plugin:
+  en: a7f89264a851e633
+  zh: 3fc0acf3ef9bfed1

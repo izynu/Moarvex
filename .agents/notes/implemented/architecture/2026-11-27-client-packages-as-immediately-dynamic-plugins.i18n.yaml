@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for 2026-11-27-client-packages-as-immediately-dynamic-plugins.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-27-client-packages-as-immediately-dynamic-plugins.md
+/agent-note-three-client-packages-as-immediately-dynamic-plugins:
+  en: 236383c743934cc3
+  zh: d557c1c4ae1101d2
+/agent-note-three-client-packages-as-immediately-dynamic-plugins/problem:
+  en: d6414a01880db5b6
+  zh: 3544b759409ba7e5
+/agent-note-three-client-packages-as-immediately-dynamic-plugins/decision:
+  en: a15c7c13f167e5ac
+  zh: a15c7c13f167e5ac
+/agent-note-three-client-packages-as-immediately-dynamic-plugins/decision/immediately-dynamic-plugin-packages:
+  en: fd0ae7753c69506d
+  zh: 8dd62c7982b4783a
+/agent-note-three-client-packages-as-immediately-dynamic-plugins/decision/client-store-is-a-statically-linked-library:
+  en: b184d22cd3111096
+  zh: cb64661009e03bb7
+/agent-note-three-client-packages-as-immediately-dynamic-plugins/decision/the-package-root-a-host-entry-with-the-client-types:
+  en: f31140235b594234
+  zh: f7e20b1c99cbf20e
+/agent-note-three-client-packages-as-immediately-dynamic-plugins/decision/x-and-x-client-name-one-module:
+  en: 58818f760f8d0eb1
+  zh: 1a490985812ad184
+/agent-note-three-client-packages-as-immediately-dynamic-plugins/decision/the-repository-names-the-packages-through-client:
+  en: 6b49c7ecaea8b1f0
+  zh: fff0f6197aec324f
+/agent-note-three-client-packages-as-immediately-dynamic-plugins/decision/compatibility-commitments:
+  en: 4b7df01027948e93
+  zh: c2700ca4f0aa280c
+/agent-note-three-client-packages-as-immediately-dynamic-plugins/alternatives-considered:
+  en: 45ee9e7a02c1c088
+  zh: d6190b4062a8de62
+/agent-note-three-client-packages-as-immediately-dynamic-plugins/consequences:
+  en: 83e37d3eda66fb68
+  zh: f26acd13c88244e2

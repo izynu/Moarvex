@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for 2026-09-24-session-inspector.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-09-24-session-inspector.md
+/agent-note-session-inspector-data-ownership-and-navigation:
+  en: 9aca4e86f12f58f0
+  zh: 72a64a34cf438a75
+/agent-note-session-inspector-data-ownership-and-navigation/problem:
+  en: 701a51da8516dda5
+  zh: 5c816c6d0123e332
+/agent-note-session-inspector-data-ownership-and-navigation/decision:
+  en: f50ea3f3c00cfeab
+  zh: 1bed18648519aec7
+/agent-note-session-inspector-data-ownership-and-navigation/runtime-diagnostics:
+  en: 24002e4d619bd728
+  zh: ab1f4ec0d7e0724f
+/agent-note-session-inspector-data-ownership-and-navigation/alternatives-considered:
+  en: 64658e4c356224cb
+  zh: ceabef316dca2457
+/agent-note-session-inspector-data-ownership-and-navigation/consequences:
+  en: aec5cffd5d4937d4
+  zh: 2308d9ce143292a7
+/agent-note-session-inspector-data-ownership-and-navigation/testing:
+  en: ff09aac1983cef78
+  zh: c3b5669826b5777b

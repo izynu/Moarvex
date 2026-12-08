@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/shared-texture/shared-texture/README.md
+/:
+  en: 462a8ef5fbdd56a8
+  zh: 3b617d3ee0d7254d
+/moarvex-shared-texture:
+  en: 738295f0075b6add
+  zh: 113317e5679c72f7
+/moarvex-shared-texture/summary:
+  en: 05b8f8ed5b6a2d74
+  zh: f980bb0655985b4a
+/moarvex-shared-texture/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 05f2326e2b256b2e
+/moarvex-shared-texture/use-this-package:
+  en: bbff250eba0f1b89
+  zh: b20a47f82d8ab6e0
+/moarvex-shared-texture/use-this-package/host-service-moarvex-shared-texture:
+  en: ba537ffd8a491f06
+  zh: 97ca5482307b4c65
+/moarvex-shared-texture/use-this-package/client-plugin-moarvex-shared-texture-client:
+  en: b0279cce33da6617
+  zh: 7b172f86f1da14d7
+/moarvex-shared-texture/use-this-package/renderer-types-moarvex-shared-texture-types:
+  en: 40528b8803be1adb
+  zh: 6b441d7fef46d995
+/moarvex-shared-texture/use-this-package/configuration:
+  en: 784feb641dbe2ba0
+  zh: 39187b7407e613cc
+/moarvex-shared-texture/understand-the-implementation:
+  en: b3fcad53d6d4be14
+  zh: 147fdec438944df0
+/moarvex-shared-texture/further-exploration:
+  en: 7423c9be8406d18a
+  zh: b8c232b93c97751d
+/moarvex-shared-texture/model-experience:
+  en: 61c88ed6c1573710
+  zh: 35c5689ce560cf49
+/moarvex-shared-texture/model-experience/kv-cache-effect:
+  en: 4ddf239cb383bcdf
+  zh: 617803c558367430
+/moarvex-shared-texture/known-limitations-and-deferred-work:
+  en: 7e178d1df955e3a8
+  zh: 337375b2a85fdf0d
+/moarvex-shared-texture/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

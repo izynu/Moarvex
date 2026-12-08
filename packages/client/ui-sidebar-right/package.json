@@ -1,0 +1,89 @@
+{
+  "name": "@moarvex/client-ui-sidebar-right",
+  "description": "Right Sidebar: the docking surface's session-bound state, its panel and header expand control, and the navigation service over it",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/client/ui-sidebar-right"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "moa": {
+    "client": {
+      "inject": [
+        "@moarvex/api-session-controller",
+        "@moarvex/client-resources",
+        "@moarvex/client-ui-conversation",
+        "@moarvex/client-ui-layout",
+        "@moarvex/client-ui-session",
+        "@moarvex/client-shortcuts",
+        "@moarvex/client-ui-context-menu",
+        "@moarvex/client-ui-responsive"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/api-session-controller": "workspace:*",
+    "@moarvex/client-locale": "workspace:*",
+    "@moarvex/client-resources": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-test-runtime": "workspace:*",
+    "@moarvex/client-ui-conversation": "workspace:*",
+    "@moarvex/client-ui-dockkit": "workspace:*",
+    "@moarvex/client-ui-layout": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "@moarvex/client-ui-renderer": "workspace:*",
+    "@moarvex/client-ui-session": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@testing-library/react": "^16.3.3",
+    "@types/picomatch": "^4.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "picomatch": "^4.0.7",
+    "clsx": "^2.0.0",
+    "@moarvex/util-crypto": "workspace:*",
+    "zod": "4.6.6",
+    "@moarvex/client-shortcuts": "workspace:*",
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/client-ui-context-menu": "workspace:*",
+    "@moarvex/client-ui-responsive": "workspace:*"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ]
+}

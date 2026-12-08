@@ -1,0 +1,4 @@
+- insert:
+    - id: remote-config
+      name: '@moarvex/remote-config'
+      disabled: false

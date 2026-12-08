@@ -1,0 +1,108 @@
+{
+  "name": "@moarvex/client-ui-trajectory",
+  "description": "Trajectory event ledger and timing overview with live tool-result inspection",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/client/ui-trajectory"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./typert": {
+      "types": "./lib/typert.host.d.ts",
+      "default": "./lib/typert.host.js"
+    },
+    "./remote": {
+      "types": "./lib/typert.remote-client.d.ts",
+      "default": "./lib/typert.remote-client.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts"
+    }
+  },
+  "moa": {
+    "client": {
+      "inject": [
+        "@moarvex/api-session-controller",
+        "@moarvex/client-locale",
+        "@moarvex/client-ui-conversation",
+        "@moarvex/client-ui-renderer",
+        "@moarvex/client-ui-session"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/client-locale": "workspace:*",
+    "@moarvex/client-test-runtime": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "@moarvex/client-ui-conversation": "workspace:*",
+    "@moarvex/tool-registry-ptc": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@moarvex/compaction": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-ui-chat": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/api-session-controller": "workspace:*",
+    "@moarvex/client-ui-renderer": "workspace:*",
+    "@moarvex/client-ui-session": "workspace:*",
+    "@moarvex/client-ui-session-status": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/attachment": "workspace:*",
+    "@tanstack/react-virtual": "3.14.10",
+    "diff": "^9.0.0",
+    "@moarvex/api-gateway": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "lib/typert.host.js",
+    "lib/typert.host.d.ts",
+    "lib/typert.remote-client.js",
+    "lib/typert.remote-client.d.ts",
+    "lib/typert.remote-client.d.ts.map",
+    "src"
+  ],
+  "dependencies": {
+    "@moarvex/typert-protocol": "workspace:*",
+    "zod": "4.6.6",
+    "@moarvex/schemastery": "workspace:~"
+  }
+}

@@ -1,0 +1,43 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/llm/plugin-package-inventory-deepseek/README.md
+/:
+  en: e10b56fe6b85f93b
+  zh: 7e5d4b03db35a436
+/moarvex-plugin-package-inventory-deepseek:
+  en: 2cea9a0d1a238cee
+  zh: 732e85f8dd9231e7
+/moarvex-plugin-package-inventory-deepseek/summary:
+  en: 8551af5ecd2d77f2
+  zh: c4cea4e7a974a2eb
+/moarvex-plugin-package-inventory-deepseek/table-of-contents:
+  en: 13227fb47b30946f
+  zh: 97fe1dca5445d22a
+/moarvex-plugin-package-inventory-deepseek/configuration:
+  en: ed3a89bb6be2f276
+  zh: 4522aadcc2e74872
+/moarvex-plugin-package-inventory-deepseek/collection:
+  en: 0de31cbe14a2d70b
+  zh: ac68a0a51cab0222
+/moarvex-plugin-package-inventory-deepseek/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-plugin-package-inventory-deepseek/model-experience/package-inventory-metadata:
+  en: 8404d42a8da26f33
+  zh: b02b147c99b2d7eb
+/moarvex-plugin-package-inventory-deepseek/model-experience/package-inventory-metadata/what-the-model-sees:
+  en: 13a9fb13db8f521d
+  zh: 4a5b3f409f1735df
+/moarvex-plugin-package-inventory-deepseek/model-experience/package-inventory-metadata/token-effect:
+  en: 0f65cf393a8ea010
+  zh: ed89ff386373899d
+/moarvex-plugin-package-inventory-deepseek/model-experience/package-inventory-metadata/kv-cache-effect:
+  en: 6dc3e97d0281180a
+  zh: 7abe4d4b128ef32d
+/moarvex-plugin-package-inventory-deepseek/known-limitations-and-deferred-work:
+  en: cf2f28daf83bb4a8
+  zh: 3e18c67cea5e0ece
+/moarvex-plugin-package-inventory-deepseek/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

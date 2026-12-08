@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/llm-mock/README.md
+/:
+  en: 6a01b8edb1b61e48
+  zh: eafa8cd1818a8b23
+/moarvex-llm-mock:
+  en: 5c3e0d001de7f30b
+  zh: 4c2f932fb53970e6
+/moarvex-llm-mock/summary:
+  en: 876eb204ad1d61ed
+  zh: d15210111e8bbd82
+/moarvex-llm-mock/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-llm-mock/use-this-package:
+  en: ae00b816486a59d4
+  zh: 6c3b33f7e24cd408
+/moarvex-llm-mock/understand-the-implementation:
+  en: 42b15ac6321706aa
+  zh: 4ed0861911abaf5d
+/moarvex-llm-mock/understand-the-implementation/source-map:
+  en: f2e6066e7fbcdd61
+  zh: 07db790b5516c6f6
+/moarvex-llm-mock/further-exploration:
+  en: 28606695a4ec85ea
+  zh: 600f77d05a2f6a95
+/moarvex-llm-mock/model-experience:
+  en: f73e70ed7e3f675e
+  zh: a6a30a026c034556
+/moarvex-llm-mock/model-experience/kv-cache-effect:
+  en: 736323d2ffb1fa22
+  zh: 002983c8cfc5ecdb
+/moarvex-llm-mock/known-limitations-and-deferred-work:
+  en: 60dd654114a28995
+  zh: dc5038fd313561f5
+/moarvex-llm-mock/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

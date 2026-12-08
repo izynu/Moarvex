@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-09-28-dual-release-install-layout-work-budget.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/process/2026-09-28-dual-release-install-layout-work-budget.md
+/agent-note-dual-release-install-layout-work-budget:
+  en: e6aa0279157aa571
+  zh: 5f3a73f6788eb2ff
+/agent-note-dual-release-install-layout-work-budget/problem:
+  en: a7d31825f3a25a75
+  zh: 75495f502f88d2a7
+/agent-note-dual-release-install-layout-work-budget/decision:
+  en: 6400d4e99aecaf77
+  zh: 6ac45d782d1a742e
+/agent-note-dual-release-install-layout-work-budget/what-the-resolution-costs:
+  en: dcaa72e04e349e4f
+  zh: 8bc9e62e9a736292
+/agent-note-dual-release-install-layout-work-budget/alternatives-considered:
+  en: 29987b7634c84d28
+  zh: a1469e4b6aaa46e2
+/agent-note-dual-release-install-layout-work-budget/consequences:
+  en: cae8a40e49d58eba
+  zh: 440353557e549c3f

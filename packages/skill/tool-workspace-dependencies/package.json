@@ -1,0 +1,55 @@
+{
+  "name": "@moarvex/tool-workspace-dependencies",
+  "description": "The load_workspace_dependencies tool: absolute paths into a bundled Python, Node.js, and pnpm payload",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/skill/tool-workspace-dependencies"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/error": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/tool-registry-native": "workspace:*",
+    "@moarvex/tool-testkit": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/cordis-plugin-include": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/error": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/schemastery": "workspace:~"
+  }
+}

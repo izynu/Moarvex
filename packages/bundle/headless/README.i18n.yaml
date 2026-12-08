@@ -1,0 +1,73 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/bundle/headless/README.md
+/:
+  en: c4b7f0f9e68e938f
+  zh: fab62ae47d9c669a
+/moarvex-headless:
+  en: 2af44b7a716bb67b
+  zh: 87687ff8d1f78d6c
+/moarvex-headless/summary:
+  en: acc9199cc71f8f90
+  zh: 7887a4623e40a100
+/moarvex-headless/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-headless/use-this-package:
+  en: 4447012f4c84100d
+  zh: faf579ae9f04c096
+/moarvex-headless/use-this-package/running-a-one-shot-task:
+  en: 9dab1d017e8844a2
+  zh: b25a097844863c8c
+/moarvex-headless/use-this-package/credentials:
+  en: 2427879a39b53f75
+  zh: 36c7e32d9c59613a
+/moarvex-headless/use-this-package/choosing-the-session-identity:
+  en: b92e8a863f332910
+  zh: 6e9a18b919f742f8
+/moarvex-headless/use-this-package/supervising-implementation-tasks:
+  en: f005cc95d56da8c8
+  zh: 89207a7f5367fdc3
+/moarvex-headless/use-this-package/experimental-auto-review:
+  en: 64de69144927c4b9
+  zh: 32c9631d65b512c0
+/moarvex-headless/use-this-package/machine-readable-output:
+  en: 6bc7b25869e0c20c
+  zh: 80b2e859cdb75cb3
+/moarvex-headless/use-this-package/when-to-use-it:
+  en: 83b1a1f3c127a8a0
+  zh: 8db510afa0c60e65
+/moarvex-headless/use-this-package/help-and-task-errors:
+  en: 36faf15efd8e898d
+  zh: 1199aa195a12199c
+/moarvex-headless/understand-the-implementation:
+  en: be1b73a6d0ee3902
+  zh: bdba099685d68b27
+/moarvex-headless/understand-the-implementation/run-flow:
+  en: 35cf3fe9986d68b6
+  zh: 4a5b18942c93702d
+/moarvex-headless/understand-the-implementation/patch-surface-over-base:
+  en: 6557fcada68c6cd2
+  zh: 128d326dbd028059
+/moarvex-headless/understand-the-implementation/exit-mapping:
+  en: 7d4200b33f6cbcc2
+  zh: 75a2dba46148d14e
+/moarvex-headless/understand-the-implementation/source-map:
+  en: 29ba2671a01d7b7c
+  zh: 96508b3dae7ef6c5
+/moarvex-headless/further-exploration:
+  en: 868f99e482bcdf22
+  zh: 0a7502d4d73dee02
+/moarvex-headless/model-experience:
+  en: c5a0991833f64dd7
+  zh: 46f9feb255778f11
+/moarvex-headless/model-experience/kv-cache-effect:
+  en: 0b0f74b412c7c6d8
+  zh: 6e8f918d0c4bf342
+/moarvex-headless/known-limitations-and-deferred-work:
+  en: c4bbedad83334129
+  zh: 59ec9b1a207a33b1
+/moarvex-headless/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

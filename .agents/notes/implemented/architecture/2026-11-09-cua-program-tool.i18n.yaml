@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-09-cua-program-tool.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-09-cua-program-tool.md
+/agent-note-cua-programs-outside-the-ptc-preset:
+  en: 6afd3d6fd545f3d0
+  zh: e877e61506b6b72c
+/agent-note-cua-programs-outside-the-ptc-preset/problem:
+  en: 87ce83e36a6ab68e
+  zh: 8aa98dc7dae03c41
+/agent-note-cua-programs-outside-the-ptc-preset/decision:
+  en: fe668b5ac25f8999
+  zh: 42d7ba62daa4050d
+/agent-note-cua-programs-outside-the-ptc-preset/alternatives-considered:
+  en: 8e2c6d96c1a50db2
+  zh: 24827c357e0e40ce
+/agent-note-cua-programs-outside-the-ptc-preset/consequences:
+  en: ced810abf9a3917f
+  zh: acf6bfdccceefbec

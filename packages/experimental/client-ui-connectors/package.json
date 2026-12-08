@@ -1,0 +1,115 @@
+{
+  "name": "@moarvex/client-ui-connectors",
+  "description": "Plugins page tab that lists, installs, and opens the official connectors and manages custom MCP servers",
+  "version": "0.2.3-alpha.4",
+  "icon": "./icon.svg",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/experimental/client-ui-connectors"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./remote": {
+      "types": "./lib/typert.remote-client.d.ts",
+      "default": "./lib/typert.remote-client.js"
+    },
+    "./typert": {
+      "types": "./lib/typert.host.d.ts",
+      "default": "./lib/typert.host.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts"
+    },
+    "./assets/*": "./lib/assets/*",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "icon.svg",
+    "locale/*.json",
+    "docs",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/assets",
+    "cordis.patch.yml",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "lib/typert.host.js",
+    "lib/typert.host.d.ts",
+    "lib/typert.remote-client.js",
+    "lib/typert.remote-client.d.ts",
+    "lib/typert.remote-client.d.ts.map",
+    "src"
+  ],
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/typert-protocol": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/credentials": "workspace:*",
+    "@moarvex/mcp-manager": "workspace:*"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/api-gateway": "workspace:*",
+    "@moarvex/api-remotes": "workspace:*",
+    "@moarvex/app-boot": "workspace:*",
+    "@moarvex/client-locale": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-test-runtime": "workspace:*",
+    "@moarvex/client-ui-connector-account": "workspace:*",
+    "@moarvex/client-ui-plugin-manager": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "@moarvex/client-ui-renderer": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@moarvex/config-editor": "workspace:*",
+    "@moarvex/credentials": "workspace:*",
+    "@moarvex/mcp-account": "workspace:*",
+    "@moarvex/mcp-manager": "workspace:*",
+    "@moarvex/package-manifest": "workspace:*",
+    "@moarvex/plugin-manager": "workspace:*",
+    "@testing-library/react": "^16.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "moa": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@moarvex/api-remotes",
+        "@moarvex/client-locale",
+        "@moarvex/client-ui-connector-account",
+        "@moarvex/client-ui-plugin-manager"
+      ],
+      "platform": "web"
+    }
+  }
+}

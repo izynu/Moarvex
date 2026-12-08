@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-09-24-preset-scoped-time-context.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-24-preset-scoped-time-context.md
+/agent-note-preset-scoped-time-context:
+  en: 4f700cd7b0c2f7f7
+  zh: 8b15d3afa5bbaf48
+/agent-note-preset-scoped-time-context/problem:
+  en: 6b0d2bf60e97809f
+  zh: 8a32ad297b908ebb
+/agent-note-preset-scoped-time-context/decision:
+  en: 40179d679f6cc8a1
+  zh: 39d7a1ae528fe3e1
+/agent-note-preset-scoped-time-context/alternatives-considered:
+  en: f5674e1da2d62fd6
+  zh: 41828817443d63ec
+/agent-note-preset-scoped-time-context/consequences:
+  en: 3d92e8f922a8d812
+  zh: 78078ba2c38f6727
+/agent-note-preset-scoped-time-context/testing:
+  en: 0ef928f3d58a6401
+  zh: 16f1659d2b38ac8f

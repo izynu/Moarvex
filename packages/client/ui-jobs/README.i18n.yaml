@@ -1,0 +1,43 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-jobs/README.md
+/:
+  en: ee6ba7faaa030a05
+  zh: c74dcdb3f5d7d0b7
+/moarvex-client-ui-jobs:
+  en: d9e1254a3da30041
+  zh: d57ac75c85469002
+/moarvex-client-ui-jobs/summary:
+  en: 098a9323a5556985
+  zh: a710767a79fd39a7
+/moarvex-client-ui-jobs/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-client-ui-jobs/use-this-package:
+  en: fe4640f580a5312b
+  zh: 20b01df0667ddbf7
+/moarvex-client-ui-jobs/use-this-package/one-row-per-job:
+  en: 8c2ce38d8a0369bb
+  zh: 8c31a6a27dbc8119
+/moarvex-client-ui-jobs/use-this-package/the-expanded-panel:
+  en: c67b4b2a7dcd37ca
+  zh: 14347b81378a3ea7
+/moarvex-client-ui-jobs/understand-the-implementation:
+  en: 5c1ea4599f499916
+  zh: d77e762f36c1d70a
+/moarvex-client-ui-jobs/further-exploration:
+  en: 66bdbd7d45acb82f
+  zh: 91a4e5b576ba5166
+/moarvex-client-ui-jobs/model-experience:
+  en: 9b297d34007fe549
+  zh: c04699a631c5e6ae
+/moarvex-client-ui-jobs/model-experience/kv-cache-effect:
+  en: 47f982e326fe77fd
+  zh: 9f2be5c9af23d759
+/moarvex-client-ui-jobs/known-limitations-and-deferred-work:
+  en: 8be824a877852373
+  zh: bf4ae00ee70273b5
+/moarvex-client-ui-jobs/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: b532016223ceceef

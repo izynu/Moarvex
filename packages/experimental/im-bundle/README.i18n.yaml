@@ -1,0 +1,43 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/im-bundle/README.md
+/:
+  en: bdab3f314118e417
+  zh: 4bfcad1634b4e2d4
+/moarvex-im-bundle:
+  en: e687dcc8841a8271
+  zh: 4cd430296153427d
+/moarvex-im-bundle/summary:
+  en: 60e940ae4959d8df
+  zh: 621da5b2d7da60ea
+/moarvex-im-bundle/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 4ebceb2533647b32
+/moarvex-im-bundle/use-this-package:
+  en: d1b451836f6528de
+  zh: 982726dde7bfbb92
+/moarvex-im-bundle/use-this-package/create-bots:
+  en: a4997bb22ba5a152
+  zh: db0cc32918a39815
+/moarvex-im-bundle/use-this-package/converse-in-a-chat:
+  en: 40c5627e95afd398
+  zh: 759695c6efa747fd
+/moarvex-im-bundle/understand-the-implementation:
+  en: abfc3aae08ee51e8
+  zh: 58744bc3c5115502
+/moarvex-im-bundle/further-exploration:
+  en: c4faf23582bee4d0
+  zh: 998bfcd3674a7fa5
+/moarvex-im-bundle/model-experience:
+  en: 2f925fef88200970
+  zh: f3a70f9865ed3ba1
+/moarvex-im-bundle/model-experience/kv-cache-effect:
+  en: 95ebd504850fc5db
+  zh: 71de65d4fd5ce8f9
+/moarvex-im-bundle/known-limitations-and-deferred-work:
+  en: a4847d1a391f78c0
+  zh: 08a5055b227fe2d5
+/moarvex-im-bundle/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 4f9f026b33f03db6

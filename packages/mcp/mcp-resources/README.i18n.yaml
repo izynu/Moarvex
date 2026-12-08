@@ -1,0 +1,64 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/mcp/mcp-resources/README.md
+/:
+  en: 34b851d97ea0313e
+  zh: 2fa00063647b6eee
+/moarvex-mcp-resources:
+  en: 688724dd0165acd7
+  zh: 8535f9eb6d353cc3
+/moarvex-mcp-resources/summary:
+  en: c1138e970b7556df
+  zh: d720f473c6d6c58b
+/moarvex-mcp-resources/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 725b47765ee8f30b
+/moarvex-mcp-resources/use-this-package:
+  en: 234ed5d3ba0daebd
+  zh: ffa9bcfd77695a48
+/moarvex-mcp-resources/use-this-package/server-configuration:
+  en: 8921bdff2d8cd03f
+  zh: cbce7009e00e6ca3
+/moarvex-mcp-resources/use-this-package/discover-and-read:
+  en: 303d9d3a0b61cf2d
+  zh: 10a0a6b07fe97919
+/moarvex-mcp-resources/understand-the-implementation:
+  en: 38b14dfd35c1aa8b
+  zh: db316b0aa42b4576
+/moarvex-mcp-resources/further-exploration:
+  en: fc3e4079f8926383
+  zh: 57d98f78da726257
+/moarvex-mcp-resources/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-mcp-resources/model-experience/shared-resource-tools:
+  en: 520e0b6cb35e4285
+  zh: 20a323f87e6d12fc
+/moarvex-mcp-resources/model-experience/shared-resource-tools/what-the-model-sees:
+  en: a360df1ed835de31
+  zh: 7b0b7f4a17bb0b7a
+/moarvex-mcp-resources/model-experience/shared-resource-tools/token-effect:
+  en: 92682e15ca9e90a5
+  zh: 3487ef2adb89c9e4
+/moarvex-mcp-resources/model-experience/shared-resource-tools/kv-cache-effect:
+  en: fdb450babcdf877b
+  zh: f013ae46ce9e1125
+/moarvex-mcp-resources/model-experience/resource-results:
+  en: f46ae3151a215b4d
+  zh: 8d15019792d3fe61
+/moarvex-mcp-resources/model-experience/resource-results/what-the-model-sees:
+  en: 62d0a18c52283474
+  zh: 70b2fbea70c98818
+/moarvex-mcp-resources/model-experience/resource-results/token-effect:
+  en: e6fb5043a1ccc6ff
+  zh: d15d2e7b5986d614
+/moarvex-mcp-resources/model-experience/resource-results/kv-cache-effect:
+  en: ea0dfc069bf175c0
+  zh: 3e1465e56ff79764
+/moarvex-mcp-resources/known-limitations-and-deferred-work:
+  en: 73f1775fd13a7e98
+  zh: 8501425c7dd12aee
+/moarvex-mcp-resources/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

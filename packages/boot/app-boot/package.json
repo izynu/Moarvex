@@ -1,0 +1,68 @@
+{
+  "name": "@moarvex/app-boot",
+  "description": "Shared boot glue for the app bins: .env loading, fail-loud Loader guards, snapshot-aware config resolution, and the Loader boot sequence",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/boot/app-boot"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./worker/profile-resolution-bootstrap": {
+      "types": "./lib/types/profile-resolution/worker-bootstrap.d.ts",
+      "default": "./lib/worker/profile-resolution-bootstrap.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/worker/profile-resolution-bootstrap.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@moarvex/atomic-write": "workspace:*",
+    "@moarvex/official-bundles": "workspace:*",
+    "@moarvex/package-manifest": "workspace:*",
+    "@eslint-community/regexpp": "^4.12.2",
+    "ajv": "^8.20.0",
+    "node-addon-require-builtin": "^0.1.10",
+    "resolve.exports": "^2.0.3",
+    "semver": "^7.8.5",
+    "@moarvex/native-command": "workspace:*"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis-plugin-group": "workspace:~",
+    "@moarvex/cordis-plugin-include": "workspace:~",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/launch-environment": "workspace:*",
+    "@moarvex/home-paths": "workspace:*",
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/schemastery": "workspace:~",
+    "@moarvex/cordis-plugin-group": "workspace:~",
+    "@moarvex/cordis-plugin-include": "workspace:~",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/cordis-plugin-timer": "workspace:~",
+    "@moarvex/launch-environment": "workspace:*",
+    "@moarvex/home-paths": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@types/semver": "^7.8.0",
+    "@moarvex/cordis": "workspace:~"
+  }
+}

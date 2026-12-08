@@ -1,0 +1,21 @@
+- name: '@moarvex/session-store'
+- name: '@moarvex/system-prompt'
+- name: '@moarvex/tools'
+- name: '@moarvex/tool-registry-native'
+- name: '@moarvex/fs-local'
+- name: '@moarvex/session-data-persisted'
+- name: '@moarvex/session-projection'
+- name: '@moarvex/working-directory'
+- name: '@moarvex/tool-fs'
+- name: '@moarvex/session-query-sqlite'
+  config:
+    path: ':memory:'
+    openAt: never
+- name: '@moarvex/session-reference'
+  config:
+    maxReferenceBytes: 360
+- name: './source-session.ts'
+- name: '@moarvex/spill-local'
+  config:
+    root: '{{spillRoot}}'
+    cleanupPeriodDays: 0

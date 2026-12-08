@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for 2026-10-23-session-reading-memory.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-10-23-session-reading-memory.md
+/agent-note-host-memory-session-reading-state:
+  en: 01760c4eb7dbfc66
+  zh: 8ba94c92ab2642d0
+/agent-note-host-memory-session-reading-state/problem:
+  en: f7282ec66218357d
+  zh: da4e00c42ba89f8c
+/agent-note-host-memory-session-reading-state/decision:
+  en: a15c7c13f167e5ac
+  zh: 63bcc2ef60c2f344
+/agent-note-host-memory-session-reading-state/decision/package-structure:
+  en: bc3233531ab298b3
+  zh: 5680c4ffaf5814ac
+/agent-note-host-memory-session-reading-state/decision/client-dependency-rules:
+  en: 29f9cf8c2b61cf2d
+  zh: b71cf3c507905dfc
+/agent-note-host-memory-session-reading-state/decision/host-records:
+  en: ea1b8aa4ed60f04c
+  zh: 9c979b7b40eacb3e
+/agent-note-host-memory-session-reading-state/decision/automatic-acknowledgement:
+  en: 64f9e14597dbc3d4
+  zh: e2d20a5105c9d950
+/agent-note-host-memory-session-reading-state/alternatives-considered:
+  en: 755d2e5eb626b445
+  zh: 898f83b86d2e2209
+/agent-note-host-memory-session-reading-state/consequences:
+  en: 01f6beaeff1e6c7f
+  zh: 1fdee75b2c4bf646

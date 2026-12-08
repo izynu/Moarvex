@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for 2026-10-12-agent-terminal-panel.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-10-12-agent-terminal-panel.md
+/agent-note-agent-terminals-in-the-web-sidebar:
+  en: 6036e8e96a7c8f8d
+  zh: 0db51f5ec0c3b3ee
+/agent-note-agent-terminals-in-the-web-sidebar/problem:
+  en: 8f02fa9ae9378c17
+  zh: a56d1ada25056abe
+/agent-note-agent-terminals-in-the-web-sidebar/decision:
+  en: 1e39c8e67c24aacf
+  zh: 5681f5a8d2e40f06
+/agent-note-agent-terminals-in-the-web-sidebar/decision/ownership-by-creator:
+  en: 06adc75d5ec6b509
+  zh: fb3272ef1d8a3985
+/agent-note-agent-terminals-in-the-web-sidebar/decision/permissions:
+  en: 6fcadd2ac7bee37b
+  zh: 4fc800b7f25b35fc
+/agent-note-agent-terminals-in-the-web-sidebar/decision/readiness-and-reads:
+  en: 326e3fead9936f32
+  zh: 8e45a00cf61307f1
+/agent-note-agent-terminals-in-the-web-sidebar/decision/presentation:
+  en: da4a53abe0752ec7
+  zh: 5937e83bca8c0951
+/agent-note-agent-terminals-in-the-web-sidebar/alternatives-considered:
+  en: 05d662a9e9862ae0
+  zh: 220c65b5fb4b6baa
+/agent-note-agent-terminals-in-the-web-sidebar/consequences:
+  en: d0657d7ac9f6eeca
+  zh: 173d0e9df6afaebb

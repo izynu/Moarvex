@@ -1,0 +1,141 @@
+# provider routes, merged into the llm-pi-ai row the base bundle declares.
+# A patch replaces a row's whole config, so this file supplies the row id and the
+# complete provider dictionary; a route without its key stays dormant.
+- id: llm-pi-ai
+  config:
+    providers:
+      numes:
+        displayName: Numes
+        api: openai-completions
+        baseURL: https://api.numes.ai/api/v1
+        apiKeyEnv: NUMES_API_KEY
+        # Absorb rate limits the way the Zynu wrappers did: retry a 429 or a
+        # transport failure for long enough that a burst never reaches the user,
+        # honour a provider Retry-After up to the cap, and stop at that many
+        # attempts rather than looping forever on a permanent error.
+        retryPolicy:
+          mode: normal
+          maxRetries: 12
+          retryableCodes: [RATE_LIMIT, TIMEOUT, TRANSPORT, SERVER]
+          backoff: { initialDelayMs: 1000, maxDelayMs: 60000, jitterRatio: 0.3 }
+      nvidia:
+        displayName: NVIDIA
+        api: openai-completions
+        baseURL: https://integrate.api.nvidia.com/v1
+        apiKeyEnv: NVIDIA_API_KEY
+        # Absorb rate limits the way the Zynu wrappers did: retry a 429 or a
+        # transport failure for long enough that a burst never reaches the user,
+        # honour a provider Retry-After up to the cap, and stop at that many
+        # attempts rather than looping forever on a permanent error.
+        retryPolicy:
+          mode: normal
+          maxRetries: 12
+          retryableCodes: [RATE_LIMIT, TIMEOUT, TRANSPORT, SERVER]
+          backoff: { initialDelayMs: 1000, maxDelayMs: 60000, jitterRatio: 0.3 }
+      groq:
+        displayName: Groq
+        api: openai-completions
+        baseURL: https://api.groq.com/openai/v1
+        apiKeyEnv: GROQ_API_KEY
+        # Absorb rate limits the way the Zynu wrappers did: retry a 429 or a
+        # transport failure for long enough that a burst never reaches the user,
+        # honour a provider Retry-After up to the cap, and stop at that many
+        # attempts rather than looping forever on a permanent error.
+        retryPolicy:
+          mode: normal
+          maxRetries: 12
+          retryableCodes: [RATE_LIMIT, TIMEOUT, TRANSPORT, SERVER]
+          backoff: { initialDelayMs: 1000, maxDelayMs: 60000, jitterRatio: 0.3 }
+      coarena:
+        displayName: Coarena
+        api: anthropic-messages
+        baseURL: https://coarena.ai/api
+        apiKeyEnv: COARENA_API_KEY
+        # Absorb rate limits the way the Zynu wrappers did: retry a 429 or a
+        # transport failure for long enough that a burst never reaches the user,
+        # honour a provider Retry-After up to the cap, and stop at that many
+        # attempts rather than looping forever on a permanent error.
+        retryPolicy:
+          mode: normal
+          maxRetries: 12
+          retryableCodes: [RATE_LIMIT, TIMEOUT, TRANSPORT, SERVER]
+          backoff: { initialDelayMs: 1000, maxDelayMs: 60000, jitterRatio: 0.3 }
+      tokenharbor:
+        displayName: TokenHarbor
+        api: anthropic-messages
+        baseURL: https://tokenharbor.ai
+        apiKeyEnv: TOKENHARBOR_API_KEY
+        # Absorb rate limits the way the Zynu wrappers did: retry a 429 or a
+        # transport failure for long enough that a burst never reaches the user,
+        # honour a provider Retry-After up to the cap, and stop at that many
+        # attempts rather than looping forever on a permanent error.
+        retryPolicy:
+          mode: normal
+          maxRetries: 12
+          retryableCodes: [RATE_LIMIT, TIMEOUT, TRANSPORT, SERVER]
+          backoff: { initialDelayMs: 1000, maxDelayMs: 60000, jitterRatio: 0.3 }
+      openrouter:
+        displayName: OpenRouter
+        api: anthropic-messages
+        baseURL: https://openrouter.ai/api
+        apiKeyEnv: OPENROUTER_API_KEY
+        # Absorb rate limits the way the Zynu wrappers did: retry a 429 or a
+        # transport failure for long enough that a burst never reaches the user,
+        # honour a provider Retry-After up to the cap, and stop at that many
+        # attempts rather than looping forever on a permanent error.
+        retryPolicy:
+          mode: normal
+          maxRetries: 12
+          retryableCodes: [RATE_LIMIT, TIMEOUT, TRANSPORT, SERVER]
+          backoff: { initialDelayMs: 1000, maxDelayMs: 60000, jitterRatio: 0.3 }
+      kenari:
+        displayName: Kenari
+        api: anthropic-messages
+        baseURL: https://kenari.id
+        apiKeyEnv: KENARI_API_KEY
+        # Absorb rate limits the way the Zynu wrappers did: retry a 429 or a
+        # transport failure for long enough that a burst never reaches the user,
+        # honour a provider Retry-After up to the cap, and stop at that many
+        # attempts rather than looping forever on a permanent error.
+        retryPolicy:
+          mode: normal
+          maxRetries: 12
+          retryableCodes: [RATE_LIMIT, TIMEOUT, TRANSPORT, SERVER]
+          backoff: { initialDelayMs: 1000, maxDelayMs: 60000, jitterRatio: 0.3 }
+      crowllm:
+        displayName: Crowllm
+        api: anthropic-messages
+        baseURL: https://crowllm.com
+        apiKeyEnv: CROWLLM_API_KEY
+        # Absorb rate limits the way the Zynu wrappers did: retry a 429 or a
+        # transport failure for long enough that a burst never reaches the user,
+        # honour a provider Retry-After up to the cap, and stop at that many
+        # attempts rather than looping forever on a permanent error.
+        retryPolicy:
+          mode: normal
+          maxRetries: 12
+          retryableCodes: [RATE_LIMIT, TIMEOUT, TRANSPORT, SERVER]
+          backoff: { initialDelayMs: 1000, maxDelayMs: 60000, jitterRatio: 0.3 }
+      logfare:
+        displayName: Logfare
+        api: anthropic-messages
+        baseURL: https://logfare.ai
+        apiKeyEnv: LOGFARE_API_KEY
+        # Absorb rate limits the way the Zynu wrappers did: retry a 429 or a
+        # transport failure for long enough that a burst never reaches the user,
+        # honour a provider Retry-After up to the cap, and stop at that many
+        # attempts rather than looping forever on a permanent error.
+        retryPolicy:
+          mode: normal
+          maxRetries: 12
+          retryableCodes: [RATE_LIMIT, TIMEOUT, TRANSPORT, SERVER]
+          backoff: { initialDelayMs: 1000, maxDelayMs: 60000, jitterRatio: 0.3 }
+      # Local runtime, no credential. Dormant like every other route: it answers
+      # only when an OpenAI-compatible server is listening on the default port.
+      ollama:
+        displayName: Ollama (local)
+        api: openai-completions
+        baseURL: http://127.0.0.1:11434/v1
+        models:
+          - id: qwen3-coder
+          - id: qwen3

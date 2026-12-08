@@ -1,0 +1,86 @@
+{
+  "name": "@moarvex/web-frontend",
+  "description": "Web application entry: vite build over the @moarvex/client-web shell library; dist/ served by apps/cli's moa web",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "apps/web"
+  },
+  "type": "module",
+  "exports": {
+    "./dist/*": "./dist/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "!dist/preview.html",
+    "!dist/preview",
+    "src"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "watch": "vite build --watch --no-emptyOutDir",
+    "build:preview": "pnpm --filter @moarvex/experimental-webworker-runtime exec tsdown && pnpm --filter @moarvex/experimental-webworker-packer exec tsdown && vite build && moa-pack-vfs-image --out dist/preview/vfs-image.tar.gz",
+    "serve:preview": "http-server dist -a 0.0.0.0 -p 4173 -c-1",
+    "render:app-icons": "tsx scripts/render-app-icons.ts"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "zod": "4.6.6",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/cordis-plugin-group": "workspace:~",
+    "@moarvex/client-modules": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/llm-mock-server": "workspace:*",
+    "@moarvex/client-test-runtime": "workspace:*",
+    "@moarvex/client-ui-deliverables": "workspace:*",
+    "@moarvex/client-ui-dockkit": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@moarvex/client-web": "workspace:*",
+    "@moarvex/cmdline": "workspace:*",
+    "@moarvex/pwsh-local": "workspace:*",
+    "@moarvex/agent-team": "workspace:*",
+    "@moarvex/experimental-webworker-packer": "workspace:*",
+    "@moarvex/experimental-webworker-runtime": "workspace:*",
+    "@moarvex/remote-mock": "workspace:*",
+    "@moarvex/session-projection-cache": "workspace:*",
+    "@moarvex/tool-testkit": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@types/node": "^22.20.1",
+    "@types/ws": "8.18.1",
+    "http-server": "^14.1.1",
+    "fflate": "^0.8.2",
+    "playwright": "^1.49.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "0.35.5",
+    "typescript": "^6.0.3",
+    "vite": "^6.4.3",
+    "vitest": "^4.1.11",
+    "ws": "8.21.3",
+    "@moarvex/client-ui-theme": "workspace:*",
+    "@moarvex/launch-environment": "workspace:*",
+    "@moarvex/workspace-changes": "workspace:*",
+    "@moarvex/subprocess-local": "workspace:*",
+    "@moarvex/experimental-auto-review": "workspace:*",
+    "@moarvex/experimental-speech-to-text": "workspace:*",
+    "@moarvex/experimental-voice-input-bundle": "workspace:*",
+    "@moarvex/read-aloud-bundle": "workspace:*",
+    "@moarvex/experimental-cot-translation-bundle": "workspace:*",
+    "@moarvex/experimental-worktree": "workspace:*",
+    "@moarvex/experimental-plugin-market-bundle": "workspace:*",
+    "@moarvex/experimental-forge-bundle": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/message-quotes": "workspace:*"
+  }
+}

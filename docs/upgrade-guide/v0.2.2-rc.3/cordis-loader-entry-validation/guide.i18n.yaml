@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.2-rc.3/cordis-loader-entry-validation/guide.md
+/:
+  en: b414093b29c38765
+  zh: 2a69f37a40e35a99
+/loader-validates-entry-options-and-include-parses-yaml-1-2:
+  en: c8dd771ff27b7640
+  zh: 02cd0a9824c622ed
+/loader-validates-entry-options-and-include-parses-yaml-1-2/change:
+  en: 3681a22299845570
+  zh: 540ec221e49896c8
+/loader-validates-entry-options-and-include-parses-yaml-1-2/migration:
+  en: 46e0777d041afdfb
+  zh: ed04181949b2c3c1

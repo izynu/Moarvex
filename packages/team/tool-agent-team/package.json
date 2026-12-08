@@ -1,0 +1,68 @@
+{
+  "name": "@moarvex/tool-agent-team",
+  "description": "Scoped model-facing Agent Teams tools over ctx.agentTeams",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/team/tool-agent-team"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/schemastery": "workspace:~"
+  },
+  "peerDependencies": {
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/subagent": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/agent-team": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/agent-loop": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/session-persistence-jsonl": "workspace:*",
+    "@moarvex/session-query": "workspace:*",
+    "@moarvex/scope": "workspace:*",
+    "@moarvex/subagent": "workspace:*",
+    "@moarvex/subagent-fork-in-process": "workspace:*",
+    "@moarvex/subagent-spawn-in-process": "workspace:*",
+    "@moarvex/tool-subagent-control": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/agent-team": "workspace:*",
+    "@moarvex/tool-testkit": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/llm-deepseek": "workspace:*"
+  }
+}

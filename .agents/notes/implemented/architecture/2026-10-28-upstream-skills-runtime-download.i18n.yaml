@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-10-28-upstream-skills-runtime-download.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-28-upstream-skills-runtime-download.md
+/agent-note-runtime-download-of-upstream-skills:
+  en: ae4c28e353d52bfd
+  zh: e2644cc238da07c1
+/agent-note-runtime-download-of-upstream-skills/problem:
+  en: 755fe8a192cfebe1
+  zh: 855ad2920b33e364
+/agent-note-runtime-download-of-upstream-skills/decision:
+  en: 498fd3f4d4d5053a
+  zh: 5e916cfd2ac49d1b
+/agent-note-runtime-download-of-upstream-skills/alternatives-considered:
+  en: e65908fefff5747c
+  zh: e7e2fa3ed8eb1850
+/agent-note-runtime-download-of-upstream-skills/consequences:
+  en: 5df2a8d5d5b9fbb6
+  zh: b827f6539833ee87

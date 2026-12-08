@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for subagent.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/subagent.md
+/subagents:
+  en: ef5460ec2a25ef20
+  zh: c9bf45a1b1703728
+/subagents/capabilities-and-activation-requests:
+  en: 5d098d8fabb9d5f0
+  zh: f35209b59263fc01
+/subagents/local-children-and-activations:
+  en: 67a5e63d72b128c9
+  zh: a21a6a7839caa925
+/subagents/agent-names:
+  en: 10745982fbfba311
+  zh: 52c4bc95324778cf
+/subagents/messages-interruption-and-model-selection:
+  en: 5125e834f386468d
+  zh: 5938a1593f7cd239
+/subagents/durable-enumeration:
+  en: 9b2b3efa1cb1d376
+  zh: 07b290a46d40e505
+/subagents/results-and-backend-handles:
+  en: 69ea5bed7d9fb64a
+  zh: b187a822b813e80a
+/subagents/the-provider-contract-subagentprovider:
+  en: e4a3c0cadca9ff80
+  zh: 8979da5de5f9aacb
+/subagents/durable-enumeration-listdescendants-and-catalog-entries:
+  en: 267e73400bfbf965
+  zh: ba75db124cb8c287

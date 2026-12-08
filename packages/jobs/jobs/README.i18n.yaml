@@ -1,0 +1,61 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/jobs/jobs/README.md
+/:
+  en: 4055a3bc920e4ac2
+  zh: 3bc99f3b5bc2fd71
+/moarvex-jobs:
+  en: 20406a5b90ac7c7d
+  zh: b24d3f05348e3a18
+/moarvex-jobs/summary:
+  en: 45579220e0c94cc5
+  zh: 8bf5b9d7b00f07c3
+/moarvex-jobs/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-jobs/use-this-package:
+  en: 57eb857f3c61c2a1
+  zh: e03fe79c22a4ee75
+/moarvex-jobs/use-this-package/what-a-background-job-gives-you:
+  en: 43b0fce1a984f957
+  zh: f90de7d1cc21c6a4
+/moarvex-jobs/use-this-package/the-ownership-boundary:
+  en: 167ab1eab8fad704
+  zh: 7da554826fb483c1
+/moarvex-jobs/use-this-package/starting-background-work-needs-a-controller:
+  en: ddbfbd7bf1b733fd
+  zh: 85272737bd443640
+/moarvex-jobs/use-this-package/smallest-working-composition:
+  en: e90179de317bf600
+  zh: c2f0fb0eb4954298
+/moarvex-jobs/use-this-package/what-can-go-wrong:
+  en: 11a642faa1856789
+  zh: ffdc16cd7214cff7
+/moarvex-jobs/understand-the-implementation:
+  en: 7e13d669ecc96d59
+  zh: b5fe7ae65812d926
+/moarvex-jobs/understand-the-implementation/design-philosophy:
+  en: 56b670fe69dbc335
+  zh: a092a1717b636012
+/moarvex-jobs/understand-the-implementation/source-map:
+  en: c2a2db63daf67fd3
+  zh: d86092f2641a641b
+/moarvex-jobs/understand-the-implementation/service-operations:
+  en: 8412ea8b716480a4
+  zh: 61979775a77821dd
+/moarvex-jobs/further-exploration:
+  en: e059781585a12570
+  zh: 13d98b49214dd959
+/moarvex-jobs/model-experience:
+  en: efb58cac0fc08163
+  zh: 838791f77fd79917
+/moarvex-jobs/model-experience/kv-cache-effect:
+  en: e290ccc9b3c92c08
+  zh: d75d48f485447a74
+/moarvex-jobs/known-limitations-and-deferred-work:
+  en: bf4e5e0bd25d579e
+  zh: ed995c02012f0c72
+/moarvex-jobs/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

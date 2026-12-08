@@ -1,0 +1,88 @@
+{
+  "name": "@moarvex/experimental-client-ui-voice-input",
+  "description": "Record speech and insert editable text into the conversation draft",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/experimental/client-ui-voice-input"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    }
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "dependencies": {},
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/api-remotes": "workspace:*",
+    "@moarvex/api-session-controller": "workspace:*",
+    "@moarvex/client-locale": "workspace:*",
+    "@moarvex/client-ui-conversation": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "@moarvex/client-ui-renderer": "workspace:*",
+    "@moarvex/client-ui-session": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/typert-protocol": "workspace:*",
+    "@moarvex/experimental-api-speech-to-text": "workspace:*",
+    "@moarvex/experimental-speech-to-text": "workspace:*",
+    "@moarvex/client-test-runtime": "workspace:*",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "@testing-library/react": "^16.3.3",
+    "@moarvex/api-gateway": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-ui-plugin-manager": "workspace:*",
+    "@moarvex/client-ui-settings-account": "workspace:*"
+  },
+  "moa": {
+    "client": {
+      "inject": [
+        "@moarvex/api-remotes",
+        "@moarvex/api-session-controller",
+        "@moarvex/client-locale",
+        "@moarvex/client-ui-conversation",
+        "@moarvex/client-ui-primitives",
+        "@moarvex/api-gateway",
+        "@moarvex/client-ui-plugin-manager",
+        "@moarvex/client-ui-settings-account"
+      ],
+      "platform": "web",
+      "external": [
+        "@moarvex/api-gateway/client"
+      ]
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  }
+}

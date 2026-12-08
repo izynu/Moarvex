@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for 04-events.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cordis-tutorial/04-events.md
+/4-events:
+  en: 43ba34b628f30e61
+  zh: e613c6f1a368e376
+/4-events/declare-emit-listen:
+  en: a5b9207a435caf1f
+  zh: 3e06d12249fb712e
+/4-events/dispatch-modes:
+  en: aa19ec7ee067dd18
+  zh: 5961d64f9796f79a
+/4-events/waterfall-transform-or-short-circuit:
+  en: 50266711d3a20253
+  zh: d402395e7881bf74

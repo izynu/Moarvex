@@ -1,0 +1,101 @@
+{
+  "name": "@moarvex/experimental-forge-session",
+  "description": "Binds change requests to the Session that created, pushed, or tracked them",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/experimental/forge-session"
+  },
+  "dependencies": {
+    "@moarvex/timeout": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "shell-quote": "^1.12.0",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/experimental-forge": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/shell": "workspace:*",
+    "@moarvex/shell-env": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/sandbox-policy": "workspace:*"
+  },
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/cordis-plugin-include": "workspace:~",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/agent-loop": "workspace:*",
+    "@moarvex/bash-local": "workspace:*",
+    "@moarvex/experimental-forge": "workspace:*",
+    "@moarvex/experimental-forge-github": "workspace:*",
+    "@moarvex/forge-gitlab": "workspace:*",
+    "@moarvex/fs-local": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/shell-env": "workspace:*",
+    "@moarvex/subprocess-local": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/tool-bash": "workspace:*",
+    "@moarvex/tool-registry-native": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/working-directory": "workspace:*",
+    "@moarvex/shell": "workspace:*",
+    "@moarvex/sandbox-policy": "workspace:*",
+    "@moarvex/tool-registry-ptc": "workspace:*",
+    "@moarvex/ptc-runtime-node": "workspace:*",
+    "@moarvex/sandbox-local": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*"
+  },
+  "peerDependenciesMeta": {
+    "@moarvex/shell": {
+      "optional": true
+    },
+    "@moarvex/shell-env": {
+      "optional": true
+    },
+    "@moarvex/tools": {
+      "optional": true
+    },
+    "@moarvex/sandbox-policy": {
+      "optional": true
+    }
+  }
+}

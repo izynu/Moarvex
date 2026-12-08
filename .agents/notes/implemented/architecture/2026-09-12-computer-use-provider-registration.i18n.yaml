@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-09-12-computer-use-provider-registration.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-12-computer-use-provider-registration.md
+/agent-note-computer-use-provider-registration:
+  en: 4ed607841bc7ec44
+  zh: 9fab6e795e0dff24
+/agent-note-computer-use-provider-registration/problem:
+  en: 1f0c43a11bb0bc6f
+  zh: 13349eba36735f99
+/agent-note-computer-use-provider-registration/decision:
+  en: bbd559480f483abd
+  zh: 866a1e38c8c044ca
+/agent-note-computer-use-provider-registration/alternatives-considered:
+  en: b678789c72c36883
+  zh: aabf85bb611f36fd
+/agent-note-computer-use-provider-registration/consequences:
+  en: eed0c10237bf13b1
+  zh: e077a9b42e2d9e71

@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for 2026-11-07-browser-authentication-development.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-07-browser-authentication-development.md
+/agent-note-authentication-provider-integration:
+  en: c88bd465bde9ecd6
+  zh: 31ec192683cb286e
+/agent-note-authentication-provider-integration/problem:
+  en: 0a0ff7b2068d7bb8
+  zh: 74fb71f89c0aa0eb
+/agent-note-authentication-provider-integration/decision:
+  en: a15c7c13f167e5ac
+  zh: a15c7c13f167e5ac
+/agent-note-authentication-provider-integration/decision/register-a-provider-and-own-its-peer:
+  en: 8c593fc8990f5b38
+  zh: b63ef1eb22f0117b
+/agent-note-authentication-provider-integration/decision/declare-route-admission-and-consume-the-selected-peer:
+  en: e2b17a8dff46e81c
+  zh: 2391ed8fdf502a30
+/agent-note-authentication-provider-integration/decision/use-scoped-webserver-events:
+  en: 178e0a143320484a
+  zh: 927fdba0a5cafbac
+/agent-note-authentication-provider-integration/decision/keep-socket-policy-with-the-issuing-product:
+  en: 483340ad11edf4e0
+  zh: 78d25a2c3b4ea017
+/agent-note-authentication-provider-integration/decision/let-webapp-publish-complete-entry-urls:
+  en: dc11532258096315
+  zh: 4877c46f2e973cac
+/agent-note-authentication-provider-integration/testing:
+  en: 378fd2b4f826a453
+  zh: bf53037b7bdaa44e
+/agent-note-authentication-provider-integration/alternatives-considered:
+  en: 868953274abd81e8
+  zh: 1b2890de876a6db6
+/agent-note-authentication-provider-integration/consequences:
+  en: 4e77fae454792bf8
+  zh: 43863ded6bbdf514

@@ -1,0 +1,76 @@
+{
+  "name": "@moarvex/session-query",
+  "description": "Combined session query service contract with concrete reads, traces, and filters",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/session-query/session-query"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts",
+      "default": "./lib/types/types.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-data": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-title": "workspace:*",
+    "@moarvex/tool-todo": "workspace:*",
+    "@moarvex/session-persistence": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/session-projection-cache": "workspace:*",
+    "@moarvex/cordis": "workspace:~"
+  },
+  "peerDependenciesMeta": {
+    "@moarvex/session-persistence": {
+      "optional": true
+    },
+    "@moarvex/session-projection-cache": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-data": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-title": "workspace:*",
+    "@moarvex/tool-todo": "workspace:*",
+    "@moarvex/session-persistence": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/session-projection-cache": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/session-data-persisted": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/session-format-catalog": "workspace:*",
+    "zod": "4.6.6"
+  }
+}

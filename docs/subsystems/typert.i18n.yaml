@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for typert.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/typert.md
+/typert-remote-calls:
+  en: a196dc101922d145
+  zh: c5daa71c03b25911
+/typert-remote-calls/lookup-and-context-declarations:
+  en: 8725fa62f36364d7
+  zh: 0f2ff4bdf13ff55b
+/typert-remote-calls/invocation-descriptors:
+  en: 34f0c1fef99eb004
+  zh: 2383bdd43e29a691
+/typert-remote-calls/remote-access-resources:
+  en: c4bbac419e8d1aa8
+  zh: 99ec6b5a4f179c4a
+/typert-remote-calls/typert-registry:
+  en: d891e9390cf890da
+  zh: f45a31cc2ce2021e
+/typert-remote-calls/host-gateway:
+  en: 58b923de12e48f18
+  zh: d3c2372d8becf65e
+/typert-remote-calls/consumer-remote:
+  en: 0aa07e6073781063
+  zh: 4adb1e011bef96df

@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/shell/shell-env/README.md
+/:
+  en: c3daa456031c7c89
+  zh: 571e7a1fca416538
+/moarvex-shell-env:
+  en: bad35544ca25a75b
+  zh: 983ef5a4e2966c10
+/moarvex-shell-env/summary:
+  en: 27561c2db845beaa
+  zh: 31967fdd6c921ce7
+/moarvex-shell-env/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-shell-env/use-this-package:
+  en: 3c0fe4912010af9f
+  zh: f46076972a36c647
+/moarvex-shell-env/use-this-package/what-every-shell-call-receives:
+  en: 40583270657d168b
+  zh: 479a702fb51e91b9
+/moarvex-shell-env/use-this-package/adding-your-own-environment-facts:
+  en: 7d130ef39e7c834c
+  zh: a62c77afc5cdfa11
+/moarvex-shell-env/use-this-package/choosing-the-harness-home:
+  en: cf2a23c2a0ea3f22
+  zh: 01109a7f5742dc39
+/moarvex-shell-env/use-this-package/what-can-go-wrong:
+  en: 91fe54704c934d10
+  zh: 1343b0161b7701a5
+/moarvex-shell-env/understand-the-implementation:
+  en: f782557ca8da3138
+  zh: e8f0082b9692cacc
+/moarvex-shell-env/understand-the-implementation/design-philosophy:
+  en: a95bc0d30ee85017
+  zh: 318626369ff4b21c
+/moarvex-shell-env/understand-the-implementation/source-map:
+  en: da18240c8c1dc687
+  zh: a854ddaca8953832
+/moarvex-shell-env/understand-the-implementation/collection:
+  en: c7bd2960b01b4bb4
+  zh: 5253290f22c79811
+/moarvex-shell-env/further-exploration:
+  en: 010875287cca08ba
+  zh: 3651ed032333dbd3
+/moarvex-shell-env/model-experience:
+  en: 2eb7f1fcc0bbe656
+  zh: d89e8e3a7aae54cf
+/moarvex-shell-env/model-experience/kv-cache-effect:
+  en: e95e649f0410fa75
+  zh: b3d64877420b4c0d
+/moarvex-shell-env/known-limitations-and-deferred-work:
+  en: 6a48fa174bc4a83a
+  zh: dfeb2abb88a54106
+/moarvex-shell-env/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

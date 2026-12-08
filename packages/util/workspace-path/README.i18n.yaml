@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/util/workspace-path/README.md
+/:
+  en: e8d97ffa99a57ab7
+  zh: 2d7247c47412c30a
+/moa-util-workspace-path:
+  en: a9b6cfc1b6165732
+  zh: 7f9a8eeed0d131e1
+/moa-util-workspace-path/summary:
+  en: 2245d175d595784c
+  zh: 4bd05381badefe56
+/moa-util-workspace-path/table-of-contents:
+  en: e8236aa6cbcb7dca
+  zh: 500e57982344c0fa
+/moa-util-workspace-path/file-addresses:
+  en: a119d1f8620d0fbc
+  zh: 55a4f8c9bd85e1f9
+/moa-util-workspace-path/known-limitations-and-deferred-work:
+  en: 1e6d448f4f0030c4
+  zh: c050dd5e470fe47b
+/moa-util-workspace-path/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

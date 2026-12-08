@@ -1,0 +1,85 @@
+{
+  "name": "@moarvex/llm-pi-ai",
+  "description": "pi-ai-backed DeepSeek adapter for the Moarvex LLM seam (design-verification twin of moa-llm-deepseek)",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/llm/llm-pi-ai"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./provider": {
+      "types": "./lib/types/provider-row.d.ts",
+      "default": "./lib/provider-row.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./provider/locale/*.json": "./locale/provider/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "locale/provider/*.json",
+    "lib/index.js",
+    "lib/provider-row.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/attachment": "workspace:*",
+    "@moarvex/authorization": "workspace:*",
+    "@moarvex/credentials": "workspace:*",
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/launch-environment": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/timeout": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "@earendil-works/pi-ai": "^1.8.0"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/app-boot": "workspace:*",
+    "@moarvex/attachment": "workspace:*",
+    "@moarvex/authorization": "workspace:*",
+    "@moarvex/credentials": "workspace:*",
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/http-proxy": "workspace:*",
+    "@moarvex/launch-environment": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/llm-deepseek": "workspace:*",
+    "@moarvex/llm-deepseek-api-key": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/settings": "workspace:*",
+    "@moarvex/timeout": "workspace:*",
+    "@moarvex/tool-testkit": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/deepseek-auth": "workspace:*",
+    "@moarvex/llm-retry": "workspace:*"
+  },
+  "peerDependenciesMeta": {
+    "@moarvex/cordis-plugin-loader": {
+      "optional": true
+    }
+  }
+}

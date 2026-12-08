@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for 2026-09-14-image-offload.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/persistence-changes/2026-09-14-image-offload.md
+/:
+  en: 3d5a424ae7d7e46b
+  zh: c22a8e4a62d8cc1a
+/2026-09-14-image-offload:
+  en: 9da4087a73a5f6c3
+  zh: 901f9fc258a0bc4e
+/2026-09-14-image-offload/summary:
+  en: 798e2d62e41e244c
+  zh: 49cbb41d2f8e0760
+/2026-09-14-image-offload/table-of-contents:
+  en: 6cf314a069ceb451
+  zh: 9adff678e9ecab3b
+/2026-09-14-image-offload/declaration:
+  en: 6907136f28e48c90
+  zh: 02f8298485f3d8e7
+/2026-09-14-image-offload/compatibility:
+  en: 746db8940f232b0a
+  zh: 1cf1e720bdb4bbb9
+/2026-09-14-image-offload/verification:
+  en: e5bb32564a5d8f0e
+  zh: b05ca456cab1ef62
+/2026-09-14-image-offload/dev-note:
+  en: b75c8458928b72b9
+  zh: 003ba4e17b4b5269

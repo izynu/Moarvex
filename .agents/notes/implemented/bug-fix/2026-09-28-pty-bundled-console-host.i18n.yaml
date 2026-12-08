@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-09-28-pty-bundled-console-host.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/bug-fix/2026-09-28-pty-bundled-console-host.md
+/agent-note-windows-persistent-ptys-use-the-console-host-node-pty-ships:
+  en: 75ac1dc22dbe8e4e
+  zh: 97a56db8484086ab
+/agent-note-windows-persistent-ptys-use-the-console-host-node-pty-ships/problem:
+  en: 9b53b296118853c7
+  zh: 9d8673c49debc980
+/agent-note-windows-persistent-ptys-use-the-console-host-node-pty-ships/decision:
+  en: 54176d7881434b92
+  zh: b0310c6142d4233c
+/agent-note-windows-persistent-ptys-use-the-console-host-node-pty-ships/alternatives-considered:
+  en: 324d14539fcfa3e8
+  zh: ccab21de1f605aff
+/agent-note-windows-persistent-ptys-use-the-console-host-node-pty-ships/consequences:
+  en: 5af486852c78125e
+  zh: 68215646a34b4412
+/agent-note-windows-persistent-ptys-use-the-console-host-node-pty-ships/testing:
+  en: eebdb2d7c7e61d9e
+  zh: da8dd1df06180dee

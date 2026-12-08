@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for 2026-10-15-deepseek-search-fetch-api.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-10-15-deepseek-search-fetch-api.md
+/agent-note-direct-deepseek-search-and-fetch-apis:
+  en: 937a306ba481ce07
+  zh: 587b122c541f662c
+/agent-note-direct-deepseek-search-and-fetch-apis/problem:
+  en: d1aad580a4db9872
+  zh: 1eb3bac59353291d
+/agent-note-direct-deepseek-search-and-fetch-apis/decision:
+  en: c40cbefb9c69773b
+  zh: e06bbca88c83456e
+/agent-note-direct-deepseek-search-and-fetch-apis/decision/protocol-selection-and-deployment:
+  en: 157ff03617fe48d8
+  zh: b15893cc1c75aaae
+/agent-note-direct-deepseek-search-and-fetch-apis/decision/search-results-and-model-input:
+  en: 832173e49a70a2e7
+  zh: 68363abb37e432fd
+/agent-note-direct-deepseek-search-and-fetch-apis/decision/fetch-metadata-and-ownership:
+  en: 7566e400f9ab3a51
+  zh: 118b2e84d0030480
+/agent-note-direct-deepseek-search-and-fetch-apis/decision/default-migration:
+  en: 91e059073710c414
+  zh: 0d2139b02e3da580
+/agent-note-direct-deepseek-search-and-fetch-apis/decision/legacy-messages-search:
+  en: 089d62c9ac933cd0
+  zh: f9c6a146b7428af0
+/agent-note-direct-deepseek-search-and-fetch-apis/alternatives-considered:
+  en: 95b48aae3cb4107b
+  zh: 12c57556d36a4e0a
+/agent-note-direct-deepseek-search-and-fetch-apis/consequences:
+  en: 7ec21c5b1124e5f8
+  zh: af769dbdb4face9f
+/agent-note-direct-deepseek-search-and-fetch-apis/verification-and-remaining-api-adoption:
+  en: 595a35ce727a7c82
+  zh: 10b2197663198015

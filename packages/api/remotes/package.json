@@ -1,0 +1,114 @@
+{
+  "name": "@moarvex/api-remotes",
+  "description": "Remote BFF assembly for application-selected Host capabilities",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/api/remotes"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts",
+      "default": "./lib/types/types.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "moa": {
+    "client": {
+      "inject": [
+        "@moarvex/api-gateway"
+      ],
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "dependencies": {
+    "@moarvex/deque": "workspace:*",
+    "@moarvex/util-values": "workspace:*"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/scope": "workspace:*"
+  },
+  "devDependencies": {
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/agent-preset-registry": "workspace:*",
+    "@moarvex/api-gateway": "workspace:*",
+    "@moarvex/api-job-controller": "workspace:*",
+    "@moarvex/api-session-controller": "workspace:*",
+    "@moarvex/api-settings-controller": "workspace:*",
+    "@moarvex/api-workspace-controller": "workspace:*",
+    "@moarvex/api-workspace-files": "workspace:*",
+    "@moarvex/client-connection": "workspace:*",
+    "@moarvex/client-file-upload": "workspace:*",
+    "@moarvex/commands": "workspace:*",
+    "@moarvex/cordis-host-runner": "workspace:*",
+    "@moarvex/credentials": "workspace:*",
+    "@moarvex/file-reference": "workspace:*",
+    "@moarvex/goal": "workspace:*",
+    "@moarvex/host-plugin-inventory": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/message-feedback": "workspace:*",
+    "@moarvex/permission-presets": "workspace:*",
+    "@moarvex/schedule": "workspace:*",
+    "@moarvex/scope": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-reference": "workspace:*",
+    "@moarvex/settings": "workspace:*",
+    "@moarvex/subagent": "workspace:*",
+    "@moarvex/typert-protocol": "workspace:*",
+    "@moarvex/user-approval": "workspace:*",
+    "@moarvex/user-questions": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "zod": "4.6.6",
+    "@moarvex/command-feedback": "workspace:*",
+    "@moarvex/api-terminal-controller": "workspace:*",
+    "@moarvex/plugin-manager": "workspace:*",
+    "@moarvex/mcp-manager": "workspace:*",
+    "@moarvex/plugin-market": "workspace:*",
+    "@moarvex/client-ui-connector-account": "workspace:*",
+    "@moarvex/client-ui-plugin-manager": "workspace:*",
+    "@moarvex/office-kit": "workspace:*",
+    "@moarvex/deepseek-account": "workspace:*",
+    "@moarvex/client-product-analytics": "workspace:*",
+    "@moarvex/client-ui-session-status": "workspace:*",
+    "@moarvex/agent-team": "workspace:*",
+    "@moarvex/client-ui-trajectory": "workspace:*",
+    "@moarvex/web": "workspace:*",
+    "@moarvex/action-cards": "workspace:*",
+    "@moarvex/plugin-recommendations": "workspace:*"
+  }
+}

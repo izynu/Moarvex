@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for 2026-09-20-desktop-browser-webview.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-09-20-desktop-browser-webview.md
+/agent-note-retained-desktop-browser-webviews:
+  en: fb3fef3b38a7e5d2
+  zh: 410c566b9d9e7472
+/agent-note-retained-desktop-browser-webviews/problem:
+  en: c6abffbd4077e427
+  zh: a7a0a2c2a99cc70b
+/agent-note-retained-desktop-browser-webviews/decision:
+  en: 8d52b9f29d3c1913
+  zh: 7670f2b042ad1b78
+/agent-note-retained-desktop-browser-webviews/decision/storage-ownership:
+  en: 5da2ecf91673c041
+  zh: 83c27da625081b5a
+/agent-note-retained-desktop-browser-webviews/decision/initial-guest-policy:
+  en: 89738d6907462b8f
+  zh: 086d6ac18dbc6063
+/agent-note-retained-desktop-browser-webviews/alternatives-considered:
+  en: 884daa089df32dcc
+  zh: 7e16d740897555c9
+/agent-note-retained-desktop-browser-webviews/consequences:
+  en: 01d4a2e6f638d5e9
+  zh: 9804b00edea2b03c

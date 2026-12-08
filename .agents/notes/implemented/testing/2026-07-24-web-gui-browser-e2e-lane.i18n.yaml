@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for 2026-07-24-web-gui-browser-e2e-lane.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/testing/2026-07-24-web-gui-browser-e2e-lane.md
+/agent-note-keyless-browser-e2e-lane-for-the-web-gui:
+  en: 4588683c20d2043e
+  zh: 5218ed07a3644de8
+/agent-note-keyless-browser-e2e-lane-for-the-web-gui/problem:
+  en: 53401213c5a88273
+  zh: 79c5cb85b6ed863e
+/agent-note-keyless-browser-e2e-lane-for-the-web-gui/decision:
+  en: 49069269b414ec3d
+  zh: 05b2c90ef02aad1e
+/agent-note-keyless-browser-e2e-lane-for-the-web-gui/decision/scaffold-apps-web-tests-scaffold-ts:
+  en: 053c53e275227a94
+  zh: a968745177af49c5
+/agent-note-keyless-browser-e2e-lane-for-the-web-gui/decision/determinism-rules:
+  en: b0d8ffca29650a65
+  zh: 48dfa39e15e2b261
+/agent-note-keyless-browser-e2e-lane-for-the-web-gui/decision/expected-outputs:
+  en: ca1ae9ccbeab8c01
+  zh: 662cd5d98ee20ccc
+/agent-note-keyless-browser-e2e-lane-for-the-web-gui/decision/modes-and-fixtures:
+  en: e05319e181c69e01
+  zh: 023c9b9c66f109b8
+/agent-note-keyless-browser-e2e-lane-for-the-web-gui/decision/coverage-contract:
+  en: c529437d4fbaeeb3
+  zh: fe13551e56cba7df
+/agent-note-keyless-browser-e2e-lane-for-the-web-gui/decision/ci-stance:
+  en: 2df1d5bc1deea8da
+  zh: c07b9a9a97ddb4b7
+/agent-note-keyless-browser-e2e-lane-for-the-web-gui/prior-art:
+  en: 84370873f9b838db
+  zh: 4f3be7d22931e90c
+/agent-note-keyless-browser-e2e-lane-for-the-web-gui/alternatives-considered:
+  en: eaa77ac199434c90
+  zh: b37ce8247eabe3dc
+/agent-note-keyless-browser-e2e-lane-for-the-web-gui/testing:
+  en: c514d94ee8425c8f
+  zh: 82ed178aa0c18aa7
+/agent-note-keyless-browser-e2e-lane-for-the-web-gui/deferred:
+  en: aef84d3933bb72a1
+  zh: 1cc5e2f1c9bcccf9
+/agent-note-keyless-browser-e2e-lane-for-the-web-gui/consequences:
+  en: 879fb7e711d28e7d
+  zh: 89fef28779408dcb

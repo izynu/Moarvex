@@ -1,0 +1,140 @@
+{
+  "name": "@moarvex/subagent",
+  "description": "Abstract subagent seam (ctx.subagents): named-provider registry for delegating to child agents",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/subagent/subagent"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client.d.ts",
+      "default": "./lib/types/client.js"
+    },
+    "./typert": {
+      "types": "./lib/typert.host.d.ts",
+      "default": "./lib/typert.host.js"
+    },
+    "./remote": {
+      "types": "./lib/typert.remote-client.d.ts",
+      "default": "./lib/typert.remote-client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "lib/typert.host.js",
+    "lib/typert.host.d.ts",
+    "lib/typert.remote-client.js",
+    "lib/typert.remote-client.d.ts",
+    "lib/typert.remote-client.d.ts.map",
+    "src"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/chunked-list": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/agent-preset-registry": "workspace:*",
+    "@moarvex/attachment": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/sandbox": "workspace:*",
+    "@moarvex/sandbox-policy": "workspace:*",
+    "@moarvex/scope": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-persistence": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/session-query": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/typert-protocol": "workspace:*",
+    "@moarvex/user-approval": "workspace:*",
+    "@moarvex/util-time": "workspace:*",
+    "@moarvex/permission-presets": "workspace:*",
+    "@moarvex/workspace": "workspace:*",
+    "@moarvex/working-directory": "workspace:*"
+  },
+  "peerDependenciesMeta": {
+    "@moarvex/agent-preset-registry": {
+      "optional": true
+    },
+    "@moarvex/permission-presets": {
+      "optional": true
+    },
+    "@moarvex/sandbox": {
+      "optional": true
+    },
+    "@moarvex/sandbox-policy": {
+      "optional": true
+    },
+    "@moarvex/session-persistence": {
+      "optional": true
+    },
+    "@moarvex/session-query": {
+      "optional": true
+    },
+    "@moarvex/workspace": {
+      "optional": true
+    },
+    "@moarvex/user-approval": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/agent-preset-registry": "workspace:*",
+    "@moarvex/attachment": "workspace:*",
+    "@moarvex/error": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/sandbox": "workspace:*",
+    "@moarvex/sandbox-policy": "workspace:*",
+    "@moarvex/scope": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-persistence": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/session-query": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/tool-testkit": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/typert-protocol": "workspace:*",
+    "@moarvex/user-approval": "workspace:*",
+    "@moarvex/util-time": "workspace:*",
+    "@moarvex/permission-presets": "workspace:*",
+    "@moarvex/workspace": "workspace:*",
+    "@moarvex/cordis-plugin-include": "workspace:~",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/agent-loop": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/fs-sandbox": "workspace:*",
+    "@moarvex/tool-fs": "workspace:*",
+    "@moarvex/session-persistence-jsonl": "workspace:*",
+    "@moarvex/working-directory": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  }
+}

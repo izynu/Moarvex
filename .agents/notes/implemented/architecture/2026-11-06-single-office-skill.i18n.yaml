@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-11-06-single-office-skill.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-06-single-office-skill.md
+/agent-note-one-office-skill-with-concise-inline-guidance:
+  en: deca18c5afb96a0c
+  zh: d42a19cdb062c2da
+/agent-note-one-office-skill-with-concise-inline-guidance/problem:
+  en: 0088bca01a6f55db
+  zh: 4447b06915418d3a
+/agent-note-one-office-skill-with-concise-inline-guidance/decision:
+  en: 9cedcda8505b1364
+  zh: 7a0d61eba74eb719
+/agent-note-one-office-skill-with-concise-inline-guidance/alternatives-considered:
+  en: 9230a1d8d322cbc9
+  zh: 4797f419635c23b4
+/agent-note-one-office-skill-with-concise-inline-guidance/consequences:
+  en: 14af4e45719b76fe
+  zh: 42eb32d4928234fd
+/agent-note-one-office-skill-with-concise-inline-guidance/testing:
+  en: 9d487a3226c29525
+  zh: d68ff77b7afe0ac4

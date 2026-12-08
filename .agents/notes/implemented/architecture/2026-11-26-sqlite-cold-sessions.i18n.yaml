@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-26-sqlite-cold-sessions.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-26-sqlite-cold-sessions.md
+/agent-note-cold-sqlite-session-payloads:
+  en: 48906058c79c9eb6
+  zh: 29663e4425e9f718
+/agent-note-cold-sqlite-session-payloads/problem:
+  en: 615e30865132d4cd
+  zh: 35f07a51a8ee929f
+/agent-note-cold-sqlite-session-payloads/decision:
+  en: 0470e48a9d74a9c7
+  zh: a6a2c0733b364e7e
+/agent-note-cold-sqlite-session-payloads/alternatives-considered:
+  en: 53ed3ccfce979741
+  zh: 7f3e3841840ae747
+/agent-note-cold-sqlite-session-payloads/consequences:
+  en: fb37f063eb127a02
+  zh: c317f38b6279085f

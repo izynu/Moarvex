@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for cli-help.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cli-help.md
+/:
+  en: d11ca88bdc409249
+  zh: d11ca88bdc409249
+/moa-cli-help:
+  en: fa09292e851e6c99
+  zh: 99853dacb54d9fbe
+/moa-cli-help/contents:
+  en: a9350b25e297e801
+  zh: 6439d0ce6956c4cd
+/moa-cli-help/moa:
+  en: 0a28b8b8b73cf223
+  zh: 5e7e6e9ca3e011d2
+/moa-cli-help/moa-plugin:
+  en: 402f93e5011d61e3
+  zh: 7dac9b5e2550a6eb
+/moa-cli-help/moa-acp:
+  en: 43f06afb7c1d8140
+  zh: f13a05cbe5ee06d8
+/moa-cli-help/moa-headless:
+  en: d75682249d2ad3cb
+  zh: 1cb2426e2dc977c6
+/moa-cli-help/moa-sdk:
+  en: f8d4602f53aa7f94
+  zh: 34a6d7ee3f2872e7
+/moa-cli-help/moa-sdk-minimal:
+  en: a09a80b5fa66355b
+  zh: 8c2fe9dda5e8cd2d
+/moa-cli-help/moa-web:
+  en: 586bcf674cd83ecf
+  zh: dae55b8c611d4453

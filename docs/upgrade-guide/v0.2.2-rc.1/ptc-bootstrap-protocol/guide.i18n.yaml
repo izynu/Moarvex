@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.2-rc.1/ptc-bootstrap-protocol/guide.md
+/:
+  en: cee454924a9ab1f8
+  zh: 2d7cbdcc398fa914
+/node-ptc-bootstrap-protocol-version-3-and-the-scoped-repl-format:
+  en: 51445c4e6726e3c6
+  zh: b93a16abe66905ed
+/node-ptc-bootstrap-protocol-version-3-and-the-scoped-repl-format/change:
+  en: a5735e34f9392af1
+  zh: 79a4f4e9b2ad02fd
+/node-ptc-bootstrap-protocol-version-3-and-the-scoped-repl-format/migration:
+  en: a4b7b93f9c46b88c
+  zh: 6513057245bf917f

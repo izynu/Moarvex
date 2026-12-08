@@ -1,0 +1,73 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/connector/tencent-docs/README.md
+/:
+  en: f2aa025c1a83f5d1
+  zh: cd338274e8c0369d
+/moarvex-tencent-docs:
+  en: 2936885b0ba19c80
+  zh: 9254828a7ad30318
+/moarvex-tencent-docs/summary:
+  en: 0eb0a480fe053397
+  zh: 900d44c3274fad4b
+/moarvex-tencent-docs/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-tencent-docs/use-this-package:
+  en: bbff250eba0f1b89
+  zh: 0a618f05cc88ee2b
+/moarvex-tencent-docs/use-this-package/install-into-a-profile:
+  en: 120a3faaaeffa6d2
+  zh: 21bc0118ea22178a
+/moarvex-tencent-docs/use-this-package/authorize-and-sign-out:
+  en: c6cdb11a388a5a91
+  zh: ab205030d4230837
+/moarvex-tencent-docs/use-this-package/turn-off-and-uninstall:
+  en: 7886fa0bf54f6d40
+  zh: eb798e2715b5f96e
+/moarvex-tencent-docs/use-this-package/configure:
+  en: fdf2397044e18aac
+  zh: 76f689e2b5557bf6
+/moarvex-tencent-docs/understand-the-implementation:
+  en: a4e00b5f7ee77c00
+  zh: 907e5852cc41d6f8
+/moarvex-tencent-docs/further-exploration:
+  en: f4b8722fdd03a1da
+  zh: 9bfa31c9aedbccc5
+/moarvex-tencent-docs/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-tencent-docs/model-experience/naming-and-connection-guidance:
+  en: 01b6ec6d681e457b
+  zh: 7fe0d1c9d1037bd4
+/moarvex-tencent-docs/model-experience/naming-and-connection-guidance/what-the-model-sees:
+  en: 88651686be8bfac8
+  zh: 565d22517eb75caa
+/moarvex-tencent-docs/model-experience/naming-and-connection-guidance/what-the-model-sees/guidance-text:
+  en: 8f57292f6821da96
+  zh: b2d3bc7e5c9cbc05
+/moarvex-tencent-docs/model-experience/naming-and-connection-guidance/token-effect:
+  en: 84d7d1b6d163d9c7
+  zh: 67702d3c0af1e71b
+/moarvex-tencent-docs/model-experience/naming-and-connection-guidance/kv-cache-effect:
+  en: 9c7a599f4647412c
+  zh: 673c0dff65e62cd8
+/moarvex-tencent-docs/model-experience/tencent-docs-server-tools-and-instructions:
+  en: 9b36d4220cb15c69
+  zh: c4a42cf41e188a96
+/moarvex-tencent-docs/model-experience/tencent-docs-server-tools-and-instructions/what-the-model-sees:
+  en: a67a82522018c5be
+  zh: d70dd44090b758d5
+/moarvex-tencent-docs/model-experience/tencent-docs-server-tools-and-instructions/token-effect:
+  en: 230bf0bc9d977eaf
+  zh: ce0cbef587336d56
+/moarvex-tencent-docs/model-experience/tencent-docs-server-tools-and-instructions/kv-cache-effect:
+  en: 1fc29c99a74a5078
+  zh: d3336125d3f862b8
+/moarvex-tencent-docs/known-limitations-and-deferred-work:
+  en: 2897f7c0fdaa2294
+  zh: fe1a69d076afcf85
+/moarvex-tencent-docs/known-limitations-and-deferred-work/dev-note:
+  en: 4fa2f13da1b0f858
+  zh: c66d6c8e3bd8bc34

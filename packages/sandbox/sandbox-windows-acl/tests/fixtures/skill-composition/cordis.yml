@@ -1,0 +1,4 @@
+- id: sandbox
+  name: '@moarvex/sandbox-local'
+- id: skills
+  name: '@moarvex/skill'

@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for session-telemetry.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/session-telemetry.md
+/sessiontelemetrybackend:
+  en: ed9b321876bdb4b1
+  zh: 35937f83b2c30e1e
+/sessiontelemetrybackend/the-logical-record:
+  en: 5b1c004c2d761f37
+  zh: 4227787c6fd2e2ec
+/sessiontelemetrybackend/the-sharing-disclosure:
+  en: d0ecc089994b3c57
+  zh: 00aae6dd4bcfacdd
+/sessiontelemetrybackend/capture-policy:
+  en: 4163758075522e53
+  zh: f3d6b83e37628b93
+/sessiontelemetrybackend/the-backend-contract:
+  en: 6d4467aeab2822be
+  zh: 6a874e8014c34683
+/sessiontelemetrybackend/the-redact-waterfall-session-telemetry-record:
+  en: bb5003407780d377
+  zh: b06bcf956f0c4ba5

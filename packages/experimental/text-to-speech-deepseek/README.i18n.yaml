@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/text-to-speech-deepseek/README.md
+/:
+  en: 82f5902564b86aee
+  zh: 49c0385cd3a2bdcc
+/moarvex-text-to-speech-deepseek:
+  en: 02a4af3ff8c9836f
+  zh: c0163b536cde0fa5
+/moarvex-text-to-speech-deepseek/summary:
+  en: 36a5d14973cc418a
+  zh: 168688c484698df7
+/moarvex-text-to-speech-deepseek/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 364c80ee00a374ff
+/moarvex-text-to-speech-deepseek/use-this-package:
+  en: 292cb54c71a71e28
+  zh: f90cc03f2808c6ad
+/moarvex-text-to-speech-deepseek/understand-the-implementation:
+  en: 144657d0dc7ecf0f
+  zh: 6e2b1792087658ac
+/moarvex-text-to-speech-deepseek/further-exploration:
+  en: d6870d430d54de5d
+  zh: 8b1ed0c679f036ed
+/moarvex-text-to-speech-deepseek/model-experience:
+  en: 885bbc89a0176fc7
+  zh: 144376a706bffdfc
+/moarvex-text-to-speech-deepseek/model-experience/kv-cache-effect:
+  en: 66be37e1b3abcae7
+  zh: a4b8524ebbb39ca9
+/moarvex-text-to-speech-deepseek/known-limitations-and-deferred-work:
+  en: da115f1ba6f41605
+  zh: 1276986e76cf6d83
+/moarvex-text-to-speech-deepseek/known-limitations-and-deferred-work/dev-note:
+  en: 8d00b559b704b674
+  zh: f1c0a3ed5ae4a780

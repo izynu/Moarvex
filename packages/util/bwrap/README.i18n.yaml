@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/util/bwrap/README.md
+/:
+  en: 4fd4d5b600eb030d
+  zh: 30badedcc32f097b
+/moarvex-util-bwrap:
+  en: 8a444296fb393aee
+  zh: 05956aa581d84403
+/moarvex-util-bwrap/summary:
+  en: cb333f3b0e4571ac
+  zh: 2adce4ecd62d63af
+/moarvex-util-bwrap/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-util-bwrap/use-this-package:
+  en: 160e4c99a950c2d9
+  zh: a179224e02343e39
+/moarvex-util-bwrap/use-this-package/when-to-use-it:
+  en: df64c05083454743
+  zh: bf0f78bb2cc26c8c
+/moarvex-util-bwrap/use-this-package/entry-point:
+  en: fa1a11036528c5d8
+  zh: d560944127bba6bd
+/moarvex-util-bwrap/use-this-package/failures:
+  en: f784cbfe172d7fa4
+  zh: 140386a3dad2380d
+/moarvex-util-bwrap/understand-the-implementation:
+  en: 446aee39841723d2
+  zh: da01f0b7a2506afe
+/moarvex-util-bwrap/understand-the-implementation/profile-arguments:
+  en: f87d41643e8be6dd
+  zh: 9ce3a67791f24da5
+/moarvex-util-bwrap/understand-the-implementation/diagnostics:
+  en: 227405344cd5b693
+  zh: f4a3cb64ecf83388
+/moarvex-util-bwrap/understand-the-implementation/source-map:
+  en: fd174d7e3289cced
+  zh: 3a0d7e47ee61e25a
+/moarvex-util-bwrap/further-exploration:
+  en: 4cfce84245820722
+  zh: 30b4ca28da710829
+/moarvex-util-bwrap/model-experience:
+  en: d2f5e164dac4832d
+  zh: 44f37bb785f21610
+/moarvex-util-bwrap/model-experience/kv-cache-effect:
+  en: e290ccc9b3c92c08
+  zh: 9aa1a0ebe51d9773
+/moarvex-util-bwrap/known-limitations-and-deferred-work:
+  en: e95e8085a72dd7a6
+  zh: 5c8e89cd1dbb5490
+/moarvex-util-bwrap/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

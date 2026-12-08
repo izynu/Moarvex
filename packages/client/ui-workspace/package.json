@@ -1,0 +1,106 @@
+{
+  "name": "@moarvex/client-ui-workspace",
+  "description": "Workspace picker plugin: one WorkspacePicker registered into the sidebar and empty-state workspace slots",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/client/ui-workspace"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "moa": {
+    "client": {
+      "inject": [
+        "@moarvex/api-remote-access",
+        "@moarvex/api-remotes",
+        "@moarvex/api-session-controller",
+        "@moarvex/api-workspace-controller",
+        "@moarvex/client-connection",
+        "@moarvex/client-locale",
+        "@moarvex/client-shortcuts",
+        "@moarvex/client-ui-conversation",
+        "@moarvex/client-ui-layout",
+        "@moarvex/client-ui-renderer",
+        "@moarvex/client-ui-session",
+        "@moarvex/client-ui-session-status",
+        "@moarvex/client-ui-sidebar",
+        "@moarvex/client-ui-context-menu"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "dependencies": {
+    "@moarvex/schemastery": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/agent-preset-registry": "workspace:*",
+    "@moarvex/api-remote-access": "workspace:*",
+    "@moarvex/api-remotes": "workspace:*",
+    "@moarvex/api-session-controller": "workspace:*",
+    "@moarvex/api-workspace-controller": "workspace:*",
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/client-config": "workspace:*",
+    "@moarvex/client-connection": "workspace:*",
+    "@moarvex/client-locale": "workspace:*",
+    "@moarvex/client-product-analytics": "workspace:*",
+    "@moarvex/client-shortcuts": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-test-runtime": "workspace:*",
+    "@moarvex/client-ui-context-menu": "workspace:*",
+    "@moarvex/client-ui-conversation": "workspace:*",
+    "@moarvex/client-ui-layout": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "@moarvex/client-ui-renderer": "workspace:*",
+    "@moarvex/client-ui-session": "workspace:*",
+    "@moarvex/client-ui-session-status": "workspace:*",
+    "@moarvex/client-ui-sidebar": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@moarvex/jobs": "workspace:*",
+    "@moarvex/schedule": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/subagent": "workspace:*",
+    "@moarvex/typert-protocol": "workspace:*",
+    "@moarvex/util-text-search": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/util-workspace-path": "workspace:*",
+    "clsx": "^2.0.0",
+    "react": "^19.3.1"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ]
+}

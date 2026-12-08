@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for 2026-07-26-ci-failover-runbook.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/process/2026-07-26-ci-failover-runbook.md
+/agent-note-ci-failover-runbook-hosted-pools-in-house-pool:
+  en: e678fd16f29a6f1e
+  zh: 6938a65ed79a8785
+/agent-note-ci-failover-runbook-hosted-pools-in-house-pool/problem:
+  en: 3b99c717ceb49320
+  zh: 534f6fd67230831a
+/agent-note-ci-failover-runbook-hosted-pools-in-house-pool/decision:
+  en: df8425602450929c
+  zh: 97632767ee22ca89
+/agent-note-ci-failover-runbook-hosted-pools-in-house-pool/decision/release-rehearsals-share-the-linux-switch:
+  en: 247e4bfedba53a80
+  zh: 11a99cac9e709c14
+/agent-note-ci-failover-runbook-hosted-pools-in-house-pool/decision/what-the-in-house-pool-is:
+  en: 00d8934ed30e838c
+  zh: bdb5584fbaf27c7d
+/agent-note-ci-failover-runbook-hosted-pools-in-house-pool/decision/what-the-in-house-pool-is/windows-pool:
+  en: 2249d9dae1538522
+  zh: 3570405ac5d522a8
+/agent-note-ci-failover-runbook-hosted-pools-in-house-pool/decision/switch-any-repository-writer-1-minute-no-merge:
+  en: af89cb6cd9bb49dc
+  zh: 855a978d50f01689
+/agent-note-ci-failover-runbook-hosted-pools-in-house-pool/capacity-during-failover:
+  en: acd7524d5ead1686
+  zh: e7cfc563a67aadce
+/agent-note-ci-failover-runbook-hosted-pools-in-house-pool/capacity-during-failover/switch-back:
+  en: 2f4a14e76674ddbe
+  zh: 9560241f94f83572
+/agent-note-ci-failover-runbook-hosted-pools-in-house-pool/capacity-during-failover/trust-boundary:
+  en: c05bc0ceba304ff0
+  zh: 19ae9a2d70f25d33
+/agent-note-ci-failover-runbook-hosted-pools-in-house-pool/alternatives-considered:
+  en: e68b70d7caca52f1
+  zh: e6f0be792105a9e6
+/agent-note-ci-failover-runbook-hosted-pools-in-house-pool/consequences:
+  en: d6de79eb73b7a6a2
+  zh: 329d8ed8e3e02f7b

@@ -1,0 +1,71 @@
+{
+  "name": "@moarvex/tools",
+  "description": "Tool registry and execution pipeline for the Moarvex",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/core/tools"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./pipeline": {
+      "types": "./lib/types/pipeline.d.ts",
+      "default": "./lib/pipeline.js"
+    }
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/pipeline.js",
+    "lib/shared-*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/error": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/scope": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/user-approval": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/schemastery": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/error": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/scope": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/tool-registry-native": "workspace:*",
+    "@moarvex/tool-testkit": "workspace:*",
+    "@moarvex/user-approval": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  }
+}

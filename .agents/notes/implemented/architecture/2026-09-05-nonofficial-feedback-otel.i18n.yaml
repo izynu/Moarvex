@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-09-05-nonofficial-feedback-otel.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-05-nonofficial-feedback-otel.md
+/agent-note-explicit-feedback-only-upload-through-opentelemetry:
+  en: d9e71622cb547a7e
+  zh: 7a517f58733b0abd
+/agent-note-explicit-feedback-only-upload-through-opentelemetry/problem:
+  en: 7849f56f36e297e8
+  zh: b98da01a1fd5d974
+/agent-note-explicit-feedback-only-upload-through-opentelemetry/decision:
+  en: 14e0d7143702e816
+  zh: e15f90a4ce21e070
+/agent-note-explicit-feedback-only-upload-through-opentelemetry/alternatives-considered:
+  en: 886fee94274449da
+  zh: 5d0f5482fa121aab
+/agent-note-explicit-feedback-only-upload-through-opentelemetry/consequences:
+  en: be691c85629b609d
+  zh: 7b0226591372c80d

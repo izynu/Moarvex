@@ -1,0 +1,3 @@
+- insert:
+    - id: client-ui-connectors
+      name: '@moarvex/client-ui-connectors'

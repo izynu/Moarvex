@@ -1,0 +1,85 @@
+{
+  "name": "@moarvex/spill-policy",
+  "description": "Token-budgeted tool-result retention with recoverable text and image paths",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/spill/spill-policy"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./notice": {
+      "types": "./lib/types/notice.d.ts",
+      "default": "./lib/types/notice.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/output-retention": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/spill": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/attachment": "workspace:*",
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/token-meter": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/schemastery": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/ptc-runtime-node": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/output-retention": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/spill": "workspace:*",
+    "@moarvex/tool-testkit": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/fs-local": "workspace:*",
+    "@moarvex/subprocess-local": "workspace:*",
+    "@moarvex/sandbox-local": "workspace:*",
+    "@moarvex/sandbox-policy": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/attachment": "workspace:*",
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/token-meter": "workspace:*",
+    "@moarvex/mcp-client": "workspace:*",
+    "@moarvex/spill-local": "workspace:*",
+    "@moarvex/llm-deepseek": "workspace:*",
+    "@moarvex/ptc-runtime": "workspace:*",
+    "@moarvex/attachment-local": "workspace:*",
+    "@moarvex/tool-registry-native": "workspace:*",
+    "@moarvex/tool-registry-ptc": "workspace:*",
+    "@moarvex/tool-fs": "workspace:*",
+    "sharp": "0.35.5",
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  }
+}

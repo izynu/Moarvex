@@ -1,0 +1,76 @@
+{
+  "name": "@moarvex/sdk-app",
+  "description": "The moa SDK profile bundle: stdio JSON-RPC serving and process lifecycle over moa-base",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/bundle/sdk-app"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./src/*": "./src/*",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "cordis.patch.yml",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "moa": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@moarvex/action-cards": "workspace:*",
+    "@moarvex/agent-preset": "workspace:*",
+    "@moarvex/cmdline": "workspace:*",
+    "@moarvex/creation-recommendations": "workspace:*",
+    "@moarvex/office-kit": "workspace:*",
+    "@moarvex/plugin-recommendations": "workspace:*",
+    "@moarvex/sdk-jsonrpc-server": "workspace:*",
+    "@moarvex/tool-document": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "commander": "^15.0.0",
+    "@moarvex/skill-office": "workspace:*",
+    "@moarvex/tool-workspace-dependencies": "workspace:*",
+    "@moarvex/client-connection": "workspace:*",
+    "@moarvex/client-file-upload": "workspace:*",
+    "@moarvex/workspace": "workspace:*",
+    "@moarvex/schedule": "workspace:*",
+    "@moarvex/time-context": "workspace:*",
+    "@moarvex/tool-schedule": "workspace:*",
+    "@moarvex/tool-ask-user": "workspace:*",
+    "@moarvex/tool-present": "workspace:*",
+    "@moarvex/file-reference": "workspace:*",
+    "@moarvex/file-reference-local": "workspace:*",
+    "@moarvex/deliverable-file-references": "workspace:*",
+    "@moarvex/cordis-host-runner": "workspace:*",
+    "@moarvex/tool-cordis": "workspace:*",
+    "@moarvex/mcp-manager": "workspace:*"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/cordis-plugin-include": "workspace:~",
+    "@moarvex/cordis": "workspace:~"
+  }
+}

@@ -1,0 +1,76 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-workspace/README.md
+/:
+  en: 667d7fbb21527a94
+  zh: d51c8f76fe8cda0d
+/moarvex-client-ui-workspace:
+  en: b745d5d19c03bae0
+  zh: 39a998d1c2fbadcf
+/moarvex-client-ui-workspace/summary:
+  en: 4da23e0757d7d72f
+  zh: c33c49723a16c411
+/moarvex-client-ui-workspace/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-client-ui-workspace/use-this-package:
+  en: 908d9c4656e6901a
+  zh: 614887086b15a0c3
+/moarvex-client-ui-workspace/use-this-package/reordering-and-view-options:
+  en: 90566a0c93874a50
+  zh: a07b3dacb318642d
+/moarvex-client-ui-workspace/use-this-package/workspace-hierarchy:
+  en: cd8635fa6516441d
+  zh: c06e251fe3dd895b
+/moarvex-client-ui-workspace/use-this-package/search:
+  en: ae2583cc335b49f8
+  zh: 3ba433e6779bb9b8
+/moarvex-client-ui-workspace/use-this-package/managing-sessions:
+  en: 9f4a689eb871cf66
+  zh: 317917c8af54b5b9
+/moarvex-client-ui-workspace/use-this-package/pending-interactions:
+  en: 27089341ac2cbcc4
+  zh: 63d818a53a7c20e9
+/moarvex-client-ui-workspace/use-this-package/active-schedule-markers:
+  en: 758a233c1bc319ed
+  zh: 92974e2e64e4d4cf
+/moarvex-client-ui-workspace/understand-the-implementation:
+  en: 33103678b35ace56
+  zh: 5383d08f1a812944
+/moarvex-client-ui-workspace/understand-the-implementation/the-directory-flow-hole:
+  en: b4c44f1b6d96966d
+  zh: 96e9c8c003e2341a
+/moarvex-client-ui-workspace/understand-the-implementation/the-reusable-workspace-picker:
+  en: 029ec1761656801e
+  zh: 524dfd341be0e62e
+/moarvex-client-ui-workspace/understand-the-implementation/session-row-actions:
+  en: 4d739b7aa538134a
+  zh: 0607a801f72fc248
+/moarvex-client-ui-workspace/understand-the-implementation/session-row-actions/packaged-client-plugin:
+  en: 36934671b80b11ae
+  zh: 8e0aea6162e35e77
+/moarvex-client-ui-workspace/understand-the-implementation/session-row-actions/dynamic-client-package:
+  en: 24d0f9deb840eae9
+  zh: 24fed09b0e7bde38
+/moarvex-client-ui-workspace/understand-the-implementation/view-state:
+  en: 80ef17cfe0755dc4
+  zh: 120046081076f538
+/moarvex-client-ui-workspace/understand-the-implementation/hover-cards:
+  en: 8bcb7bd90d7c5773
+  zh: 17663be926a099d2
+/moarvex-client-ui-workspace/further-exploration:
+  en: f4eff1c4c8b9309f
+  zh: d598d57d3ca62152
+/moarvex-client-ui-workspace/model-experience:
+  en: 3120df665299c634
+  zh: 1d9f365d091d0d2a
+/moarvex-client-ui-workspace/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: de54f3467ef3b9be
+/moarvex-client-ui-workspace/known-limitations-and-deferred-work:
+  en: 8e27cfff83b9d9e9
+  zh: b455f137f8d88454
+/moarvex-client-ui-workspace/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

@@ -1,0 +1,110 @@
+{
+  "name": "@moarvex/client-remote-connection",
+  "description": "QR login, private login links, and owner-approved browser pairing",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/client/remote-connection"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts"
+    },
+    "./typert": {
+      "types": "./lib/typert.host.d.ts",
+      "default": "./lib/typert.host.js"
+    },
+    "./remote": {
+      "types": "./lib/typert.remote-client.d.ts",
+      "default": "./lib/typert.remote-client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "moa": {
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@moarvex/api-remotes",
+        "@moarvex/client-locale",
+        "@moarvex/client-ui-settings-general",
+        "@moarvex/api-remote-access",
+        "@moarvex/client-resources"
+      ]
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "lib/typert.host.js",
+    "lib/typert.host.d.ts",
+    "lib/typert.remote-client.js",
+    "lib/typert.remote-client.d.ts",
+    "lib/typert.remote-client.d.ts.map",
+    "src"
+  ],
+  "dependencies": {
+    "@moarvex/typert-protocol": "workspace:*",
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/credentials": "workspace:*",
+    "@moarvex/error": "workspace:*",
+    "@moarvex/host-webserver": "workspace:*"
+  },
+  "devDependencies": {
+    "@moarvex/client-connection": "workspace:*",
+    "@moarvex/host-webserver": "workspace:*",
+    "@moarvex/web-app": "workspace:*",
+    "@moarvex/api-remotes": "workspace:*",
+    "@moarvex/client-locale": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@moarvex/client-ui-renderer": "workspace:*",
+    "@moarvex/client-ui-layout": "workspace:*",
+    "@moarvex/client-test-runtime": "workspace:*",
+    "@moarvex/remote-mock": "workspace:*",
+    "@moarvex/credentials": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "react": "^19.3.1",
+    "qrcode.react": "^4.2.0",
+    "@moarvex/client-ui-settings": "workspace:*",
+    "@moarvex/api-gateway": "workspace:*",
+    "@moarvex/typert-registry": "workspace:*",
+    "@moarvex/client-ui-settings-general": "workspace:*",
+    "@moarvex/host-authentication-token": "workspace:*",
+    "@moarvex/host-frontend-static": "workspace:*",
+    "@moarvex/api-remote-access": "workspace:*",
+    "@moarvex/client-resources": "workspace:*",
+    "@moarvex/error": "workspace:*"
+  }
+}

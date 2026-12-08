@@ -1,0 +1,70 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/ptc-runtime/ptc-runtime/README.md
+/:
+  en: 8904d5f5d5251a83
+  zh: 69b48f289b0416f0
+/moarvex-ptc-runtime:
+  en: 3089eaf280fa2eae
+  zh: 0b373b6c2652682c
+/moarvex-ptc-runtime/summary:
+  en: b9d1ab17fef8668d
+  zh: 488d5a673d66f3ec
+/moarvex-ptc-runtime/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-ptc-runtime/use-this-package:
+  en: 9164f71ec9ed5400
+  zh: acdfb17c7fde2f80
+/moarvex-ptc-runtime/use-this-package/run-a-program:
+  en: c403fcf6169aac34
+  zh: e468dc98d5c14aff
+/moarvex-ptc-runtime/use-this-package/choose-a-backend:
+  en: 29aabae901138da6
+  zh: 2b5d46ca2847ad29
+/moarvex-ptc-runtime/use-this-package/name-your-bindings:
+  en: b770e26d4e3906d3
+  zh: 97e6a4ecb7dc15f2
+/moarvex-ptc-runtime/use-this-package/what-can-go-wrong:
+  en: d09e31a38ae40138
+  zh: 33b2172fb3e57ade
+/moarvex-ptc-runtime/understand-the-implementation:
+  en: 686d570f5e669fa4
+  zh: 2075cf27c30f251a
+/moarvex-ptc-runtime/understand-the-implementation/design-concept:
+  en: 7fc9191fbc35fda7
+  zh: 9b160f825e5b5ded
+/moarvex-ptc-runtime/understand-the-implementation/service-api:
+  en: 7dbed2c2cb611c22
+  zh: df569be02cbe542f
+/moarvex-ptc-runtime/understand-the-implementation/vocabulary:
+  en: a499ed426b20e296
+  zh: 53a2bdb062cf85ba
+/moarvex-ptc-runtime/understand-the-implementation/binding-exclusions:
+  en: d789477b517ac7a2
+  zh: abd7b26775494056
+/moarvex-ptc-runtime/understand-the-implementation/source-map:
+  en: 9aac7516a53e3b41
+  zh: 56373e751fd97c37
+/moarvex-ptc-runtime/further-exploration:
+  en: f055b482a084c67f
+  zh: 61f40165e6071704
+/moarvex-ptc-runtime/model-experience:
+  en: 7fdf29531ba91ddb
+  zh: 5f7531d181b5bf0f
+/moarvex-ptc-runtime/model-experience/kv-cache-effect:
+  en: 40294c1c31b74824
+  zh: 081cebc2e2650f03
+/moarvex-ptc-runtime/known-limitations-and-deferred-work:
+  en: 11bf73cc8d315c8b
+  zh: cf31f6b353584241
+/moarvex-ptc-runtime/known-limitations-and-deferred-work/dev-note:
+  en: d56846da29ad869c
+  zh: 0397151a7e29b8ba
+/moarvex-ptc-runtime/known-limitations-and-deferred-work/dev-note/retained-state:
+  en: cd86d95f288b86dc
+  zh: 2157b7a97eb62667
+/moarvex-ptc-runtime/known-limitations-and-deferred-work/dev-note/future-container-backend:
+  en: 2b94202842f0556c
+  zh: 5aa0311fa621a018

@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-09-20-unambiguous-tool-arguments.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/bug-fix/2026-09-20-unambiguous-tool-arguments.md
+/agent-note-unambiguous-tool-argument-compatibility:
+  en: 189312a75b508b4e
+  zh: 9f96770dc48fd53d
+/agent-note-unambiguous-tool-argument-compatibility/problem:
+  en: c389c332bdadbbe4
+  zh: 217520278ccf0932
+/agent-note-unambiguous-tool-argument-compatibility/decision:
+  en: 4b89f3f7367c7cd1
+  zh: 5c130579275511e0
+/agent-note-unambiguous-tool-argument-compatibility/alternatives-considered:
+  en: b2a96695819a978f
+  zh: c6f84b244be0dddf
+/agent-note-unambiguous-tool-argument-compatibility/consequences:
+  en: 7d21da549466232c
+  zh: a373e135f79c5423

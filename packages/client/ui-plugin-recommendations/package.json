@@ -1,0 +1,71 @@
+{
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "license": "MIT",
+  "name": "@moarvex/client-ui-plugin-recommendations",
+  "description": "Official plugin card body with catalog text and enabling",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/client/ui-plugin-recommendations"
+  },
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./locale/*.json": "./locale/*.json"
+  },
+  "moa": {
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@moarvex/api-remotes",
+        "@moarvex/client-locale",
+        "@moarvex/client-ui-plugin-manager",
+        "@moarvex/client-ui-action-cards"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/api-remotes": "workspace:*",
+    "@moarvex/client-locale": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "react": "^19.3.1",
+    "@moarvex/plugin-recommendations": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-ui-plugin-manager": "workspace:*",
+    "@moarvex/package-manifest": "workspace:*",
+    "@moarvex/client-ui-action-cards": "workspace:*",
+    "@moarvex/action-cards": "workspace:*",
+    "zod": "4.6.6",
+    "@moarvex/client-test-runtime": "workspace:*"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ]
+}

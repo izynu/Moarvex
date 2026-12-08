@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/client-ui-sidechat/README.md
+/:
+  en: 0684f9356eeec00f
+  zh: 43f83e922772d3dc
+/moarvex-client-ui-sidechat:
+  en: 10948a29e0db8c1d
+  zh: aebb94e238ee8696
+/moarvex-client-ui-sidechat/summary:
+  en: 8cc22052ef0884cc
+  zh: 7ed85c7dd74af1e2
+/moarvex-client-ui-sidechat/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 5d3dac343897acf0
+/moarvex-client-ui-sidechat/use-this-package:
+  en: 387291fb4a73ba9c
+  zh: 5d5ef5277dab4a48
+/moarvex-client-ui-sidechat/understand-the-implementation:
+  en: c5e17800a62cdc50
+  zh: be807a45a20f48e9
+/moarvex-client-ui-sidechat/further-exploration:
+  en: 62c104a95a32cb7c
+  zh: 32ceafc34dff730a
+/moarvex-client-ui-sidechat/model-experience:
+  en: 64d26166ccf0b8c7
+  zh: d3817a0b6eb44f98
+/moarvex-client-ui-sidechat/model-experience/kv-cache-effect:
+  en: 258d6659c6cb3789
+  zh: 960a85533c3697ca
+/moarvex-client-ui-sidechat/known-limitations-and-deferred-work:
+  en: a29c1999178e8404
+  zh: f0d8345a477a3cdb
+/moarvex-client-ui-sidechat/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 4c879960b94cc733

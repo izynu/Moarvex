@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-26-environment-runner-selects-handle.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-26-environment-runner-selects-handle.md
+/agent-note-environment-runners-select-the-handle-per-run:
+  en: b8366d0a7d14a7ed
+  zh: 9afa496b8200d585
+/agent-note-environment-runners-select-the-handle-per-run/problem:
+  en: 1684d6a62fe3f46a
+  zh: 58fe7e3679f42766
+/agent-note-environment-runners-select-the-handle-per-run/decision:
+  en: be87e63aa73516a3
+  zh: 1a2dff8fb2b21087
+/agent-note-environment-runners-select-the-handle-per-run/alternatives-considered:
+  en: bc93773647a791ef
+  zh: 916fd70d8f5fb368
+/agent-note-environment-runners-select-the-handle-per-run/consequences:
+  en: fa341b1c64d902e3
+  zh: 849ad896acd2b705

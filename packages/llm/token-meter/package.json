@@ -1,0 +1,71 @@
+{
+  "name": "@moarvex/token-meter",
+  "description": "Replay-aware token measurement service (ctx.tokenMeter) for the Moarvex",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/llm/token-meter"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client.d.ts",
+      "default": "./lib/types/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./estimate": {
+      "types": "./lib/types/estimate.d.ts",
+      "default": "./lib/types/estimate.js"
+    },
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/compaction": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/llm-retry": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/compaction-image-offload": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/compaction": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/llm-retry": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/compaction-image-offload": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  }
+}

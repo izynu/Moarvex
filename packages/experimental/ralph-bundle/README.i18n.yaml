@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/ralph-bundle/README.md
+/:
+  en: 471abb0843949bd8
+  zh: 57662fb79022166e
+/moarvex-experimental-ralph-bundle:
+  en: 071e7e9d4ba9392b
+  zh: b587e5921afadbb1
+/moarvex-experimental-ralph-bundle/summary:
+  en: 11a7f36c084f2b46
+  zh: e299c5cb709bbbaa
+/moarvex-experimental-ralph-bundle/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 988e839059414d27
+/moarvex-experimental-ralph-bundle/use-this-package:
+  en: 6e036c516e0ec92e
+  zh: 96440580b0c27be9
+/moarvex-experimental-ralph-bundle/understand-the-implementation:
+  en: f753ffe35f5d4e9f
+  zh: 2cb96022b8bcabe0
+/moarvex-experimental-ralph-bundle/further-exploration:
+  en: 82356946dd207c1c
+  zh: b4d3e77fe510ca79
+/moarvex-experimental-ralph-bundle/model-experience:
+  en: 46f34be8fada6d4e
+  zh: c732c99f83295b0d
+/moarvex-experimental-ralph-bundle/model-experience/kv-cache-effect:
+  en: 25f20eda0e696067
+  zh: 378c4a15a5704ba0
+/moarvex-experimental-ralph-bundle/known-limitations-and-deferred-work:
+  en: 39918e19422a80c1
+  zh: 71346d112bdea43f
+/moarvex-experimental-ralph-bundle/known-limitations-and-deferred-work/dev-note:
+  en: 279d01435256cd2a
+  zh: 83780964e5de2f54

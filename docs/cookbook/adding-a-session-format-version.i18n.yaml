@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for adding-a-session-format-version.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cookbook/adding-a-session-format-version.md
+/cookbook-adding-a-session-log-format-version:
+  en: db247ef07cfb33e6
+  zh: ee839e65dfd0339e
+/cookbook-adding-a-session-log-format-version/summary:
+  en: 6e5fd2b58b7e7346
+  zh: 49c01a03917a0be1
+/cookbook-adding-a-session-log-format-version/table-of-contents:
+  en: 6977fff29f49e4a4
+  zh: 7ffb6f5490831dce
+/cookbook-adding-a-session-log-format-version/1-choose-the-version-and-release-base:
+  en: 017e1d9dae18f75e
+  zh: 1cd79881fd75efaf
+/cookbook-adding-a-session-log-format-version/2-add-an-identity-edge:
+  en: b96cde61ed346c28
+  zh: 2e4463f1dfda59b0
+/cookbook-adding-a-session-log-format-version/3-implement-per-artifact-stages-and-validation:
+  en: 76cc27c633942f21
+  zh: 16fca43127a4b61d
+/cookbook-adding-a-session-log-format-version/4-update-current-version-consumers:
+  en: 2cb480f36ff6c3d5
+  zh: d8af9291f2f94bc1
+/cookbook-adding-a-session-log-format-version/5-create-snapshot-successors:
+  en: 30904b008522f97f
+  zh: 5adf7c9ed1422c63
+/cookbook-adding-a-session-log-format-version/6-validate-the-integrated-result:
+  en: ed68df8e28e96ff4
+  zh: 7737fde1d387c420
+/cookbook-adding-a-session-log-format-version/6-validate-the-integrated-result/developer-v4-corpus-trial:
+  en: 9fe10bf9cbcd24c5
+  zh: 82c38a9216fdbee0
+/cookbook-adding-a-session-log-format-version/6-validate-the-integrated-result/final-v3-event-vocabulary-before-v4-publication:
+  en: a6ed1788dc64efbe
+  zh: 9ca3382f92df986b
+/cookbook-adding-a-session-log-format-version/dev-note:
+  en: b75c8458928b72b9
+  zh: 003ba4e17b4b5269

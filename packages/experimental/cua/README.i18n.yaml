@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/cua/README.md
+/:
+  en: ed2539c6d12f814a
+  zh: 55a6c9d7f0d21fb7
+/moarvex-cua:
+  en: 7ca940991218edec
+  zh: ec6bcb28986f247d
+/moarvex-cua/summary:
+  en: 7d9662a3f14dddc4
+  zh: 526fb51ae76cb44a
+/moarvex-cua/table-of-contents:
+  en: 55c57ba6018bdde9
+  zh: 824ac31b2b6601f3
+/moarvex-cua/use-this-package:
+  en: 598cc93a4d7098fd
+  zh: f1713db59a9f4e5b
+/moarvex-cua/use-this-package/action-rows-in-the-conversation:
+  en: 95f71a0f93c28132
+  zh: 8722bc60419942be
+/moarvex-cua/use-this-package/permission-controls:
+  en: b30914b2aff7e1c3
+  zh: cd65ebc2d4462257
+/moarvex-cua/understand-the-implementation:
+  en: d6485217b3671ab7
+  zh: 7e82310923074f7e
+/moarvex-cua/further-exploration:
+  en: 521d8dd6b55bed1c
+  zh: 6fe424c4f3e2089e
+/moarvex-cua/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-cua/model-experience/authorized-application-operations:
+  en: 0faf1e4d409d61aa
+  zh: 1866dd0b702f2a26
+/moarvex-cua/model-experience/authorized-application-operations/what-the-model-sees:
+  en: 794e42ada3b879af
+  zh: f3882b1a0d17d880
+/moarvex-cua/model-experience/authorized-application-operations/token-effect:
+  en: b9b9827c0baf946d
+  zh: 137bf1a711bba968
+/moarvex-cua/model-experience/authorized-application-operations/kv-cache-effect:
+  en: 2d5df52dafa1d940
+  zh: 06e815759b9150c3
+/moarvex-cua/known-limitations-and-deferred-work:
+  en: 93c02c1f63c27934
+  zh: 2b107f85ca5e8386
+/moarvex-cua/known-limitations-and-deferred-work/dev-note:
+  en: 0a1253c6f7b5e8b9
+  zh: 9f56528562c7c914

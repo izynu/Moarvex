@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-commands/README.md
+/:
+  en: e85ec1ccd1b80d98
+  zh: 1272b2ae6abeabdc
+/moarvex-client-ui-commands:
+  en: 5fd8608d7931d16a
+  zh: 82921ab3a36d5672
+/moarvex-client-ui-commands/summary:
+  en: 770b1f492ac735e7
+  zh: 5602493729149219
+/moarvex-client-ui-commands/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-client-ui-commands/use-this-package:
+  en: da135d79c318e682
+  zh: 83a8e18ec5670387
+/moarvex-client-ui-commands/use-this-package/kinds-and-decorations:
+  en: dba8ce1e07ad8f53
+  zh: b3b709f10e929e19
+/moarvex-client-ui-commands/use-this-package/built-in-row-faces:
+  en: e96156be95ea87e3
+  zh: f5350db26483ec9f
+/moarvex-client-ui-commands/use-this-package/attachment-carrying-submissions:
+  en: 4feecdbec0c3f39e
+  zh: 618944ecade8a3a2
+/moarvex-client-ui-commands/understand-the-implementation:
+  en: ec6f172e5b4c2ba4
+  zh: b10bcad3ec2ef6d4
+/moarvex-client-ui-commands/further-exploration:
+  en: c2590d83fd1bdc4e
+  zh: 6507526d243f7fb6
+/moarvex-client-ui-commands/model-experience:
+  en: 3ec197644f2fe6ce
+  zh: a06a6fe8909b064f
+/moarvex-client-ui-commands/model-experience/kv-cache-effect:
+  en: 08efc268737977ca
+  zh: 7772a59064ea4039
+/moarvex-client-ui-commands/known-limitations-and-deferred-work:
+  en: cfce26d6a603cb7d
+  zh: 8332a8d1ad44abcf
+/moarvex-client-ui-commands/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

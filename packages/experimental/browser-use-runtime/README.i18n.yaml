@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/browser-use-runtime/README.md
+/:
+  en: 32bd01db6a5146ed
+  zh: 31e56827b98bc1b3
+/moarvex-experimental-browser-use-runtime:
+  en: 648517b6a0762e6d
+  zh: 23959812447d9b2a
+/moarvex-experimental-browser-use-runtime/summary:
+  en: ac29eb4a94d3cbff
+  zh: 66f2e800cabb19aa
+/moarvex-experimental-browser-use-runtime/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: f14f34fce35a8d90
+/moarvex-experimental-browser-use-runtime/use-this-package:
+  en: ec62d584e9c20f88
+  zh: 4bd9f08c81b492fa
+/moarvex-experimental-browser-use-runtime/understand-the-implementation:
+  en: 343dbcb23ab70de4
+  zh: d09f700f43ccb633
+/moarvex-experimental-browser-use-runtime/further-exploration:
+  en: b3c261fa6a9a809a
+  zh: bb6ac7b846c2dbb2
+/moarvex-experimental-browser-use-runtime/model-experience:
+  en: 8376755c37100ab1
+  zh: e9d050aa9b047075
+/moarvex-experimental-browser-use-runtime/model-experience/kv-cache-effect:
+  en: 066ff4d955210cfe
+  zh: 74ad1b1444383493
+/moarvex-experimental-browser-use-runtime/known-limitations-and-deferred-work:
+  en: bfd95dff05ab07fe
+  zh: 0af9d048254174f5
+/moarvex-experimental-browser-use-runtime/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

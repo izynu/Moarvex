@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-10-28-im-fallback-alternatives-replace-capabilities.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-28-im-fallback-alternatives-replace-capabilities.md
+/agent-note-fallback-alternatives-replaced-the-im-capability-layer:
+  en: 030dd43eaf0a52a1
+  zh: 108bb60229698e4a
+/agent-note-fallback-alternatives-replaced-the-im-capability-layer/problem:
+  en: e112642bc5ffa6e7
+  zh: 14e37188b922035c
+/agent-note-fallback-alternatives-replaced-the-im-capability-layer/decision:
+  en: 3811d1cb8471ce44
+  zh: 5ab2d0bf075f7178
+/agent-note-fallback-alternatives-replaced-the-im-capability-layer/alternatives-considered:
+  en: 01dc0b64d0c2f957
+  zh: 278f7b33e13f4636
+/agent-note-fallback-alternatives-replaced-the-im-capability-layer/consequences:
+  en: 2a67d6ce76d7852c
+  zh: d512af265f406271

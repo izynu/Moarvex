@@ -1,0 +1,96 @@
+{
+  "name": "@moarvex/experimental-auto-review",
+  "description": "Per-tool LLM authorization review for the Moarvex Auto permission preset",
+  "version": "0.2.3-alpha.4",
+  "icon": "./icon.svg",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/experimental/auto-review"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "icon.svg",
+    "locale/*.json",
+    "docs",
+    "lib/index.js",
+    "cordis.patch.yml",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/agent-instructions": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/permission-presets": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/working-directory": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/util-values": "workspace:*"
+  },
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/agent-instructions": "workspace:*",
+    "@moarvex/agent-loop": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/bash-sandbox": "workspace:*",
+    "@moarvex/compaction": "workspace:*",
+    "@moarvex/fs-local": "workspace:*",
+    "@moarvex/fs-observation-policy": "workspace:*",
+    "@moarvex/fs-sandbox": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/llm-deepseek": "workspace:*",
+    "@moarvex/llm-deepseek-api-key": "workspace:*",
+    "@moarvex/permission-presets": "workspace:*",
+    "@moarvex/ptc-runtime-node": "workspace:*",
+    "@moarvex/sandbox": "workspace:*",
+    "@moarvex/sandbox-policy": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/shell": "workspace:*",
+    "@moarvex/shell-env": "workspace:*",
+    "@moarvex/subagent": "workspace:*",
+    "@moarvex/subprocess-local": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/tool-bash": "workspace:*",
+    "@moarvex/tool-registry-native": "workspace:*",
+    "@moarvex/tool-registry-ptc": "workspace:*",
+    "@moarvex/tool-fs": "workspace:*",
+    "@moarvex/tool-subagent": "workspace:*",
+    "@moarvex/tool-testkit": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/user-approval": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/working-directory": "workspace:*",
+    "@moarvex/deepseek-auth": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "moa": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

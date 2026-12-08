@@ -1,0 +1,70 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/connector/cli-account/README.md
+/:
+  en: 5fd470fcfb7c5e82
+  zh: 590a2e7003de0939
+/moarvex-cli-account:
+  en: 6699e6d6af644c19
+  zh: 2ed4c442648e8efc
+/moarvex-cli-account/summary:
+  en: 06235ae337d8d314
+  zh: 706065a2015fa0f1
+/moarvex-cli-account/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 5b6bd00fce5371c3
+/moarvex-cli-account/use-this-package:
+  en: dda001cc17eb1cfa
+  zh: f71fdec0ad791b38
+/moarvex-cli-account/use-this-package/when-to-choose-it:
+  en: 00b8434f6ba5d7c7
+  zh: 261540ce3ce4852d
+/moarvex-cli-account/use-this-package/minimal-configuration:
+  en: 4a13792a8bf645f4
+  zh: f09c33eea945c959
+/moarvex-cli-account/use-this-package/register-a-cli-and-its-account:
+  en: a1878b0a5129ad53
+  zh: bd920a3c5f985d03
+/moarvex-cli-account/use-this-package/prepare-before-a-check:
+  en: b9106609a486789b
+  zh: 27b2a23e53143e6e
+/moarvex-cli-account/use-this-package/runtime-context:
+  en: e9152a589f09b94b
+  zh: 04d192c2742bc2a8
+/moarvex-cli-account/use-this-package/commands-links-and-failures:
+  en: 626febacb5f8979a
+  zh: ac9abc5cb4f7c909
+/moarvex-cli-account/understand-the-implementation:
+  en: 62d73e976167eb3d
+  zh: 834103ad492ec142
+/moarvex-cli-account/further-exploration:
+  en: 16f7fd71d05f4c99
+  zh: 6e029c4ce8b0b440
+/moarvex-cli-account/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-cli-account/model-experience/cli-path:
+  en: b5fed52af6c0d771
+  zh: 25b7aa5297583030
+/moarvex-cli-account/model-experience/cli-path/what-the-model-sees:
+  en: 487a746ec7b90c83
+  zh: 43e0d2cc378fa0ba
+/moarvex-cli-account/model-experience/cli-path/what-the-model-sees/runtime-context-entry:
+  en: c91314832f78f460
+  zh: aac156ea0b5b816a
+/moarvex-cli-account/model-experience/cli-path/what-the-model-sees/runtime-context-entry-on-windows:
+  en: 54f899bbaf7ed198
+  zh: 31256473a192427b
+/moarvex-cli-account/model-experience/cli-path/token-effect:
+  en: 209efa571e0cc967
+  zh: c8d778905ab24426
+/moarvex-cli-account/model-experience/cli-path/kv-cache-effect:
+  en: d5988fd18f0b1ad2
+  zh: f896f32489e219c9
+/moarvex-cli-account/known-limitations-and-deferred-work:
+  en: 84c66f42b408c05e
+  zh: 7357ae71995c3047
+/moarvex-cli-account/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

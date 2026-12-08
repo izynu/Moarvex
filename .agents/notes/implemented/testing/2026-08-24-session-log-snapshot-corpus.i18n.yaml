@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for 2026-08-24-session-log-snapshot-corpus.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/testing/2026-08-24-session-log-snapshot-corpus.md
+/agent-note-session-log-snapshot-corpus:
+  en: 4a4fbca012e9c64e
+  zh: fad44fc7e31f5081
+/agent-note-session-log-snapshot-corpus/problem:
+  en: 1c3d973a7583627c
+  zh: 006ccfa3e67e162d
+/agent-note-session-log-snapshot-corpus/decision:
+  en: 24df86bb7cfb7235
+  zh: 209174a156fd612d
+/agent-note-session-log-snapshot-corpus/alternatives-considered:
+  en: 76db318c1c2dad2d
+  zh: b868b7c9b29c1e00
+/agent-note-session-log-snapshot-corpus/invariants:
+  en: 41ccb7815f70395f
+  zh: c06f8bfefa51a883
+/agent-note-session-log-snapshot-corpus/consequences:
+  en: 3d5810a9518fcb8d
+  zh: 075ad9a226b8b312
+/agent-note-session-log-snapshot-corpus/risks:
+  en: 333b33afa03cf4e1
+  zh: 3b8f3bcdf57cfe8e

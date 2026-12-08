@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for 2026-10-25-im-architecture-v4.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-25-im-architecture-v4.md
+/agent-note-im-architecture-in-v4:
+  en: fe855e94c1206c87
+  zh: 55a5d8f5dcc70124
+/agent-note-im-architecture-in-v4/problem:
+  en: 024834c385990be7
+  zh: 7865b32d373f0484
+/agent-note-im-architecture-in-v4/decision:
+  en: 73b804ba9593f227
+  zh: dc272f6637d6d161
+/agent-note-im-architecture-in-v4/decision/the-host:
+  en: 8701eb21886de73f
+  zh: deda28b0c8539216
+/agent-note-im-architecture-in-v4/decision/message-routing-and-the-default-dispatcher:
+  en: 052a60b5f43d9f9b
+  zh: 6b7ef7bab01f498f
+/agent-note-im-architecture-in-v4/decision/session-strategies:
+  en: 434b17eeb184fb38
+  zh: 4b22b4ba936b532c
+/agent-note-im-architecture-in-v4/decision/output-renderers:
+  en: 7db1986c5b25cb14
+  zh: 623231c42979666a
+/agent-note-im-architecture-in-v4/decision/platform-layer:
+  en: 1aec79ab90d94964
+  zh: b321c83decc7a8c5
+/agent-note-im-architecture-in-v4/alternatives-considered:
+  en: f963394e58322f9c
+  zh: 4fa12225a78180eb
+/agent-note-im-architecture-in-v4/consequences:
+  en: d4820197c40de9b6
+  zh: d59de3caa0cea0e0

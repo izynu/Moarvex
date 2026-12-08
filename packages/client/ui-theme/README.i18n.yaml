@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-theme/README.md
+/:
+  en: a1e8fd362682c6b9
+  zh: cc498411d9cfc33e
+/moarvex-client-ui-theme:
+  en: c85e29399d86f80b
+  zh: d441bb0a64e4908a
+/moarvex-client-ui-theme/summary:
+  en: 5f9b427972f84dca
+  zh: 685951de619aa45f
+/moarvex-client-ui-theme/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-client-ui-theme/use-this-package:
+  en: 5a07e72e8f056f7d
+  zh: a46c9f5139329547
+/moarvex-client-ui-theme/use-this-package/appearance-and-font-size:
+  en: ef43e0032e52e84f
+  zh: 5b3b166c2ff7675f
+/moarvex-client-ui-theme/use-this-package/fonts:
+  en: b45d5b48ca799c3a
+  zh: af65514b3759204f
+/moarvex-client-ui-theme/use-this-package/registering-a-theme:
+  en: 5244fc168d0a03f8
+  zh: c7ab12fdf8c6c55b
+/moarvex-client-ui-theme/use-this-package/pre-plugin-palette:
+  en: bf3cc25c58d6a60a
+  zh: fb53dccbb5bf776d
+/moarvex-client-ui-theme/understand-the-implementation:
+  en: 351deeaf1f5d054b
+  zh: 345f84bacb402148
+/moarvex-client-ui-theme/understand-the-implementation/stylesheets:
+  en: e962829ebbba272b
+  zh: 035c666551a4c072
+/moarvex-client-ui-theme/understand-the-implementation/scrollbar-rebinding:
+  en: 594e7a31409a8049
+  zh: 704c8d0fa2dfc1a1
+/moarvex-client-ui-theme/understand-the-implementation/preference-persistence:
+  en: 4ab440ec9ef893b8
+  zh: 322156eb7a7860cf
+/moarvex-client-ui-theme/further-exploration:
+  en: d0a6fd9a28f7804e
+  zh: 9f418ad7e5c7b526
+/moarvex-client-ui-theme/model-experience:
+  en: 3120df665299c634
+  zh: 1d9f365d091d0d2a
+/moarvex-client-ui-theme/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: de54f3467ef3b9be
+/moarvex-client-ui-theme/known-limitations-and-deferred-work:
+  en: 2388061abb1dd40f
+  zh: 1a4ad9a8e12472df
+/moarvex-client-ui-theme/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

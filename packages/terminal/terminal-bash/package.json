@@ -1,0 +1,66 @@
+{
+  "name": "@moarvex/terminal-bash",
+  "description": "Persistent shell PTY backend over the Moarvex subprocess terminal primitive",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/terminal/terminal-bash"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/terminal": "workspace:*",
+    "@moarvex/sandbox": "workspace:*",
+    "@moarvex/sandbox-policy": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/subprocess": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/working-directory": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/lazy-require": "workspace:*",
+    "@moarvex/pwsh-local": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "@xterm/headless": "^6.0.0"
+  },
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/terminal": "workspace:*",
+    "@moarvex/sandbox": "workspace:*",
+    "@moarvex/sandbox-policy": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/subprocess": "workspace:*",
+    "@moarvex/subprocess-local": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/working-directory": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  }
+}

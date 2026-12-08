@@ -1,0 +1,70 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/mcp/mcp-manager/README.md
+/:
+  en: 706845526cca8ee3
+  zh: 8807cb31259da85a
+/moarvex-mcp-manager:
+  en: 55d865ea332a5851
+  zh: a3971bd464621fb5
+/moarvex-mcp-manager/summary:
+  en: cde49c2fad45d137
+  zh: cee181946f448a79
+/moarvex-mcp-manager/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: f14f34fce35a8d90
+/moarvex-mcp-manager/use-this-package:
+  en: 2183396671849ee0
+  zh: 23c6e87c2bda94e7
+/moarvex-mcp-manager/use-this-package/when-to-choose-it:
+  en: 222c035c52a3b713
+  zh: 64377679e849fae2
+/moarvex-mcp-manager/use-this-package/minimal-configuration:
+  en: a9ba0e2803bba9a6
+  zh: a566e82479fb7b0f
+/moarvex-mcp-manager/use-this-package/declaring-a-server-as-its-own-row:
+  en: 0c2b85b299f79c4e
+  zh: 8beca34237cd6d90
+/moarvex-mcp-manager/use-this-package/managing-configured-servers:
+  en: f554c1a881010699
+  zh: 6a26169f595b94dc
+/moarvex-mcp-manager/use-this-package/registering-a-server-from-a-plugin:
+  en: f39381880e3be29b
+  zh: bbf72968e33cac3b
+/moarvex-mcp-manager/use-this-package/observing-and-recovering:
+  en: f0c38922e94e1974
+  zh: d2dddfb96085c07a
+/moarvex-mcp-manager/use-this-package/oauth-authorization:
+  en: 5611d1d7b8947a19
+  zh: d8c32a90f83fdf7d
+/moarvex-mcp-manager/use-this-package/remote-operations:
+  en: 7d49f3232ca42e87
+  zh: 1e2b9c00437a8ccc
+/moarvex-mcp-manager/understand-the-implementation:
+  en: 8a74186fa5bfe79d
+  zh: c7c952876ca2992b
+/moarvex-mcp-manager/understand-the-implementation/design-philosophy:
+  en: 11d1977fbb442b49
+  zh: e11948571f3a1266
+/moarvex-mcp-manager/understand-the-implementation/source-map:
+  en: a3853c09381759f1
+  zh: f1674ac80026d90f
+/moarvex-mcp-manager/understand-the-implementation/lifecycle-notes:
+  en: ca31d0c252cc42ac
+  zh: e9c4c537a6b10426
+/moarvex-mcp-manager/further-exploration:
+  en: 932939532a7cb317
+  zh: 55666d05761dd75a
+/moarvex-mcp-manager/model-experience:
+  en: 4dabca04967d81c3
+  zh: 5d32ab7061909bd0
+/moarvex-mcp-manager/model-experience/kv-cache-effect:
+  en: 7a8d0bf11425040b
+  zh: b39181f89ba4fbe8
+/moarvex-mcp-manager/known-limitations-and-deferred-work:
+  en: 3dfda1518482f66b
+  zh: be2a9ee72438005c
+/moarvex-mcp-manager/known-limitations-and-deferred-work/dev-note:
+  en: 22b977acde90c5b7
+  zh: 756afde34c9bcd99

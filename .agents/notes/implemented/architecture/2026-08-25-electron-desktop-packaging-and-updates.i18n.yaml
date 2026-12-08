@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for 2026-08-25-electron-desktop-packaging-and-updates.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-08-25-electron-desktop-packaging-and-updates.md
+/agent-note-package-and-update-the-electron-desktop-application:
+  en: 52e2ffdb667c13ef
+  zh: a77b65fb5d3412eb
+/agent-note-package-and-update-the-electron-desktop-application/problem:
+  en: f41e81ef60d68ff2
+  zh: 242373354e64b74e
+/agent-note-package-and-update-the-electron-desktop-application/decision:
+  en: 081e2a7f5e2da3df
+  zh: c80d266f4a60afb5
+/agent-note-package-and-update-the-electron-desktop-application/ownership:
+  en: f6490d0d59489af4
+  zh: 2d7b11bba465e560
+/agent-note-package-and-update-the-electron-desktop-application/filesystem-layout:
+  en: e7e70697ca471d71
+  zh: 5c4e9218f0ec968e
+/agent-note-package-and-update-the-electron-desktop-application/installation-and-resolution:
+  en: 2b275e90f4eb3cbf
+  zh: 1abdd37a924390f4
+/agent-note-package-and-update-the-electron-desktop-application/updates-and-recovery:
+  en: 7236ba5f8425c27c
+  zh: 662fe98c0e5fe6e0
+/agent-note-package-and-update-the-electron-desktop-application/security-and-release-policy:
+  en: 7b3b38a36d40e7d1
+  zh: 63247b3aab018120
+/agent-note-package-and-update-the-electron-desktop-application/implementation:
+  en: 18f8fac6c2eaabab
+  zh: a2abe57a69fcb7b9
+/agent-note-package-and-update-the-electron-desktop-application/alternatives-considered:
+  en: cc9df9347a1dcdda
+  zh: ba7189f180bac352
+/agent-note-package-and-update-the-electron-desktop-application/consequences:
+  en: be0e1b5d32b77685
+  zh: 52baad5f2919f3ae
+/agent-note-package-and-update-the-electron-desktop-application/review-decisions:
+  en: b4da77d023f7af99
+  zh: 6522c0381587839d
+/agent-note-package-and-update-the-electron-desktop-application/risks:
+  en: b9d8eed1a2ccb135
+  zh: b97555be8d451a06
+/agent-note-package-and-update-the-electron-desktop-application/related-proposals:
+  en: 8afba5ac5079d917
+  zh: b8ea13297c2bdfed

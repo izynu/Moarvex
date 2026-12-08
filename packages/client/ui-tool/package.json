@@ -1,0 +1,102 @@
+{
+  "name": "@moarvex/client-ui-tool",
+  "description": "Client Tool call-tree renderer and keyed per-tool presentation slot",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/client/ui-tool"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "moa": {
+    "client": {
+      "inject": [
+        "@moarvex/api-workspace-controller",
+        "@moarvex/client-connection",
+        "@moarvex/client-locale",
+        "@moarvex/client-ui-conversation",
+        "@moarvex/api-session-controller"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/spill-policy": "workspace:*",
+    "@moarvex/fs-patch": "workspace:*",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/tool-testkit": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/tool-registry-native": "workspace:*",
+    "@moarvex/tool-registry-ptc": "workspace:*",
+    "@moarvex/tool-jobs": "workspace:*",
+    "@moarvex/tool-session-query": "workspace:*",
+    "@moarvex/tool-terminal": "workspace:*",
+    "@moarvex/spill": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/api-remotes": "workspace:*",
+    "@moarvex/client-connection": "workspace:*",
+    "@moarvex/client-locale": "workspace:*",
+    "@moarvex/client-test-runtime": "workspace:*",
+    "@moarvex/client-ui-conversation": "workspace:*",
+    "@moarvex/client-ui-primitives": "workspace:*",
+    "@moarvex/client-ui-slots": "workspace:*",
+    "@testing-library/react": "^16.3.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "@moarvex/api-workspace-controller": "workspace:*",
+    "@moarvex/client-ui-chat": "workspace:*",
+    "@moarvex/client-ui-renderer": "workspace:*",
+    "@moarvex/client-ui-session": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/util-workspace-path": "workspace:*",
+    "@moarvex/attachment": "workspace:*",
+    "clsx": "^2.0.0",
+    "@moarvex/ptc-runtime": "workspace:*",
+    "@moarvex/token-meter": "workspace:*",
+    "@moarvex/user-questions": "workspace:*",
+    "@moarvex/client-ui-context-menu": "workspace:*",
+    "@moarvex/api-session-controller": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ]
+}

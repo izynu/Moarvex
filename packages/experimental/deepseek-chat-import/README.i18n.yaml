@@ -1,0 +1,70 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/deepseek-chat-import/README.md
+/:
+  en: 68134bddc70ca270
+  zh: 56bbe0a3794ad728
+/moarvex-deepseek-chat-import:
+  en: a1ddf97cb8616edf
+  zh: 75233add8b2703ec
+/moarvex-deepseek-chat-import/summary:
+  en: 531e93cf876bd311
+  zh: f00966cdaf0e7c08
+/moarvex-deepseek-chat-import/table-of-contents:
+  en: b563e4ec4727d0de
+  zh: 44c7102c1efbf197
+/moarvex-deepseek-chat-import/use-this-package:
+  en: 6d18e43027cbeccf
+  zh: c75943ffa9f5777a
+/moarvex-deepseek-chat-import/use-this-package/import-a-chat-export:
+  en: b7c739f34052a302
+  zh: e39bdb3d4f41fbc7
+/moarvex-deepseek-chat-import/use-this-package/configuration:
+  en: beea8ad32b34feb4
+  zh: 267e1ede6fd13b7b
+/moarvex-deepseek-chat-import/use-this-package/import-results:
+  en: cc7e1dbbff7fcbf1
+  zh: f11aeec38ce7d23f
+/moarvex-deepseek-chat-import/use-this-package/failures:
+  en: 697ac6e2105e4f3b
+  zh: 090c82a3b29522b7
+/moarvex-deepseek-chat-import/understand-the-implementation:
+  en: 42b15ac6321706aa
+  zh: e15901d8462ec7c7
+/moarvex-deepseek-chat-import/understand-the-implementation/modules:
+  en: 29729f79e3034582
+  zh: 15b9cb9842b7ee37
+/moarvex-deepseek-chat-import/understand-the-implementation/upload:
+  en: 852f761becb54dcb
+  zh: dc2dcea15c8f1c68
+/moarvex-deepseek-chat-import/understand-the-implementation/event-mapping:
+  en: cdbbb1d91dfaea1c
+  zh: c3b4298effc5e41a
+/moarvex-deepseek-chat-import/understand-the-implementation/writes:
+  en: 5138e05facc8910d
+  zh: 0e81e70cf8d770d2
+/moarvex-deepseek-chat-import/further-exploration:
+  en: 8d4e8e103dfa64cd
+  zh: dfa6c59eab2c6802
+/moarvex-deepseek-chat-import/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-deepseek-chat-import/model-experience/imported-history:
+  en: 9cdfa5c1981e07c4
+  zh: 89aa74f317ed5862
+/moarvex-deepseek-chat-import/model-experience/imported-history/what-the-model-sees:
+  en: 8c7f74983502dea6
+  zh: 3ce28fe38df55485
+/moarvex-deepseek-chat-import/model-experience/imported-history/token-effect:
+  en: 4089ec9e1b4dff0d
+  zh: 39019590c45a13a1
+/moarvex-deepseek-chat-import/model-experience/imported-history/kv-cache-effect:
+  en: e1e24cae9826663a
+  zh: dfe9c44dba9edd8d
+/moarvex-deepseek-chat-import/known-limitations-and-deferred-work:
+  en: 37b4ffc099050082
+  zh: 1abee0f77918325b
+/moarvex-deepseek-chat-import/known-limitations-and-deferred-work/dev-note:
+  en: c48fda408d6da0e1
+  zh: 4c484c202694553c

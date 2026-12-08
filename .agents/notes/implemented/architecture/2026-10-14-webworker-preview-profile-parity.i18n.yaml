@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for 2026-10-14-webworker-preview-profile-parity.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-14-webworker-preview-profile-parity.md
+/agent-note-boot-the-preview-worker-from-the-shipped-profile-and-fetch-lazy-chunks-on-demand:
+  en: 8f28d1fab8af9d82
+  zh: d78df0f24f5b6053
+/agent-note-boot-the-preview-worker-from-the-shipped-profile-and-fetch-lazy-chunks-on-demand/problem:
+  en: f4d4bd779f4c6528
+  zh: 3a65241c4275c4e7
+/agent-note-boot-the-preview-worker-from-the-shipped-profile-and-fetch-lazy-chunks-on-demand/decision:
+  en: a15c7c13f167e5ac
+  zh: 63bcc2ef60c2f344
+/agent-note-boot-the-preview-worker-from-the-shipped-profile-and-fetch-lazy-chunks-on-demand/decision/boot-the-same-profile-as-the-served-web-deployment:
+  en: 6c28906b4d579367
+  zh: 39d0d4dac877a0af
+/agent-note-boot-the-preview-worker-from-the-shipped-profile-and-fetch-lazy-chunks-on-demand/decision/node-internal-module-interfaces-in-the-worker:
+  en: 37d8e809eaa21d25
+  zh: 8c7c31bd6f45c823
+/agent-note-boot-the-preview-worker-from-the-shipped-profile-and-fetch-lazy-chunks-on-demand/decision/inspector-degradation-on-platforms-without-worker-threads:
+  en: 608b24ca97ab5bca
+  zh: 94bb28377c856b2e
+/agent-note-boot-the-preview-worker-from-the-shipped-profile-and-fetch-lazy-chunks-on-demand/decision/separate-archives-for-lazily-loaded-chunks:
+  en: 97dfb38a3074d1e2
+  zh: aa44368e1949c03f
+/agent-note-boot-the-preview-worker-from-the-shipped-profile-and-fetch-lazy-chunks-on-demand/decision/watching-and-client-plugin-delivery:
+  en: 1ce60a7d71b7a104
+  zh: 585079f983c7e79c
+/agent-note-boot-the-preview-worker-from-the-shipped-profile-and-fetch-lazy-chunks-on-demand/alternatives-considered:
+  en: 99ee505e82fa9c7c
+  zh: 448bc0e160424cbf
+/agent-note-boot-the-preview-worker-from-the-shipped-profile-and-fetch-lazy-chunks-on-demand/consequences:
+  en: ad92aa9aab3b49b3
+  zh: c7420df6839ce4b6
+/agent-note-boot-the-preview-worker-from-the-shipped-profile-and-fetch-lazy-chunks-on-demand/testing:
+  en: d6e44e2fe46aee6d
+  zh: 2904171114b6f7cf

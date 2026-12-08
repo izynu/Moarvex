@@ -1,0 +1,85 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/claude-code-mods/README.md
+/:
+  en: 8e89a8c053057566
+  zh: 9bfa7881b7810e59
+/moarvex-experimental-claude-code-mods:
+  en: add84335feff6a20
+  zh: bfc9fdce17b21dcc
+/moarvex-experimental-claude-code-mods/summary:
+  en: 3f71a5f10d896463
+  zh: 00c3d9c0c00099b2
+/moarvex-experimental-claude-code-mods/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-experimental-claude-code-mods/use-this-package:
+  en: 13409a2430776981
+  zh: 2250d106cacd39d3
+/moarvex-experimental-claude-code-mods/use-this-package/which-events-your-mod-receives:
+  en: d2d735b07524c08a
+  zh: 6b90dc578d61ab22
+/moarvex-experimental-claude-code-mods/use-this-package/the-band-above-the-prompt:
+  en: 2b04be6b58e61a74
+  zh: f4854198d8999d11
+/moarvex-experimental-claude-code-mods/use-this-package/which-members-your-mod-can-call:
+  en: b82c103fd9782b23
+  zh: 6ea836db8178eac4
+/moarvex-experimental-claude-code-mods/use-this-package/test-a-mod:
+  en: 457e0073e06fa6b3
+  zh: 37d5e4fb8987d23f
+/moarvex-experimental-claude-code-mods/understand-the-implementation:
+  en: 42b15ac6321706aa
+  zh: cfcb757213648bd9
+/moarvex-experimental-claude-code-mods/understand-the-implementation/loading:
+  en: 7b48e62da7d73a85
+  zh: a7f8e46cecb726cf
+/moarvex-experimental-claude-code-mods/understand-the-implementation/the-chain:
+  en: 655859f9ac0f0d25
+  zh: 19ed5070afcb5841
+/moarvex-experimental-claude-code-mods/understand-the-implementation/mapping-onto-the-harness:
+  en: 955ed36f58b0a5c4
+  zh: 65b2f0ddc1154be4
+/moarvex-experimental-claude-code-mods/understand-the-implementation/source-map:
+  en: a141066b146cef7c
+  zh: fe91851f05c008c4
+/moarvex-experimental-claude-code-mods/further-exploration:
+  en: 70c103f03d70cfd2
+  zh: 99e611bebe910492
+/moarvex-experimental-claude-code-mods/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-experimental-claude-code-mods/model-experience/prompt-context-and-submitted-prompts:
+  en: 2e9d6b50a26a5e10
+  zh: d884e62e639cad69
+/moarvex-experimental-claude-code-mods/model-experience/prompt-context-and-submitted-prompts/what-the-model-sees:
+  en: 0bd5bf0a2a5f5561
+  zh: 4c7674333d73ab0f
+/moarvex-experimental-claude-code-mods/model-experience/prompt-context-and-submitted-prompts/what-the-model-sees/framing-of-a-prompt-a-mod-submits:
+  en: f521d5aba5ab7027
+  zh: 5aa721441103f9a7
+/moarvex-experimental-claude-code-mods/model-experience/prompt-context-and-submitted-prompts/token-effect:
+  en: 04a7869d92d45eb8
+  zh: 8ddbd20f844dba65
+/moarvex-experimental-claude-code-mods/model-experience/prompt-context-and-submitted-prompts/kv-cache-effect:
+  en: 75b19101cbd036ff
+  zh: 193106a75b280c73
+/moarvex-experimental-claude-code-mods/model-experience/tool-outcomes-a-mod-decides:
+  en: fe8166c6d3eb962a
+  zh: 5f8fe74778a78166
+/moarvex-experimental-claude-code-mods/model-experience/tool-outcomes-a-mod-decides/what-the-model-sees:
+  en: 71a9604f6d265e08
+  zh: f085a2c072047676
+/moarvex-experimental-claude-code-mods/model-experience/tool-outcomes-a-mod-decides/token-effect:
+  en: cbf27f737c6254e6
+  zh: 333cbb22f97f8955
+/moarvex-experimental-claude-code-mods/model-experience/tool-outcomes-a-mod-decides/kv-cache-effect:
+  en: ca31263f47f654d9
+  zh: 17d55e6641705627
+/moarvex-experimental-claude-code-mods/known-limitations-and-deferred-work:
+  en: a71bcc1396fdf721
+  zh: 5821a595f27fe7a1
+/moarvex-experimental-claude-code-mods/known-limitations-and-deferred-work/dev-note:
+  en: 4d1e26f4cc9c3c1c
+  zh: d80209b56c56b11c

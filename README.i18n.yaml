@@ -1,0 +1,70 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write README.md
+/moarvex:
+  en: 9dce9222a1d62c17
+  zh: 6ea029c4d8276a8b
+/moarvex/install:
+  en: 2a4a81e9202178bf
+  zh: fb758c7233909d11
+/moarvex/install/install-from-a-checkout:
+  en: f0b8cd2fbcaadbfc
+  zh: 4aea6b084f3077db
+/moarvex/install/install-from-the-git-repository:
+  en: f3eab9c5fe13613f
+  zh: 0cd1a1af47e00112
+/moarvex/install/install-from-the-published-package:
+  en: 04cabcd83644bcad
+  zh: ad3f994e6a26ac25
+/moarvex/install/installer-flags:
+  en: 83368c84f4350458
+  zh: f44f44464e5287ed
+/moarvex/desktop:
+  en: 3ef413818a4b7556
+  zh: 06012eb11bf8ec7a
+/moarvex/run:
+  en: 4e0248e4c6474fc6
+  zh: eb2fb8d78c7d6bc0
+/moarvex/run/run-the-web-ui:
+  en: b35f24668f9d968a
+  zh: b4139a819bc41006
+/moarvex/run/run-from-source:
+  en: 296eabfba2080cad
+  zh: cf08a6a0ce9958cd
+/moarvex/run/profiles-and-moa-help:
+  en: f6f828b1058933d9
+  zh: 53cf05b7f98003e8
+/moarvex/model-providers:
+  en: 7509b4013561774d
+  zh: ea4f099dee724b22
+/moarvex/model-providers/shipped-provider-routes:
+  en: 47c18eae4dcfdc62
+  zh: 211466ef806f381e
+/moarvex/model-providers/configure-a-provider:
+  en: 4373ba34c1805f24
+  zh: 858fbf73c1867a76
+/moarvex/configuration:
+  en: 42bfdf735efbbdce
+  zh: 7540706070a20d7f
+/moarvex/skills:
+  en: 791881df63a43ac8
+  zh: 1b09b4bdf4d9d6e4
+/moarvex/skills/discovery-roots:
+  en: bc8914c56c9ad4b1
+  zh: fb9a0e4bac281043
+/moarvex/skills/shipped-skills:
+  en: cf4bc0f72450837c
+  zh: d28303764f7a5199
+/moarvex/architecture:
+  en: e4d16a6a061861b6
+  zh: 5ff70ee9b03d2d32
+/moarvex/security:
+  en: b0b6f542062bb112
+  zh: c4813c140ed48299
+/moarvex/contributing:
+  en: 43c5585112cdd1ab
+  zh: c80c680bed888bcd
+/moarvex/license-and-attribution:
+  en: 23b950347d421d05
+  zh: 55cda8ab39665e90

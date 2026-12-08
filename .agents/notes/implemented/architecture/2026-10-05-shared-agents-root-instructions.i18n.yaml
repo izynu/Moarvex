@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-10-05-shared-agents-root-instructions.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-05-shared-agents-root-instructions.md
+/agent-note-shared-agents-root-joins-the-user-global-instruction-chain:
+  en: a8892f0c82d5f57a
+  zh: 2aaa1d543ca971a4
+/agent-note-shared-agents-root-joins-the-user-global-instruction-chain/problem:
+  en: 5559d4472c2a4eb9
+  zh: d5498a8b33fe2b26
+/agent-note-shared-agents-root-joins-the-user-global-instruction-chain/decision:
+  en: da566bad38379abb
+  zh: f2365b297c9f8d5f
+/agent-note-shared-agents-root-joins-the-user-global-instruction-chain/alternatives-considered:
+  en: bf3019ab71af245a
+  zh: 772c53a6b4d0e862
+/agent-note-shared-agents-root-joins-the-user-global-instruction-chain/consequences:
+  en: c008fff38fff603a
+  zh: ff84820e396ca047

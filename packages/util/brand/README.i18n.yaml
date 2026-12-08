@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/util/brand/README.md
+/:
+  en: 9c53a07c1a04a19a
+  zh: 1fd4666fbc6c39a8
+/moarvex-brand:
+  en: e82343efe0b84f23
+  zh: 5dee81246825e0d5
+/moarvex-brand/summary:
+  en: c8ab102f8251b3a6
+  zh: ec3e7e8cb41c1dd9
+/moarvex-brand/table-of-contents:
+  en: c992e0cd2e7042d6
+  zh: 2e8cd826664632d1
+/moarvex-brand/use-this-package:
+  en: abdf7a28d3af06f0
+  zh: 8d68807326b03898
+/moarvex-brand/use-this-package/branding-a-string:
+  en: 49b137dc146f5c0a
+  zh: 7fe82acb5ba633e8
+/moarvex-brand/use-this-package/branding-a-number:
+  en: fd9617ca2804f47b
+  zh: cd3c0e6bda613509
+/moarvex-brand/use-this-package/when-to-brand:
+  en: 86954cdaea440303
+  zh: 728308eb7ca2858e
+/moarvex-brand/understand-the-implementation:
+  en: 98a62299f46d5050
+  zh: 042d3c626e1fbe34
+/moarvex-brand/understand-the-implementation/source-map:
+  en: 5032eec37cf68046
+  zh: 971402fa5c6c0e63
+/moarvex-brand/understand-the-implementation/how-values-stay-portable:
+  en: 6a126aa2e31591c0
+  zh: c85e395cdb0bbb0e
+/moarvex-brand/understand-the-implementation/why-it-stays-dependency-free:
+  en: ac07fefc157e2699
+  zh: 2ce91d878babfadd
+/moarvex-brand/further-exploration:
+  en: 9593d55c8a1645e5
+  zh: d747ab870b71bda7
+/moarvex-brand/dev-note:
+  en: 5de1d6304e00c58f
+  zh: 8d8225361cfa29e5

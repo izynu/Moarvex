@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-08-05-profile-plugin-bundles.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-08-05-profile-plugin-bundles.md
+/agent-note-profile-plugin-bundles-replace-the-fixed-surface-overlays:
+  en: 8931fba447c72212
+  zh: ac7e12fc03ba61df
+/agent-note-profile-plugin-bundles-replace-the-fixed-surface-overlays/problem:
+  en: 4100dba2f84a1002
+  zh: 82ccaab8b5558ef6
+/agent-note-profile-plugin-bundles-replace-the-fixed-surface-overlays/decision:
+  en: 14f24b55dabff9e5
+  zh: 68b84428f934db2e
+/agent-note-profile-plugin-bundles-replace-the-fixed-surface-overlays/alternatives-considered:
+  en: cf8f46de84aaebd9
+  zh: ffac365b1e4e7a8e
+/agent-note-profile-plugin-bundles-replace-the-fixed-surface-overlays/consequences:
+  en: 3dd7f5b92b0c929c
+  zh: f6a5cf1a1e7932d3

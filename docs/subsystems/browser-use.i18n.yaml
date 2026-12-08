@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for browser-use.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/browser-use.md
+/browser-use:
+  en: d787049ec142d557
+  zh: 0f146cf47f9318de
+/browser-use/choose-a-provider:
+  en: 3d938aa3d3f17e3c
+  zh: bf75e4b7170cb938
+/browser-use/session-ownership:
+  en: b840d0509edefbe6
+  zh: cb3aaf483a6cab80
+/browser-use/mcp-initialization:
+  en: d95b4589a8c9d4b3
+  zh: 9d2a6b13fa1ca3c8
+/browser-use/tools-and-recorded-results:
+  en: 8276c997a271f474
+  zh: 5e46f8d0faf2773d

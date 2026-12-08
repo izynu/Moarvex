@@ -1,0 +1,61 @@
+{
+  "name": "@moarvex/session-query-sqlite",
+  "description": "Concrete ctx.sessionQuery backend with SQLite FTS5 search",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/session-query/session-query-sqlite"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-persistence": "workspace:*",
+    "@moarvex/session-query": "workspace:*",
+    "@moarvex/cordis": "workspace:~"
+  },
+  "peerDependenciesMeta": {
+    "@moarvex/session-persistence": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/schemastery": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-persistence": "workspace:*",
+    "@moarvex/session-persistence-jsonl": "workspace:*",
+    "@moarvex/session-query": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  }
+}

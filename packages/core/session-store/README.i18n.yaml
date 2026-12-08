@@ -1,0 +1,106 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/core/session-store/README.md
+/:
+  en: 54dedea99ec5492c
+  zh: 23b29cb5d738dadb
+/moarvex-session-store:
+  en: 7d91f07d4f697e9e
+  zh: bcab24b14f98ed5e
+/moarvex-session-store/summary:
+  en: ced84ed23bd82065
+  zh: c17678fa5a28e95e
+/moarvex-session-store/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-session-store/use-this-package:
+  en: 3dcfc8e2b44717be
+  zh: 459b232ce96955fa
+/moarvex-session-store/use-this-package/when-to-choose-it:
+  en: 1a0295d4b5751ee8
+  zh: a2eac3597e19d8d8
+/moarvex-session-store/use-this-package/minimal-configuration:
+  en: 9ad78aedc67d6116
+  zh: 99e9b7286c23cd78
+/moarvex-session-store/use-this-package/exports:
+  en: f3ee0e4e21a12c72
+  zh: d67eff699c81fa17
+/moarvex-session-store/use-this-package/create-and-inspect-sessions:
+  en: 3154d51706eea404
+  zh: f1f86c7f833cc021
+/moarvex-session-store/use-this-package/interface-and-class-names:
+  en: 10c42eccc0d7af9b
+  zh: 242de71fe2b90209
+/moarvex-session-store/use-this-package/validate-a-log:
+  en: 2421ca224e5de724
+  zh: 99ec0cfed550da4c
+/moarvex-session-store/use-this-package/append-and-derive:
+  en: b29957b2a542fd91
+  zh: a6ef2f7d0e5ca784
+/moarvex-session-store/use-this-package/read-the-log:
+  en: 28aac06067aab8a3
+  zh: c0644bfc79bf7af5
+/moarvex-session-store/use-this-package/write-experimental-plugin-records:
+  en: e0f6dd19c99b616a
+  zh: 2ed8848d0a94a40a
+/moarvex-session-store/use-this-package/fork-a-session:
+  en: a55f54ab8f66bbe3
+  zh: 2fad34bf2c67eb45
+/moarvex-session-store/use-this-package/flush-durable-state:
+  en: 70a7673145c851ad
+  zh: 0dd1667d9518993d
+/moarvex-session-store/understand-the-implementation:
+  en: ce7e776e9d516bdb
+  zh: 59d2751743db7795
+/moarvex-session-store/understand-the-implementation/design-concept:
+  en: 45399e9efb4c51a7
+  zh: 1a9b2dc3497c1e39
+/moarvex-session-store/understand-the-implementation/source-map:
+  en: 72089722b7e0776b
+  zh: da6f514aed0ac5cd
+/moarvex-session-store/understand-the-implementation/append-validation:
+  en: 6a3c112126fb8db7
+  zh: 995e299f87426ceb
+/moarvex-session-store/understand-the-implementation/derived-history:
+  en: c155b5380492946e
+  zh: fb954e9de19412d2
+/moarvex-session-store/understand-the-implementation/the-request-header:
+  en: 62056d72ff5c78be
+  zh: 2024bc62bc381bc1
+/moarvex-session-store/further-exploration:
+  en: 88e003693ad3cc17
+  zh: 656662a54e517456
+/moarvex-session-store/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-session-store/model-experience/derived-message-history:
+  en: 3005f28ded3b28ea
+  zh: daaddc6df470b396
+/moarvex-session-store/model-experience/derived-message-history/what-the-model-sees:
+  en: 30ccd8296306b132
+  zh: 19efa5a43745585c
+/moarvex-session-store/model-experience/derived-message-history/token-effect:
+  en: 05e088199dac7f98
+  zh: 35868b5fb768e240
+/moarvex-session-store/model-experience/derived-message-history/kv-cache-effect:
+  en: 6c8079c7de029ed4
+  zh: 634d6f93ce6373c4
+/moarvex-session-store/model-experience/logged-request-header:
+  en: 5397f067293a55cd
+  zh: 1dcc30d0c214f175
+/moarvex-session-store/model-experience/logged-request-header/what-the-model-sees:
+  en: 4fd1bbafda3b0748
+  zh: 1f60717ae3b89054
+/moarvex-session-store/model-experience/logged-request-header/token-effect:
+  en: 310b8f36a86443e5
+  zh: 906c4da8d03c5966
+/moarvex-session-store/model-experience/logged-request-header/kv-cache-effect:
+  en: 5eb30cfb410d52c0
+  zh: da56365b8ab896da
+/moarvex-session-store/known-limitations-and-deferred-work:
+  en: b67ed986feddd0e9
+  zh: a8acef2b2f18b603
+/moarvex-session-store/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

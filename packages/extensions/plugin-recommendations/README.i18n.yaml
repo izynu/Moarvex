@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/extensions/plugin-recommendations/README.md
+/:
+  en: 4afb0a8ae73c91cc
+  zh: 91fcce1c95ff04fd
+/moarvex-plugin-recommendations:
+  en: 54377237aa4ab8ce
+  zh: c16707d1392bf56c
+/moarvex-plugin-recommendations/summary:
+  en: 98fc74a9717628ad
+  zh: d2442a0258b628bb
+/moarvex-plugin-recommendations/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 59094206ec49ad20
+/moarvex-plugin-recommendations/use-this-package:
+  en: d7edfec9031e91dc
+  zh: 44ba8c4e8aab37c8
+/moarvex-plugin-recommendations/use-this-package/outcomes-and-recovery:
+  en: bb0c0e9da1265491
+  zh: 44cc43f336700e7c
+/moarvex-plugin-recommendations/understand-the-implementation:
+  en: 9a3678c6c5f58aaf
+  zh: 8d4fafe200287e46
+/moarvex-plugin-recommendations/further-exploration:
+  en: 6d5bb0f37dee6556
+  zh: 4e236b52a29870d2
+/moarvex-plugin-recommendations/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-plugin-recommendations/model-experience/official-plugin-recommendations:
+  en: 79e932b35e50619a
+  zh: 821b4d95d6ce1d22
+/moarvex-plugin-recommendations/model-experience/official-plugin-recommendations/what-the-model-sees:
+  en: ca3e176b4d29ba7e
+  zh: 38204ebe01171686
+/moarvex-plugin-recommendations/model-experience/official-plugin-recommendations/token-effect:
+  en: cea3b733140093f6
+  zh: 6577285cd1649ac4
+/moarvex-plugin-recommendations/model-experience/official-plugin-recommendations/kv-cache-effect:
+  en: 26710bf45041ba43
+  zh: 57aefbbd9d2f582d
+/moarvex-plugin-recommendations/known-limitations-and-deferred-work:
+  en: 54e860456c15dbfc
+  zh: f134c8adce5d59b5
+/moarvex-plugin-recommendations/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

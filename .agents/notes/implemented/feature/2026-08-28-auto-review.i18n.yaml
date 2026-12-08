@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for 2026-08-28-auto-review.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-08-28-auto-review.md
+/agent-note-experimental-auto-review-before-each-tool-call:
+  en: e5d4f389c24be827
+  zh: 3e0e5f261d00df4f
+/agent-note-experimental-auto-review-before-each-tool-call/problem:
+  en: 492ba2355360d81a
+  zh: 825c0e7ab1cf4beb
+/agent-note-experimental-auto-review-before-each-tool-call/decision:
+  en: 58863c1e64ac397e
+  zh: 34d9616e173a688d
+/agent-note-experimental-auto-review-before-each-tool-call/decision/effects-and-authority:
+  en: 5f1629cf88bd6f5c
+  zh: d75342ef87036ce4
+/agent-note-experimental-auto-review-before-each-tool-call/decision/one-complete-reviewer-request:
+  en: 05aa43a94c599630
+  zh: 4f3058e91730320a
+/agent-note-experimental-auto-review-before-each-tool-call/decision/result-and-cancellation:
+  en: 9eb456f22ecb9a5d
+  zh: 03d269b2497bc05a
+/agent-note-experimental-auto-review-before-each-tool-call/decision/process-catalog-and-children:
+  en: 19c43a8f059238c5
+  zh: 1f1bcdfde3e37f05
+/agent-note-experimental-auto-review-before-each-tool-call/alternatives-considered:
+  en: a7e7f25cf98215bc
+  zh: 1ddcabec2bba3539
+/agent-note-experimental-auto-review-before-each-tool-call/consequences:
+  en: 1aca35a6d0784f67
+  zh: 51cfa397db101600

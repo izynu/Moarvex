@@ -1,0 +1,172 @@
+{
+  "name": "@moarvex/api-session-controller",
+  "description": "Session Remote commands, cold reads, and live control transport",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/api/session-controller"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts",
+      "default": "./lib/types/types.js"
+    },
+    "./remote-events": {
+      "types": "./lib/types/remote-events.d.ts",
+      "default": "./lib/types/remote-events.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./client/directories": {
+      "types": "./lib/types/client/sessions/directories.d.ts",
+      "default": "./lib/types/client/sessions/directories.js"
+    },
+    "./typert": {
+      "types": "./lib/typert.host.d.ts",
+      "default": "./lib/typert.host.js"
+    },
+    "./remote": {
+      "types": "./lib/typert.remote-client.d.ts",
+      "default": "./lib/typert.remote-client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "moa": {
+    "client": {
+      "external": [
+        "@moarvex/api-gateway/client"
+      ],
+      "inject": [
+        "@moarvex/api-gateway",
+        "@moarvex/client-file-upload"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "lib/typert.host.js",
+    "lib/typert.host.d.ts",
+    "lib/typert.remote-client.js",
+    "lib/typert.remote-client.d.ts",
+    "lib/typert.remote-client.d.ts.map",
+    "src"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/deque": "workspace:*",
+    "@moarvex/timeout": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "mime-types": "^3.0.2",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/agent-default-model": "workspace:*",
+    "@moarvex/agent-preset-registry": "workspace:*",
+    "@moarvex/api-gateway": "workspace:*",
+    "@moarvex/attachment": "workspace:*",
+    "@moarvex/client-connection": "workspace:*",
+    "@moarvex/client-file-upload": "workspace:*",
+    "@moarvex/commands": "workspace:*",
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/scope": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-persistence": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/session-projection-cache": "workspace:*",
+    "@moarvex/session-query": "workspace:*",
+    "@moarvex/session-title": "workspace:*",
+    "@moarvex/skill": "workspace:*",
+    "@moarvex/subagent": "workspace:*",
+    "@moarvex/typert-protocol": "workspace:*",
+    "@moarvex/typert-registry": "workspace:*",
+    "@moarvex/util-time": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/util-workspace-path": "workspace:*",
+    "@moarvex/workspace": "workspace:*",
+    "@moarvex/working-directory": "workspace:*"
+  },
+  "peerDependenciesMeta": {
+    "@moarvex/session-persistence": {
+      "optional": true
+    },
+    "@moarvex/session-projection-cache": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@moarvex/api-remote-access": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/agent-default-model": "workspace:*",
+    "@moarvex/agent-loop": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*",
+    "@moarvex/agent-preset-registry": "workspace:*",
+    "@moarvex/api-gateway": "workspace:*",
+    "@moarvex/attachment": "workspace:*",
+    "@moarvex/attachment-local": "workspace:*",
+    "@moarvex/client-connection": "workspace:*",
+    "@moarvex/client-file-upload": "workspace:*",
+    "@moarvex/client-store": "workspace:*",
+    "@moarvex/client-test-runtime": "workspace:*",
+    "@moarvex/commands": "workspace:*",
+    "@moarvex/fs": "workspace:*",
+    "@moarvex/fs-local": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/permission-presets": "workspace:*",
+    "@moarvex/remote-mock": "workspace:*",
+    "@moarvex/scope": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-persistence": "workspace:*",
+    "@moarvex/session-persistence-jsonl": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/session-projection-cache": "workspace:*",
+    "@moarvex/session-query": "workspace:*",
+    "@moarvex/session-title": "workspace:*",
+    "@moarvex/skill": "workspace:*",
+    "@moarvex/storage": "workspace:*",
+    "@moarvex/storage-domain": "workspace:*",
+    "@moarvex/storage-json": "workspace:*",
+    "@moarvex/subagent": "workspace:*",
+    "@moarvex/typert-protocol": "workspace:*",
+    "@moarvex/typert-registry": "workspace:*",
+    "@moarvex/util-crypto": "workspace:*",
+    "@moarvex/util-time": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/util-workspace-path": "workspace:*",
+    "@moarvex/workspace": "workspace:*",
+    "@types/mime-types": "^3.0.1",
+    "@moarvex/working-directory": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  }
+}

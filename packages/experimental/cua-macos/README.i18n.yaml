@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/cua-macos/README.md
+/:
+  en: a1503331d3f35516
+  zh: fcb8e5220ff732e1
+/moarvex-cua-macos:
+  en: ec36c70f9afefc32
+  zh: 787b76d903014bb1
+/moarvex-cua-macos/summary:
+  en: 17e8ab90cd94d7aa
+  zh: 2ff2fb4fe4700e98
+/moarvex-cua-macos/table-of-contents:
+  en: d4df1cddcc5bb42c
+  zh: 53902d219aeefd1f
+/moarvex-cua-macos/use-this-package:
+  en: b2e7ed94bb8c3649
+  zh: 7f328e61d3d8e7e0
+/moarvex-cua-macos/use-this-package/connect-an-external-execution-environment:
+  en: cda626c82506268d
+  zh: 58d44f9b9715d519
+/moarvex-cua-macos/understand-the-implementation:
+  en: 812aa05e9fc15883
+  zh: bacb60868d67bd1d
+/moarvex-cua-macos/further-exploration:
+  en: f30762ccdb8bc4cb
+  zh: 2d082763bcc630d0
+/moarvex-cua-macos/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-cua-macos/model-experience/native-application-operations:
+  en: ab7cba4a42334ab9
+  zh: f77cd9d84624b6c2
+/moarvex-cua-macos/model-experience/native-application-operations/what-the-model-sees:
+  en: c334f13f349dfc56
+  zh: e8fc46cf20c9f75e
+/moarvex-cua-macos/model-experience/native-application-operations/what-the-model-sees/ptc-operation-guidance-verbatim:
+  en: 9142df90fd94ef91
+  zh: cad17384c7f7452b
+/moarvex-cua-macos/model-experience/native-application-operations/token-effect:
+  en: 75db5557a3bfb338
+  zh: 52b34e266737c582
+/moarvex-cua-macos/model-experience/native-application-operations/kv-cache-effect:
+  en: a2c9acb5a4320dda
+  zh: e8d1586af60215c4
+/moarvex-cua-macos/known-limitations-and-deferred-work:
+  en: 239ab1d0d25aa15f
+  zh: e5129627e045fd74
+/moarvex-cua-macos/known-limitations-and-deferred-work/dev-note:
+  en: b836f01bd0bceb4a
+  zh: 8122fa08b2aa95fa

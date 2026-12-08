@@ -1,0 +1,64 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/llm/llm/README.md
+/:
+  en: 860509fb08c860f4
+  zh: b2c4448e8afc1f12
+/moarvex-llm:
+  en: b528afb6dcf5603e
+  zh: 7a94026c4a162310
+/moarvex-llm/summary:
+  en: 7d8dbf5213ce1b50
+  zh: e36ef32065bd0b4c
+/moarvex-llm/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-llm/use-this-package:
+  en: afd9f01f1f6d0e83
+  zh: f6a5ff1c146500fd
+/moarvex-llm/use-this-package/when-to-choose-it:
+  en: df9d341d2780b162
+  zh: d00e64eeb408c561
+/moarvex-llm/use-this-package/minimal-composition:
+  en: d222eeb8a50745d6
+  zh: 7ae21eb3190f309e
+/moarvex-llm/use-this-package/what-you-can-do:
+  en: 772a6ee4868d6aa9
+  zh: 4ec260eac3aa0622
+/moarvex-llm/use-this-package/failures-and-recovery:
+  en: af753f6b95964c68
+  zh: 2a36057fecb1b7ed
+/moarvex-llm/understand-the-implementation:
+  en: 9630d7e26193a512
+  zh: 94222c2a487c4b8c
+/moarvex-llm/understand-the-implementation/design-philosophy:
+  en: 12d0444c18a397c7
+  zh: 9d4a5468b4bb7fcd
+/moarvex-llm/understand-the-implementation/source-map:
+  en: 13f0803ad4a33ca0
+  zh: 3d82860133af4b08
+/moarvex-llm/understand-the-implementation/main-flow:
+  en: 45a9f56cb482df5f
+  zh: 63bd11416425e497
+/moarvex-llm/understand-the-implementation/invariants:
+  en: 0163a050239248e5
+  zh: 885c95bedcbe2ff4
+/moarvex-llm/further-exploration:
+  en: f869c90ae3a6d14f
+  zh: 13d432dfc6f50b6a
+/moarvex-llm/model-experience:
+  en: fa5677003ad6bc0a
+  zh: ba33cfc860d9c37c
+/moarvex-llm/model-experience/kv-cache-effect:
+  en: a81634136baef72f
+  zh: b92dda883986b0e1
+/moarvex-llm/known-limitations-and-deferred-work:
+  en: d8d4a265e5e29f80
+  zh: 480402a55326f644
+/moarvex-llm/known-limitations-and-deferred-work/dev-note:
+  en: ecbc333b88e14d88
+  zh: 77c725d92efd8646
+/moarvex-llm/known-limitations-and-deferred-work/dev-note/open-items:
+  en: 0c4fc7ca3bd8ecaa
+  zh: 79bb74710653a1c0

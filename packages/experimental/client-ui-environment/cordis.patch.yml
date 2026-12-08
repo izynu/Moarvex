@@ -1,0 +1,12 @@
+# Environment: the execution-environment registry, one environment for each concrete Host alias of the user's SSH
+# configuration, the Session selection and tool routing over them, and the New Session option and Session panel row
+# that select one. tool-environment keeps allowHostSwitch at its default, false, so the model has no change_host tool.
+- insert:
+    - id: environment
+      name: '@moarvex/environment'
+    - id: environment-ssh-config
+      name: '@moarvex/environment-ssh-config'
+    - id: tool-environment
+      name: '@moarvex/tool-environment'
+    - id: client-ui-environment
+      name: '@moarvex/client-ui-environment'

@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for 2026-11-23-slot-module-boundaries-for-css-scope.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-23-slot-module-boundaries-for-css-scope.md
+/agent-note-scope-slot-styles-to-the-package-that-supplied-the-content:
+  en: fd79a61c05cd3e7b
+  zh: 09133b31a40c5732
+/agent-note-scope-slot-styles-to-the-package-that-supplied-the-content/problem:
+  en: 909111ca0a739526
+  zh: 07c9aec88afbe073
+/agent-note-scope-slot-styles-to-the-package-that-supplied-the-content/decision:
+  en: dc28570139ae9c6b
+  zh: 6313327169e3b41a
+/agent-note-scope-slot-styles-to-the-package-that-supplied-the-content/decision/a-b-a-in-a-factory:
+  en: 0bed386562768759
+  zh: d2a8e3e5089a58c7
+/agent-note-scope-slot-styles-to-the-package-that-supplied-the-content/decision/two-ways-to-forward-hoc-children:
+  en: 050d7ea383765f47
+  zh: a984c85618a9b5cc
+/agent-note-scope-slot-styles-to-the-package-that-supplied-the-content/decision/a-list-with-mixed-suppliers:
+  en: a1abe11e399277a7
+  zh: 61518077d459759e
+/agent-note-scope-slot-styles-to-the-package-that-supplied-the-content/alternatives-considered:
+  en: 20c6224333fd5d55
+  zh: bb20a90216aa8127
+/agent-note-scope-slot-styles-to-the-package-that-supplied-the-content/consequences:
+  en: 538b0b67116bcb21
+  zh: 60aeb2d2d81dfe8d
+/agent-note-scope-slot-styles-to-the-package-that-supplied-the-content/verification:
+  en: 90d6d306d9d2bc2f
+  zh: 84b247f696ed2c91

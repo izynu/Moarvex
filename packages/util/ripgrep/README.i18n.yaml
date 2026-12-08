@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/util/ripgrep/README.md
+/:
+  en: bc82952963b17d8c
+  zh: 675b139ebabdc650
+/moarvex-util-ripgrep:
+  en: 51ca227449c831c2
+  zh: e41b5576d63d6744
+/moarvex-util-ripgrep/summary:
+  en: bb3d7c655f3adebc
+  zh: bffe6ea95d686080
+/moarvex-util-ripgrep/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-util-ripgrep/use-this-package:
+  en: 53799d1dd3fc2137
+  zh: da69fc599badb99d
+/moarvex-util-ripgrep/understand-the-implementation:
+  en: b0b0e642476cd3a3
+  zh: fa265461d2dabe03
+/moarvex-util-ripgrep/further-exploration:
+  en: 050a5d314c35c0ec
+  zh: f31e3c4e4964fc6a
+/moarvex-util-ripgrep/model-experience:
+  en: 9df66fc6f8d80d3e
+  zh: cf37a67237e3c082
+/moarvex-util-ripgrep/model-experience/kv-cache-effect:
+  en: 3b134ccd04fc3436
+  zh: 46c862e01cb4b9be
+/moarvex-util-ripgrep/known-limitations-and-deferred-work:
+  en: 1bfaa2f90e3c339b
+  zh: da09b60f225fcdf6
+/moarvex-util-ripgrep/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

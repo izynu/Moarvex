@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-10-05-anonymous-reasoning-translation.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-05-anonymous-reasoning-translation.md
+/agent-note-anonymous-translation-remains-separate-from-model-history:
+  en: d6d2434545163036
+  zh: a502e4f24b6bba0c
+/agent-note-anonymous-translation-remains-separate-from-model-history/problem:
+  en: 5e10347fa87f98b5
+  zh: cf3569631af8d66f
+/agent-note-anonymous-translation-remains-separate-from-model-history/decision:
+  en: 0b27ea8e49236110
+  zh: 9d03b16df5d7390d
+/agent-note-anonymous-translation-remains-separate-from-model-history/alternatives-considered:
+  en: 083d50f8564b0378
+  zh: 50af332e64ad06f3
+/agent-note-anonymous-translation-remains-separate-from-model-history/consequences:
+  en: 6fae8ed26a54dc38
+  zh: 38df0355adbc0f86

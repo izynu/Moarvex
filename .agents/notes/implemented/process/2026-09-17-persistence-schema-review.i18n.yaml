@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-09-17-persistence-schema-review.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/process/2026-09-17-persistence-schema-review.md
+/agent-note-persistence-schema-policy-and-review:
+  en: 793766f8fa7f8e4a
+  zh: 22979ce5bcbea993
+/agent-note-persistence-schema-policy-and-review/problem:
+  en: 4dfc8768cd580993
+  zh: ad78f2ff4c22b390
+/agent-note-persistence-schema-policy-and-review/decision:
+  en: 315fee14c0da5b01
+  zh: 48b8049ddad31a9c
+/agent-note-persistence-schema-policy-and-review/alternatives-considered:
+  en: 4a73283af97bcd4b
+  zh: 952cf965d7615737
+/agent-note-persistence-schema-policy-and-review/consequences:
+  en: 8eb4c7d8103d30fb
+  zh: 69c2d29cf86ac000

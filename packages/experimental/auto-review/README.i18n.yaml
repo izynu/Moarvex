@@ -1,0 +1,67 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/auto-review/README.md
+/:
+  en: fdb9237f7c9ddfa6
+  zh: 3bb572e4a945183f
+/moarvex-experimental-auto-review:
+  en: e9785642e496ad10
+  zh: 58db7a130aa896a3
+/moarvex-experimental-auto-review/summary:
+  en: 447b8e21defd3285
+  zh: fe61688121592e3a
+/moarvex-experimental-auto-review/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-experimental-auto-review/use-this-package:
+  en: 8f9e85817f05aa4d
+  zh: f60136fb39abcf29
+/moarvex-experimental-auto-review/use-this-package/install-into-a-profile:
+  en: 76c1fa59132027ca
+  zh: 4b6a404857c47498
+/moarvex-experimental-auto-review/use-this-package/headless-supervision:
+  en: acaf416a2cac6edb
+  zh: bd4bbac098799171
+/moarvex-experimental-auto-review/use-this-package/what-you-get:
+  en: 2c02bb8aa2292b9e
+  zh: a348b25d8dc941bf
+/moarvex-experimental-auto-review/understand-the-implementation:
+  en: 2b92a8b7f6933ae1
+  zh: 276cc6c47f4eee3d
+/moarvex-experimental-auto-review/further-exploration:
+  en: eb35aa3be4f7428c
+  zh: 734a1843d824094c
+/moarvex-experimental-auto-review/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-experimental-auto-review/model-experience/per-call-reviewer:
+  en: 7ec217b1012cd8fa
+  zh: 6188796b4990f2ef
+/moarvex-experimental-auto-review/model-experience/per-call-reviewer/what-the-model-sees:
+  en: d1670b32b5be6795
+  zh: d6a6456f415b0daa
+/moarvex-experimental-auto-review/model-experience/per-call-reviewer/token-effect:
+  en: 9c3e575c061d53fe
+  zh: 74db1c5a77b2d2a7
+/moarvex-experimental-auto-review/model-experience/per-call-reviewer/kv-cache-effect:
+  en: 54663f64e63ae0d5
+  zh: 4bb48491743a5371
+/moarvex-experimental-auto-review/model-experience/tool-denial:
+  en: f9b4d7b686f14fc5
+  zh: a2fac9a8eaf5e2a3
+/moarvex-experimental-auto-review/model-experience/tool-denial/what-the-model-sees:
+  en: a0b93e8eebc1b497
+  zh: aec11cfbf6c1ec75
+/moarvex-experimental-auto-review/model-experience/tool-denial/token-effect:
+  en: 679cb3d82e97022f
+  zh: 15c98505e75ff881
+/moarvex-experimental-auto-review/model-experience/tool-denial/kv-cache-effect:
+  en: 8da1089dee147f94
+  zh: 87361347bfd10c6c
+/moarvex-experimental-auto-review/known-limitations-and-deferred-work:
+  en: 69de3b96ad4a5a00
+  zh: c44cea413e6738f4
+/moarvex-experimental-auto-review/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

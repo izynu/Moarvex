@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-09-12-browser-use-provider-registration.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-12-browser-use-provider-registration.md
+/agent-note-browser-use-provider-registration-and-session-ownership:
+  en: 04fabce7f114a5f7
+  zh: f05aa7b8cf8dc235
+/agent-note-browser-use-provider-registration-and-session-ownership/problem:
+  en: b3513236c712132d
+  zh: df7701029eae9b31
+/agent-note-browser-use-provider-registration-and-session-ownership/decision:
+  en: 15c8321c817730a8
+  zh: aa2fbae7f090d0cb
+/agent-note-browser-use-provider-registration-and-session-ownership/alternatives-considered:
+  en: c248961c95afd5f0
+  zh: f17a2a8efb4278eb
+/agent-note-browser-use-provider-registration-and-session-ownership/consequences:
+  en: f8845894c0a83374
+  zh: 3157767577065ea1

@@ -1,0 +1,69 @@
+- id: llm-deepseek
+  name: '@moarvex/llm-deepseek-api-key'
+  disabled: true
+
+- id: plugin-package-inventory-deepseek
+  disabled: true
+
+- id: agent-default-model
+  name: '@moarvex/agent-default-model'
+  config:
+    provider: deepseek-official
+    model: deepseek-v4-flash-vision-exp
+
+- id: session-persistence-jsonl
+  name: '@moarvex/session-persistence-jsonl'
+  config:
+    root: !!js moaHomePath('sessions')
+    compression: none
+
+- id: tool-registry-native
+  disabled: false
+
+- id: tool-registry-ptc
+  disabled: true
+
+- id: system-prompt
+  name: '@moarvex/system-prompt'
+  config:
+    personaPrefix: |
+      You are a coding assistant powered by the {{model}} model.
+
+      Verify your work by running the code or tests. Keep answers brief and factual.
+
+- insert:
+    - id: llm-replay
+      name: '@moarvex/llm-replay'
+      config:
+        providers:
+          - id: deepseek-official
+            name: DeepSeek
+            models:
+              - id: deepseek-v4-flash-vision-exp
+                inputModalities: [text, image]
+
+- id: attachment-local
+  name: '@moarvex/attachment-local'
+
+- insert:
+    - id: computer-use
+      name: '@moarvex/computer-use'
+    - id: cua-native
+      name: '@moarvex/cua-macos'
+      config:
+        agentPreset: false
+        blockSystemInput: false
+        helperPath: !!js process.cwd() + '/native-helper.mjs'
+        allowedApps: [{"id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "name": "Fixture", "executablePath": "/fixture/app"}]
+
+- id: user-questions
+  name: '@moarvex/user-questions'
+
+- insert:
+    - id: cua-permission-fixture
+      name: './permission-fixture.mjs'
+
+# Recorded programs are async function bodies, so replay keeps the per-call runtime.
+- id: ptc-runtime
+  config:
+    executionMode: per-call

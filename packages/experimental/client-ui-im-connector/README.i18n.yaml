@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/client-ui-im-connector/README.md
+/:
+  en: dc4132861c7229dd
+  zh: de1496e505e9a3ca
+/moarvex-client-ui-im-connector:
+  en: b6b5344fa9008f20
+  zh: 5aa8880cab180781
+/moarvex-client-ui-im-connector/summary:
+  en: 735b0c4439f637ca
+  zh: 924c7c751603ea9a
+/moarvex-client-ui-im-connector/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: ce40cab8e7534137
+/moarvex-client-ui-im-connector/use-this-package:
+  en: 21e3b40101643ccc
+  zh: f22a91bcebc76fb7
+/moarvex-client-ui-im-connector/use-this-package/the-page:
+  en: 4d8ea78f43a1144f
+  zh: 12b833d3081f606c
+/moarvex-client-ui-im-connector/use-this-package/remote-imconnector:
+  en: 56c5ed8a88c11cb0
+  zh: b2a3bd24782c4b73
+/moarvex-client-ui-im-connector/understand-the-implementation:
+  en: 0de06f59d5737e5b
+  zh: acdcb6f1a5f16c56
+/moarvex-client-ui-im-connector/understand-the-implementation/source-map:
+  en: 1b675dd799721d83
+  zh: 4b2478db8c22f9bd
+/moarvex-client-ui-im-connector/further-exploration:
+  en: 7a25d5fb91fdfe70
+  zh: 45ee97ec204dee58
+/moarvex-client-ui-im-connector/model-experience:
+  en: b55e7dfb083dc484
+  zh: c5cbcce61261cd69
+/moarvex-client-ui-im-connector/model-experience/kv-cache-effect:
+  en: af7aa08af0cfad38
+  zh: 94846c8d8ef6dd91
+/moarvex-client-ui-im-connector/known-limitations-and-deferred-work:
+  en: 7fe06e089325cdcb
+  zh: b0dda2bb14f19fb1
+/moarvex-client-ui-im-connector/known-limitations-and-deferred-work/dev-note:
+  en: 0225ba087c5266f3
+  zh: 0400e21a2683a23c

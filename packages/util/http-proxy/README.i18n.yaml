@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/util/http-proxy/README.md
+/:
+  en: 117b4d191f773a9c
+  zh: 0b9e150f6cd23b04
+/moarvex-http-proxy:
+  en: f466beff44f8709a
+  zh: 874d1d51ae01355b
+/moarvex-http-proxy/summary:
+  en: c3b1b32ab36f5f97
+  zh: 143b744ab361f0d4
+/moarvex-http-proxy/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-http-proxy/use-this-package:
+  en: 3e526eb7c0aecfb2
+  zh: 505b07a3ebbae878
+/moarvex-http-proxy/use-this-package/writing-a-new-outbound-call:
+  en: 240e713b0128cc98
+  zh: 9519a53790f5d49a
+/moarvex-http-proxy/use-this-package/what-the-policy-reads:
+  en: 843bd1ad7c6ca7e9
+  zh: 48c8dba3a80c6a17
+/moarvex-http-proxy/use-this-package/failures:
+  en: 4248bc9a662680ed
+  zh: 4150ade9f1aa9287
+/moarvex-http-proxy/understand-the-implementation:
+  en: ee4615a04fa6503d
+  zh: ee2c5fb2204a43cf
+/moarvex-http-proxy/understand-the-implementation/design-philosophy:
+  en: 92b5090267d06be5
+  zh: d4605ca1f3fbfd27
+/moarvex-http-proxy/understand-the-implementation/source-map:
+  en: 5b4db22bf563515b
+  zh: 0d5e116b95387654
+/moarvex-http-proxy/understand-the-implementation/bypass-matching:
+  en: e9ad6c2e8ee2fc21
+  zh: c10de6995cf594bc
+/moarvex-http-proxy/further-exploration:
+  en: 46fec89972d17c0c
+  zh: 2702101c6dbe4800
+/moarvex-http-proxy/model-experience:
+  en: e0af6a1073934d5a
+  zh: d8bf9c77b54ed5ae
+/moarvex-http-proxy/model-experience/kv-cache-effect:
+  en: 7f12ca92e7722f98
+  zh: 97fa75de6a3f6a3f
+/moarvex-http-proxy/known-limitations-and-deferred-work:
+  en: 42676fbca34917bb
+  zh: 8043d268188c1ecc
+/moarvex-http-proxy/known-limitations-and-deferred-work/dev-note:
+  en: 8f915ac6f4fc1525
+  zh: 29b06e0aae5a30ec

@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-react/README.md
+/:
+  en: 01a66d7a7f8a08b0
+  zh: 6c2c573ef54105b0
+/moarvex-client-ui-react:
+  en: b2173782b23c77d2
+  zh: 8c7a00eabe1523b6
+/moarvex-client-ui-react/summary:
+  en: 6c14d2174a05cec0
+  zh: 053317f0ffad60a6
+/moarvex-client-ui-react/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 43ad67236ccda19a
+/moarvex-client-ui-react/use-this-package:
+  en: 9233adcbd436ed0f
+  zh: 992bb29a968d9fd0
+/moarvex-client-ui-react/use-this-package/when-to-choose-it:
+  en: 322f16733038db36
+  zh: 6702bd9cfea26e14
+/moarvex-client-ui-react/use-this-package/minimal-configuration:
+  en: 64196a2f2c2be2eb
+  zh: fb3f58db0d3a2975
+/moarvex-client-ui-react/use-this-package/provided-modules:
+  en: 736dcc780b91c1ab
+  zh: 69939c89a48b7d93
+/moarvex-client-ui-react/use-this-package/dependencies-of-a-plugin-package:
+  en: 4012a2794cd11da4
+  zh: db4cd976e53ee152
+/moarvex-client-ui-react/use-this-package/providing-is-restricted-to-this-row-s-tier:
+  en: 35ea56a57ff1d6c8
+  zh: 981675224898e093
+/moarvex-client-ui-react/understand-the-implementation:
+  en: 0481bd24f5539235
+  zh: 6034de3a3812f59e
+/moarvex-client-ui-react/further-exploration:
+  en: b9085697160c6989
+  zh: 6cc00112a196f70b
+/moarvex-client-ui-react/model-experience:
+  en: a6820ca41f5ab06a
+  zh: 6eff09e55ffa7bdd
+/moarvex-client-ui-react/model-experience/kv-cache-effect:
+  en: 07edafd31a032dcc
+  zh: 617803c558367430
+/moarvex-client-ui-react/known-limitations-and-deferred-work:
+  en: c93c56198c61f211
+  zh: e4cd5d1619eebb5e
+/moarvex-client-ui-react/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

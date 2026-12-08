@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-09-14-desktop-installed-update-journal.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/testing/2026-09-14-desktop-installed-update-journal.md
+/agent-note-preserve-installed-desktop-update-evidence-across-restarts:
+  en: 4251179887ff46a5
+  zh: fcd520a0c4bd04cc
+/agent-note-preserve-installed-desktop-update-evidence-across-restarts/problem:
+  en: 5401829797ce63d2
+  zh: 8a05a7d216aba56d
+/agent-note-preserve-installed-desktop-update-evidence-across-restarts/decision:
+  en: c2eb4f1f428c3f58
+  zh: a5ec97dbf254cef9
+/agent-note-preserve-installed-desktop-update-evidence-across-restarts/alternatives-considered:
+  en: bd3c8ebb1d8e2360
+  zh: db38b0725b7eae9c
+/agent-note-preserve-installed-desktop-update-evidence-across-restarts/consequences:
+  en: 49def1713f245d64
+  zh: 99fc33000276b023

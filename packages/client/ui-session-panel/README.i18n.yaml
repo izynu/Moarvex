@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-session-panel/README.md
+/:
+  en: 9cfd79fbc4ba3dcb
+  zh: e5e498e99e2bebd2
+/moarvex-client-ui-session-panel:
+  en: afb211a863b165cc
+  zh: bc7804ac71eff4d4
+/moarvex-client-ui-session-panel/summary:
+  en: f6a14077ceff862b
+  zh: 1eafe51696f8c128
+/moarvex-client-ui-session-panel/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-client-ui-session-panel/use-this-package:
+  en: c911d7e99189a6bf
+  zh: 986351be4a70c490
+/moarvex-client-ui-session-panel/use-this-package/docking-and-the-overlay:
+  en: 053fee1984afebb2
+  zh: 9667e5da0b390d17
+/moarvex-client-ui-session-panel/use-this-package/section-order:
+  en: c8aa104c316711a1
+  zh: d2695f304a0a3919
+/moarvex-client-ui-session-panel/use-this-package/contribute-a-section:
+  en: 3d1382242a4bc6c2
+  zh: 0ca6feaee690311c
+/moarvex-client-ui-session-panel/use-this-package/the-session-island:
+  en: 8d31925deba649e4
+  zh: 40cd3004cd7208b2
+/moarvex-client-ui-session-panel/understand-the-implementation:
+  en: 3b81fc96c8ee04fa
+  zh: 5174ef70ec7a74a0
+/moarvex-client-ui-session-panel/further-exploration:
+  en: 509eb68437a2a5f9
+  zh: f6f6bafa60eb4177
+/moarvex-client-ui-session-panel/model-experience:
+  en: 7e8bbe318a76fd54
+  zh: c60e87da2a37642a
+/moarvex-client-ui-session-panel/model-experience/kv-cache-effect:
+  en: 47f982e326fe77fd
+  zh: 275b2ef7eec3ab19
+/moarvex-client-ui-session-panel/known-limitations-and-deferred-work:
+  en: db872814ee5103df
+  zh: 93afff9ef702e985
+/moarvex-client-ui-session-panel/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: b532016223ceceef

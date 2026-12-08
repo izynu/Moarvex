@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/terminal-bundle/README.md
+/:
+  en: 62a9c0d52c672fc2
+  zh: ceb5f7141cd7e3b9
+/moarvex-experimental-terminal-bundle:
+  en: fbfc573a9efcb301
+  zh: 5398c0467562e162
+/moarvex-experimental-terminal-bundle/summary:
+  en: c69cfb1e85888251
+  zh: cc5867016f56aadf
+/moarvex-experimental-terminal-bundle/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 988e839059414d27
+/moarvex-experimental-terminal-bundle/use-this-package:
+  en: 49e0332f90ed040d
+  zh: a43d153bf64cd184
+/moarvex-experimental-terminal-bundle/understand-the-implementation:
+  en: 8209b1f2fca57ff6
+  zh: 149023faae0b36d7
+/moarvex-experimental-terminal-bundle/further-exploration:
+  en: 2a730225cec8fc56
+  zh: e2b13d2855df82bc
+/moarvex-experimental-terminal-bundle/model-experience:
+  en: e2a60b7b4dcfcdc5
+  zh: 02ed1442ece0a0f5
+/moarvex-experimental-terminal-bundle/model-experience/kv-cache-effect:
+  en: 25f20eda0e696067
+  zh: 378c4a15a5704ba0
+/moarvex-experimental-terminal-bundle/known-limitations-and-deferred-work:
+  en: 7bb87b91da4601a0
+  zh: 2260f420af7409a5
+/moarvex-experimental-terminal-bundle/known-limitations-and-deferred-work/dev-note:
+  en: 279d01435256cd2a
+  zh: 83780964e5de2f54

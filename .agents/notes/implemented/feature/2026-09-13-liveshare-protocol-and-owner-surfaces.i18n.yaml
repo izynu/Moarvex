@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for 2026-09-13-liveshare-protocol-and-owner-surfaces.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-09-13-liveshare-protocol-and-owner-surfaces.md
+/agent-note-liveshare-sharing-a-moa-session-with-a-colleague:
+  en: c280054bc586ae74
+  zh: fdaeccc2486b7999
+/agent-note-liveshare-sharing-a-moa-session-with-a-colleague/problem:
+  en: b3ea315b5e780212
+  zh: c7f069f3217da9a4
+/agent-note-liveshare-sharing-a-moa-session-with-a-colleague/decision:
+  en: a15c7c13f167e5ac
+  zh: a15c7c13f167e5ac
+/agent-note-liveshare-sharing-a-moa-session-with-a-colleague/decision/what-a-share-is:
+  en: b4cc476bf759c829
+  zh: 3011950ce4de1336
+/agent-note-liveshare-sharing-a-moa-session-with-a-colleague/decision/what-a-reader-can-do:
+  en: c8d5678cc4c96f85
+  zh: 3bed60aa7a2d52a2
+/agent-note-liveshare-sharing-a-moa-session-with-a-colleague/decision/two-driving-tiers:
+  en: 0b9303333bf482ae
+  zh: 8a2ffe660bbe8730
+/agent-note-liveshare-sharing-a-moa-session-with-a-colleague/decision/default-visibility:
+  en: 285414249eff5e26
+  zh: b01fe8d2313fd597
+/agent-note-liveshare-sharing-a-moa-session-with-a-colleague/decision/how-shared-work-stays-inside-its-grant:
+  en: 9a824903c1fd3ed4
+  zh: a45f208a3d5cadf8
+/agent-note-liveshare-sharing-a-moa-session-with-a-colleague/decision/keeping-one-branch-across-retries:
+  en: 6b0369dafe34a5aa
+  zh: aea9465216204122
+/agent-note-liveshare-sharing-a-moa-session-with-a-colleague/decision/who-the-owner-is:
+  en: 114d2b828f6426d2
+  zh: 3c214162bfcafd04
+/agent-note-liveshare-sharing-a-moa-session-with-a-colleague/decision/what-the-reader-sees-at-the-top:
+  en: 8cc34e6a221bc99b
+  zh: 83da34ad2c644c6b
+/agent-note-liveshare-sharing-a-moa-session-with-a-colleague/decision/when-the-connection-breaks:
+  en: 36ee6e090797806b
+  zh: 21809a0cf990d905
+/agent-note-liveshare-sharing-a-moa-session-with-a-colleague/decision/how-the-served-page-is-exercised:
+  en: d9cbb8277862587c
+  zh: 867fa6c4db95d09c
+/agent-note-liveshare-sharing-a-moa-session-with-a-colleague/decision/what-the-package-exposes:
+  en: 3300851afea1cd99
+  zh: 6636c6ea1c7c38d0
+/agent-note-liveshare-sharing-a-moa-session-with-a-colleague/alternatives-considered:
+  en: 2daeba6e763383e4
+  zh: fe0fe3f7f4d546e7
+/agent-note-liveshare-sharing-a-moa-session-with-a-colleague/verification:
+  en: 6a34da342a881178
+  zh: d9d32304f2bfb8ca
+/agent-note-liveshare-sharing-a-moa-session-with-a-colleague/consequences:
+  en: a3cadaf1df6e302f
+  zh: f19cc610d8511bfb

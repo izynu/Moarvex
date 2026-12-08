@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/client-ui-connectors/README.md
+/:
+  en: 53fcef4106f14e35
+  zh: 0018d05f662cdb2d
+/moarvex-client-ui-connectors:
+  en: 5fd5fa798713c0f0
+  zh: 4e44238722d3db46
+/moarvex-client-ui-connectors/summary:
+  en: 47f065f747450027
+  zh: 3960efeae6542841
+/moarvex-client-ui-connectors/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: b00dddf4c88f0a45
+/moarvex-client-ui-connectors/use-this-package:
+  en: 1f92b5d122f09c24
+  zh: 77637c467d12f918
+/moarvex-client-ui-connectors/understand-the-implementation:
+  en: 19e38e516d1abd44
+  zh: 7a4c13a60bc0e293
+/moarvex-client-ui-connectors/further-exploration:
+  en: 7ead426e677e04d7
+  zh: d59c7a73113d5ef1
+/moarvex-client-ui-connectors/model-experience:
+  en: 2c82681f5770a65e
+  zh: 1d607646f8015514
+/moarvex-client-ui-connectors/model-experience/kv-cache-effect:
+  en: f1a8f4f10de41f38
+  zh: 548902beba6075c6
+/moarvex-client-ui-connectors/known-limitations-and-deferred-work:
+  en: f47997b5cf64b696
+  zh: 30bd083655a778e4
+/moarvex-client-ui-connectors/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

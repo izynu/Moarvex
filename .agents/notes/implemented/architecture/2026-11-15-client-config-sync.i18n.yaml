@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for 2026-11-15-client-config-sync.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-15-client-config-sync.md
+/agent-note-browser-plugin-configuration-sync:
+  en: 2270e002037ec505
+  zh: 9859823e3ee09b4e
+/agent-note-browser-plugin-configuration-sync/problem:
+  en: 97b77a187af8053c
+  zh: 854d13ddef43cace
+/agent-note-browser-plugin-configuration-sync/decision:
+  en: a15c7c13f167e5ac
+  zh: a15c7c13f167e5ac
+/agent-note-browser-plugin-configuration-sync/decision/design-principles:
+  en: b5b535de37810280
+  zh: b5c4c6fb8f93f1a8
+/agent-note-browser-plugin-configuration-sync/decision/plugin-authoring:
+  en: 0f2fc2249f5edb7b
+  zh: b0eef251eb02d995
+/agent-note-browser-plugin-configuration-sync/decision/ownership:
+  en: d8ff939b3844ca16
+  zh: 13095fc782b72cea
+/agent-note-browser-plugin-configuration-sync/decision/ordering:
+  en: 5de9319764101262
+  zh: 4a5c5c417cf36d8e
+/agent-note-browser-plugin-configuration-sync/decision/push-order:
+  en: 5714f023a439e068
+  zh: 5d5ec5d5847fb2d4
+/agent-note-browser-plugin-configuration-sync/decision/delivery:
+  en: 1a4d442d8eb3d201
+  zh: 7de5fcce16d4689b
+/agent-note-browser-plugin-configuration-sync/decision/push-channel:
+  en: bdcb8909671ab229
+  zh: 0d89cbd649a3c98e
+/agent-note-browser-plugin-configuration-sync/decision/scope-existing-uses-the-mechanism-can-absorb:
+  en: 5997490fd3f5f1aa
+  zh: d6d8e5d562fda954
+/agent-note-browser-plugin-configuration-sync/verification:
+  en: b7ab56a86ef63b85
+  zh: b5fc8aae610659fc
+/agent-note-browser-plugin-configuration-sync/alternatives-considered:
+  en: ea375ab831b8b139
+  zh: cd5884aa9906ce0a
+/agent-note-browser-plugin-configuration-sync/consequences:
+  en: f85e3339246a9f84
+  zh: 11cbff9deeb78f88

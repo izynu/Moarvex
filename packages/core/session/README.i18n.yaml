@@ -1,0 +1,94 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/core/session/README.md
+/:
+  en: 3ba67a61c213525d
+  zh: c48d261299fc212a
+/moarvex-session:
+  en: a762c62914248d38
+  zh: 27e29bf3dc5ecc1e
+/moarvex-session/summary:
+  en: 65ded732e156f227
+  zh: 89263ddba0644ade
+/moarvex-session/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-session/use-this-package:
+  en: 067708ec387fc6c2
+  zh: ec947b8be265ca39
+/moarvex-session/use-this-package/when-to-use-it:
+  en: 1c33311ff946bf11
+  zh: 9c2c6446d424abc7
+/moarvex-session/use-this-package/entry-points:
+  en: aa6dd7b26930ba6f
+  zh: 4b6c3c01aaa5686d
+/moarvex-session/use-this-package/event-types-and-the-log-format:
+  en: 54ed3460202db953
+  zh: b027c510a308be08
+/moarvex-session/use-this-package/identify-sessions-and-log-positions:
+  en: a1ca3c7bf9ab4697
+  zh: 0409fbb13defe3a9
+/moarvex-session/use-this-package/narrow-events-with-type-guards:
+  en: 6610a7274c5f1807
+  zh: fd49a393cc0ee1d9
+/moarvex-session/use-this-package/validate-events-headers-and-seeds:
+  en: 5d4cddb59172239e
+  zh: 8545beeb50a9e685
+/moarvex-session/use-this-package/derived-history:
+  en: 86b3f0f54c1f6cea
+  zh: 3f209db2b00b079a
+/moarvex-session/use-this-package/build-a-fork-seed:
+  en: 36d9e66463d02b93
+  zh: 3b4a2c2459add801
+/moarvex-session/use-this-package/close-an-interrupted-turn:
+  en: 99806e069a9d0dc8
+  zh: 871ba8e98cd26f67
+/moarvex-session/use-this-package/encode-sequence-ranges:
+  en: 81c7b88505effce6
+  zh: 2bafb34f9ea6262d
+/moarvex-session/use-this-package/known-event-types:
+  en: 10c4d5d9652bea2c
+  zh: 8d883f1ec984dcf6
+/moarvex-session/understand-the-implementation:
+  en: ce7e776e9d516bdb
+  zh: 59d2751743db7795
+/moarvex-session/understand-the-implementation/design-concept:
+  en: ac7b6507ceac31d2
+  zh: 5ca4e55ee9a31b8f
+/moarvex-session/understand-the-implementation/interfaces-and-classes:
+  en: 2d65b466c10410fb
+  zh: d992488113ce09d8
+/moarvex-session/understand-the-implementation/request-headers:
+  en: f7826ed90ae23423
+  zh: 17cbff12ecafe2c6
+/moarvex-session/understand-the-implementation/source-map:
+  en: ac0b4e26bdd8ef74
+  zh: 9db07b5272ccc4dd
+/moarvex-session/understand-the-implementation/shared-recovery:
+  en: d0118e7b79cb5e74
+  zh: 8586639555759b92
+/moarvex-session/further-exploration:
+  en: 2bf2731dff94f3dc
+  zh: ee93524c6a7e4136
+/moarvex-session/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-session/model-experience/tool-result-recovery-and-fork-results:
+  en: 9c2efc3e9064e3c4
+  zh: 9a7783991b322750
+/moarvex-session/model-experience/tool-result-recovery-and-fork-results/what-the-model-sees:
+  en: d15c350efc66e832
+  zh: b769ba23dbb374e7
+/moarvex-session/model-experience/tool-result-recovery-and-fork-results/token-effect:
+  en: 1339facbd3d7cee0
+  zh: 9d392a053ef90032
+/moarvex-session/model-experience/tool-result-recovery-and-fork-results/kv-cache-effect:
+  en: f5d5f97a153f7c70
+  zh: b84ef7f75f2e25d0
+/moarvex-session/known-limitations-and-deferred-work:
+  en: 2132ebe08e86b495
+  zh: cbaca508f76aafe0
+/moarvex-session/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

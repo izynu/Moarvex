@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-sidebar-browser/README.md
+/:
+  en: aceaa4f1e64f54b1
+  zh: 0f43a543e01f0778
+/moarvex-client-ui-sidebar-browser:
+  en: 1c0110a9e53951e1
+  zh: d2d975dfc3c29e79
+/moarvex-client-ui-sidebar-browser/summary:
+  en: 6da22559ff372e95
+  zh: 8ad8f2b4ed655878
+/moarvex-client-ui-sidebar-browser/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: de4a2a92773d135e
+/moarvex-client-ui-sidebar-browser/use-this-package:
+  en: 4bfb9299cb4d68fb
+  zh: 39ef49ff774f9c79
+/moarvex-client-ui-sidebar-browser/use-this-package/when-to-choose-it:
+  en: 6c621200d0c839fc
+  zh: 40de44b215323e9a
+/moarvex-client-ui-sidebar-browser/use-this-package/minimal-configuration:
+  en: 163939821ce80155
+  zh: a66e8b863f92a3ca
+/moarvex-client-ui-sidebar-browser/understand-the-implementation:
+  en: 42b15ac6321706aa
+  zh: e15901d8462ec7c7
+/moarvex-client-ui-sidebar-browser/understand-the-implementation/protocol-policy:
+  en: 30425ed961833a06
+  zh: eea38b064e6f8cbc
+/moarvex-client-ui-sidebar-browser/understand-the-implementation/iframe-carrier:
+  en: 6b6d57c253d80788
+  zh: f101c9b06c9485b7
+/moarvex-client-ui-sidebar-browser/understand-the-implementation/controller:
+  en: 6ddc24ffe34846cd
+  zh: aa81157d18f850cd
+/moarvex-client-ui-sidebar-browser/further-exploration:
+  en: 5207a3cc9c6fccc5
+  zh: d60433ff852438a9
+/moarvex-client-ui-sidebar-browser/model-experience:
+  en: 69e711858e7d9ebc
+  zh: d84610491e69a35b
+/moarvex-client-ui-sidebar-browser/model-experience/kv-cache-effect:
+  en: e17a5fd3d5405745
+  zh: db957a16dddce770
+/moarvex-client-ui-sidebar-browser/known-limitations-and-deferred-work:
+  en: 307604babbe74f38
+  zh: 7d7a5aa4b99964d0
+/moarvex-client-ui-sidebar-browser/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

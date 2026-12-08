@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for 2026-08-27-todo-update-reminder.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-08-27-todo-update-reminder.md
+/agent-note-todo-update-reminders-from-durable-session-history:
+  en: 6113819f69143e02
+  zh: 209cd442c22a2c6a
+/agent-note-todo-update-reminders-from-durable-session-history/problem:
+  en: dd60edf7a13da77a
+  zh: 3004e0f59d21c643
+/agent-note-todo-update-reminders-from-durable-session-history/decision:
+  en: 1861ab2203f086bb
+  zh: 0418590e58d72209
+/agent-note-todo-update-reminders-from-durable-session-history/scheduling-authority:
+  en: 820e3cc6e20f7113
+  zh: 2ebd669533fdf332
+/agent-note-todo-update-reminders-from-durable-session-history/model-context:
+  en: fcc138d67da7d857
+  zh: 4ff7bf8d85debbd5
+/agent-note-todo-update-reminders-from-durable-session-history/package-ownership:
+  en: d98f05b150cfea81
+  zh: 9668f61cf4ba6fd9
+/agent-note-todo-update-reminders-from-durable-session-history/verification:
+  en: 451a228b5ad26d04
+  zh: de41b368ef25130f
+/agent-note-todo-update-reminders-from-durable-session-history/alternatives-considered:
+  en: 710f1e8178a53141
+  zh: 937c4ce01d998654
+/agent-note-todo-update-reminders-from-durable-session-history/consequences:
+  en: 8c7e42284bf8e0c6
+  zh: 012bdb69248c27ee

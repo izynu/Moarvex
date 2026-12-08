@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-10-28-im-shared-session-minimal-plane.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/simplification/2026-10-28-im-shared-session-minimal-plane.md
+/agent-note-im-runs-one-shared-session-as-an-experimental-bundle:
+  en: a7d9d50193cdc63c
+  zh: 3bbc1cae3ad1cc91
+/agent-note-im-runs-one-shared-session-as-an-experimental-bundle/problem:
+  en: f1fd35ae3850ace8
+  zh: e4c5d888ca61f485
+/agent-note-im-runs-one-shared-session-as-an-experimental-bundle/decision:
+  en: 35b511b00b510623
+  zh: 0f43b99c5607f063
+/agent-note-im-runs-one-shared-session-as-an-experimental-bundle/alternatives-considered:
+  en: f69d9b88134b2c49
+  zh: bcd00d168e4c20be
+/agent-note-im-runs-one-shared-session-as-an-experimental-bundle/consequences:
+  en: 0becd98ab7b0162c
+  zh: 4c68b977891c07a6

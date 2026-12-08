@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-09-09-web-sidebar-terminal.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-09-09-web-sidebar-terminal.md
+/agent-note-web-sidebar-terminals:
+  en: 5b84a3817693e394
+  zh: 03216bc231d9f3b5
+/agent-note-web-sidebar-terminals/problem:
+  en: 71813b1cb1f750ba
+  zh: 64d2b999933ccd98
+/agent-note-web-sidebar-terminals/decision:
+  en: b83e01162f3d582d
+  zh: b087ca68878ac883
+/agent-note-web-sidebar-terminals/alternatives-considered:
+  en: 98d07b8b961c588b
+  zh: 20178d5f789747f8
+/agent-note-web-sidebar-terminals/consequences:
+  en: b4b5d040ca62b461
+  zh: 0bcdf244446914c3
+/agent-note-web-sidebar-terminals/related:
+  en: 36ec515663f344f4
+  zh: a25b844b969f2055

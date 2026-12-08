@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/ssh/sandbox-ssh/README.md
+/:
+  en: 222090dbd09cc030
+  zh: 24e479b8ff87e6d4
+/moarvex-sandbox-ssh:
+  en: cae4ae1b3208a0dc
+  zh: b2c09e3ec20e6274
+/moarvex-sandbox-ssh/summary:
+  en: e7c61364f09b8e48
+  zh: 5f14b65307a66d2d
+/moarvex-sandbox-ssh/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 725b47765ee8f30b
+/moarvex-sandbox-ssh/use-this-package:
+  en: f692eb7f1dabc461
+  zh: 5e301344a561d34e
+/moarvex-sandbox-ssh/understand-the-implementation:
+  en: b4c1c32707dc9f7e
+  zh: 33a0b69e312aa80d
+/moarvex-sandbox-ssh/further-exploration:
+  en: 270799e3354cf38f
+  zh: c6dd74bd1eb569f7
+/moarvex-sandbox-ssh/model-experience:
+  en: 586c0afcf6a3097d
+  zh: 4723c59f600a3b04
+/moarvex-sandbox-ssh/model-experience/kv-cache-effect:
+  en: 21f304c66e5ba98b
+  zh: 18185d5b164f8216
+/moarvex-sandbox-ssh/known-limitations-and-deferred-work:
+  en: 916d7c0e971765bb
+  zh: 56d347094c07bc5d
+/moarvex-sandbox-ssh/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for 2026-11-25-desktop-channel-convergence-and-decoupled-publishing.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-25-desktop-channel-convergence-and-decoupled-publishing.md
+/agent-note-converge-desktop-update-channels-on-stable-and-decouple-target-publication:
+  en: db59d3ea7becffc0
+  zh: 2b6d3d1bcb1ffaf4
+/agent-note-converge-desktop-update-channels-on-stable-and-decouple-target-publication/problem:
+  en: 62ce0dc6f6370dc0
+  zh: 21d1ced3b1baeb94
+/agent-note-converge-desktop-update-channels-on-stable-and-decouple-target-publication/decision:
+  en: e73323b402e0e2d5
+  zh: bc97d4ec3ce8218e
+/agent-note-converge-desktop-update-channels-on-stable-and-decouple-target-publication/channel-vocabulary-and-feed-routing:
+  en: 56c1a65a719525ab
+  zh: cad736d923cce53d
+/agent-note-converge-desktop-update-channels-on-stable-and-decouple-target-publication/deferred:
+  en: 2cf16cbb5f4176ae
+  zh: 9f2c306b105bcce6
+/agent-note-converge-desktop-update-channels-on-stable-and-decouple-target-publication/alternatives-considered:
+  en: 53336dfa11ee0553
+  zh: a72eaaf605f3c314
+/agent-note-converge-desktop-update-channels-on-stable-and-decouple-target-publication/consequences:
+  en: d1b81e6d630743e2
+  zh: 578156a727d781a0

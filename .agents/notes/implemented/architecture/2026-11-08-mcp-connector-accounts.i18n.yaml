@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-08-mcp-connector-accounts.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-08-mcp-connector-accounts.md
+/agent-note-mcp-connector-accounts-in-the-connector-account-registry:
+  en: be718e1879cb0329
+  zh: a54005332d5da228
+/agent-note-mcp-connector-accounts-in-the-connector-account-registry/problem:
+  en: ee6898d0198b69ad
+  zh: 45f852b4444f2848
+/agent-note-mcp-connector-accounts-in-the-connector-account-registry/decision:
+  en: 4c6b291226296dd0
+  zh: ac426e28764606c8
+/agent-note-mcp-connector-accounts-in-the-connector-account-registry/alternatives-considered:
+  en: ea0d8d3b860e71c0
+  zh: c13edc74b4b96ade
+/agent-note-mcp-connector-accounts-in-the-connector-account-registry/consequences:
+  en: c90b9de7c3b4e662
+  zh: 7e126b5ac0f3e59e

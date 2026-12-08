@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-10-25-im-storage-unit-identity.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-25-im-storage-unit-identity.md
+/agent-note-im-storage-unit-identity-in-v4:
+  en: dbafd3dc5edff498
+  zh: 707efc6cf76325d7
+/agent-note-im-storage-unit-identity-in-v4/problem:
+  en: c7e0c8ec8ec32aa3
+  zh: 66f5cadecd034a40
+/agent-note-im-storage-unit-identity-in-v4/decision:
+  en: bb21e01ff613b3fb
+  zh: 8a6c7a132541ff85
+/agent-note-im-storage-unit-identity-in-v4/alternatives-considered:
+  en: c6e18047495edad9
+  zh: 222c5a51e01d97d2
+/agent-note-im-storage-unit-identity-in-v4/consequences:
+  en: 22c3ec8743e3915c
+  zh: f00b7bfa4add6960

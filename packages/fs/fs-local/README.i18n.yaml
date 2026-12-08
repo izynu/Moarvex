@@ -1,0 +1,61 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/fs/fs-local/README.md
+/:
+  en: ce32f58ec51489e8
+  zh: d12c4665bd72e452
+/moarvex-fs-local:
+  en: d2db596206fc66fd
+  zh: 437808f67054086e
+/moarvex-fs-local/summary:
+  en: 32e6d992c59ea066
+  zh: 7bb98ba2da3c0cf6
+/moarvex-fs-local/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-fs-local/use-this-package:
+  en: 225f4acaf2969341
+  zh: d395493fb335ed52
+/moarvex-fs-local/use-this-package/when-to-choose-it:
+  en: 8dc74941b7edb90e
+  zh: 6c6d99699b7d4e20
+/moarvex-fs-local/use-this-package/minimal-configuration:
+  en: e89d294a465710e3
+  zh: a228861dd1170071
+/moarvex-fs-local/use-this-package/what-you-can-do:
+  en: 9712cee2318b14ef
+  zh: 6390e84ab1e3030f
+/moarvex-fs-local/understand-the-implementation:
+  en: 6ffc93e09381bd3d
+  zh: 57c3192c26a080ef
+/moarvex-fs-local/understand-the-implementation/design-concept:
+  en: 197876fc5f05cdc3
+  zh: a6e7a9eb921d394b
+/moarvex-fs-local/understand-the-implementation/source-map:
+  en: 34b9c35e129bc770
+  zh: a60a756d7a8d5216
+/moarvex-fs-local/understand-the-implementation/write-path:
+  en: eefa5c3b69af4614
+  zh: d5ac6b2e14efe268
+/moarvex-fs-local/understand-the-implementation/edit-path:
+  en: 1e130ab16c931821
+  zh: b3690b8e13292027
+/moarvex-fs-local/understand-the-implementation/ownership-and-invariants:
+  en: 495aebadf3fd38be
+  zh: 246dcd4d5ad9a499
+/moarvex-fs-local/further-exploration:
+  en: 0e347cce724aa9cc
+  zh: 388cbee5d0594817
+/moarvex-fs-local/model-experience:
+  en: 6c846167bd45dee8
+  zh: 1e7bcdd9d1d8958e
+/moarvex-fs-local/model-experience/kv-cache-effect:
+  en: 40294c1c31b74824
+  zh: 0857e9b4dd363e0a
+/moarvex-fs-local/known-limitations-and-deferred-work:
+  en: 653e3d81d6a5f82d
+  zh: 633f47afeb0da9ba
+/moarvex-fs-local/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

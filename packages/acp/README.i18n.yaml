@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/acp/README.md
+/:
+  en: 911abc3a94d688a1
+  zh: 1d7f8c7aa14c5767
+/acp-agent-client-protocol-automation:
+  en: afd10f23e277d015
+  zh: 78023cab35f147b2
+/acp-agent-client-protocol-automation/summary:
+  en: d7ff7fc55e586fe8
+  zh: 91e72b353067aa71
+/acp-agent-client-protocol-automation/table-of-contents:
+  en: 1eb35b015a6c423f
+  zh: a8a3dceee2c9e943
+/acp-agent-client-protocol-automation/packages:
+  en: 44126880998b726b
+  zh: 15dfb25d463b5cf9
+/acp-agent-client-protocol-automation/related-documentation:
+  en: a975119e17665659
+  zh: 2808f74b30c746b2
+/acp-agent-client-protocol-automation/dev-note:
+  en: b75c8458928b72b9
+  zh: 003ba4e17b4b5269

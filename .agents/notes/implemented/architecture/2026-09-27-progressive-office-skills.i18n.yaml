@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-09-27-progressive-office-skills.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-27-progressive-office-skills.md
+/agent-note-progressive-office-skills-with-ordinary-shell-execution:
+  en: 167e0da7efe3e11b
+  zh: 1fddf1b4c4029956
+/agent-note-progressive-office-skills-with-ordinary-shell-execution/problem:
+  en: a9984a594cdac98d
+  zh: 38768e7699bc8d39
+/agent-note-progressive-office-skills-with-ordinary-shell-execution/decision:
+  en: 7b15bb649236fe1d
+  zh: 26864fcd2e7adc32
+/agent-note-progressive-office-skills-with-ordinary-shell-execution/alternatives-considered:
+  en: f5f4ceb90803b612
+  zh: f8198144674c007f
+/agent-note-progressive-office-skills-with-ordinary-shell-execution/consequences:
+  en: cc3e5d02d9a76c92
+  zh: 0fcef04a4ebeded4

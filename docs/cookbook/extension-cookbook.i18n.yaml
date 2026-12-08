@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for extension-cookbook.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cookbook/extension-cookbook.md
+/cookbook-extension-plugin-shapes:
+  en: 1073b26e6ff4580f
+  zh: e07e0b6a9a4518e1
+/cookbook-extension-plugin-shapes/a-tool-plugin:
+  en: 902b4be307fb38b9
+  zh: 90a33eb252a6b416
+/cookbook-extension-plugin-shapes/a-hook-plugin-permission-gate-example:
+  en: a3a351ba9f68ca87
+  zh: 6c8ea722d7ba35f6
+/cookbook-extension-plugin-shapes/a-ui-plugin:
+  en: 0bb53bcd101bf593
+  zh: 958caf6b553bd94e
+/cookbook-extension-plugin-shapes/an-external-protocol-driver:
+  en: 49487fad86d0171a
+  zh: 7387252666d35309
+/cookbook-extension-plugin-shapes/a-forge-review-extension:
+  en: 52c696fbfb65f7f1
+  zh: fba8aaf602878b4e
+/cookbook-extension-plugin-shapes/runnable-wirings:
+  en: d2bd568ee9686ae0
+  zh: f4fdf38620eb8b0c
+/cookbook-extension-plugin-shapes/the-feature-mechanism-map:
+  en: 15061ee5f8dd8008
+  zh: fc6fa366593e73ca

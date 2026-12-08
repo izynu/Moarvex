@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-11-liveshare-owner-state-host-claim.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-11-11-liveshare-owner-state-host-claim.md
+/agent-note-one-host-claims-the-liveshare-owner-state:
+  en: 183863333c0ac758
+  zh: 2353b7554b6f0ae8
+/agent-note-one-host-claims-the-liveshare-owner-state/problem:
+  en: 3953b6448f61bdf3
+  zh: 85d310f3bd447b89
+/agent-note-one-host-claims-the-liveshare-owner-state/decision:
+  en: 9a1e67fbecfe5e34
+  zh: 84e24df04f8d01c7
+/agent-note-one-host-claims-the-liveshare-owner-state/alternatives-considered:
+  en: 8a8795de0604cce9
+  zh: bf6dd671ef2b4789
+/agent-note-one-host-claims-the-liveshare-owner-state/consequences:
+  en: 640ef0481601084f
+  zh: 5f0ee6abc49f2e15

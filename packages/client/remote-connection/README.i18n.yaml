@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/remote-connection/README.md
+/:
+  en: da9b40b15dbf1306
+  zh: 67fcfed98a961f88
+/moarvex-client-remote-connection:
+  en: f8a00356a6f745eb
+  zh: 48ddda0044f361a0
+/moarvex-client-remote-connection/summary:
+  en: 6f43444b88f0b1ac
+  zh: 46cf92c078350c5e
+/moarvex-client-remote-connection/table-of-contents:
+  en: cb4114e511d9a1bb
+  zh: e114ec11dac86de9
+/moarvex-client-remote-connection/use-this-package:
+  en: b559923d135a3af7
+  zh: 8e933989185c0d35
+/moarvex-client-remote-connection/authentication-and-failures:
+  en: d6ffc4c8d0707320
+  zh: 1cd805ad9bfe0c16
+/moarvex-client-remote-connection/pairing-requests:
+  en: 12c2f2f3d6eabc6a
+  zh: e15ea18b591f0c60
+/moarvex-client-remote-connection/add-settings-options:
+  en: 09cb4d0c453e394c
+  zh: f6a438da3e471ffa
+/moarvex-client-remote-connection/replace-the-settings-panel:
+  en: bd587e062413f32d
+  zh: 8f6249e76d682904
+/moarvex-client-remote-connection/further-exploration:
+  en: 31bbad84f46bc2da
+  zh: c8c6a8693d4a36d7
+/moarvex-client-remote-connection/model-experience:
+  en: 2c60f5547f835f44
+  zh: 47ade6e0a0b55b15
+/moarvex-client-remote-connection/model-experience/kv-cache-effect:
+  en: 4f912e6f343086de
+  zh: e5435b3281ad1820
+/moarvex-client-remote-connection/known-limitations-and-deferred-work:
+  en: 4d3a1aa37bd7b9b5
+  zh: 3de7b0d55b80afea
+/moarvex-client-remote-connection/known-limitations-and-deferred-work/dev-note:
+  en: b836f01bd0bceb4a
+  zh: 25e979141fbe5501

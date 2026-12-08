@@ -1,0 +1,88 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/connector/wecom/README.md
+/:
+  en: 61517a3b25e2a2c5
+  zh: 55ef5e89541516e0
+/moarvex-wecom:
+  en: feb7217de14d297f
+  zh: dc07ca8550139124
+/moarvex-wecom/summary:
+  en: dd109479ea52a769
+  zh: c595d129bc1f562e
+/moarvex-wecom/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-wecom/use-this-package:
+  en: bbff250eba0f1b89
+  zh: 0a618f05cc88ee2b
+/moarvex-wecom/use-this-package/install-into-a-profile:
+  en: 6227d6e43ec8c108
+  zh: 48e0f252de253d14
+/moarvex-wecom/use-this-package/what-you-get:
+  en: efd5f31398deef4a
+  zh: e4ebd5b67e87b129
+/moarvex-wecom/use-this-package/authorization-operations:
+  en: da0a21c070d59a93
+  zh: 4020cf07cbefcd2e
+/moarvex-wecom/use-this-package/configure:
+  en: 6edf836b4245d1ca
+  zh: 3d820b524ea99df9
+/moarvex-wecom/understand-the-implementation:
+  en: bf5f42764ab97602
+  zh: bbf999f54e96519e
+/moarvex-wecom/further-exploration:
+  en: ca13e59fc82b7726
+  zh: 41a58d20a14ef396
+/moarvex-wecom/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-wecom/model-experience/skill-catalog-entries:
+  en: 7265024b55daf9ef
+  zh: 3447e587c56a25d6
+/moarvex-wecom/model-experience/skill-catalog-entries/what-the-model-sees:
+  en: 92eb47194f3c8cc3
+  zh: b9cfda74948e4b1a
+/moarvex-wecom/model-experience/skill-catalog-entries/token-effect:
+  en: 5c0018a8ae3cd3d3
+  zh: 341e13c2f26125be
+/moarvex-wecom/model-experience/skill-catalog-entries/kv-cache-effect:
+  en: ce9139edf3309f2b
+  zh: bca06594b3e557e5
+/moarvex-wecom/model-experience/loaded-skill-body:
+  en: 8955ac196848e69f
+  zh: 54aa7db097eafd3c
+/moarvex-wecom/model-experience/loaded-skill-body/what-the-model-sees:
+  en: 379cb5eb5f2c3b51
+  zh: e42fbe9a06ce4254
+/moarvex-wecom/model-experience/loaded-skill-body/token-effect:
+  en: 1ed287a86abbc585
+  zh: 5d55a6fd61786866
+/moarvex-wecom/model-experience/loaded-skill-body/kv-cache-effect:
+  en: 1f6b842a95e14ce4
+  zh: 0d57cdec5e828828
+/moarvex-wecom/model-experience/cli-path:
+  en: b5fed52af6c0d771
+  zh: 25b7aa5297583030
+/moarvex-wecom/model-experience/cli-path/what-the-model-sees:
+  en: 16e4d448aa6306a4
+  zh: 1c8c480a7873e9d8
+/moarvex-wecom/model-experience/cli-path/what-the-model-sees/runtime-context-entry:
+  en: c91314832f78f460
+  zh: aac156ea0b5b816a
+/moarvex-wecom/model-experience/cli-path/what-the-model-sees/runtime-context-entry-on-windows:
+  en: 54f899bbaf7ed198
+  zh: 31256473a192427b
+/moarvex-wecom/model-experience/cli-path/token-effect:
+  en: 2caf581d193f3dba
+  zh: 3b5e94d4cc69ca3b
+/moarvex-wecom/model-experience/cli-path/kv-cache-effect:
+  en: 3697d00addea159f
+  zh: f194c6b014b355ca
+/moarvex-wecom/known-limitations-and-deferred-work:
+  en: c256f8b31db1d307
+  zh: 46f47d27f43ea5bb
+/moarvex-wecom/known-limitations-and-deferred-work/dev-note:
+  en: 71cc23fc507e649e
+  zh: 3dbd0498845467cc

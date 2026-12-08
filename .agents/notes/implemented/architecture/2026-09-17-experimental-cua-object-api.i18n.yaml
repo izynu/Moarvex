@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-09-17-experimental-cua-object-api.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-17-experimental-cua-object-api.md
+/agent-note-native-cua-objects-independent-of-evaluator-ownership:
+  en: f11b1d089d566351
+  zh: ececffcc83ce96e8
+/agent-note-native-cua-objects-independent-of-evaluator-ownership/problem:
+  en: a22ddcfb339e503d
+  zh: a1f4fadb46fce1e7
+/agent-note-native-cua-objects-independent-of-evaluator-ownership/decision:
+  en: 81c7f0216a0827f2
+  zh: 05a1285b94ca42b2
+/agent-note-native-cua-objects-independent-of-evaluator-ownership/alternatives-considered:
+  en: f2bb7165b7c168a0
+  zh: e6234e3464d971ee
+/agent-note-native-cua-objects-independent-of-evaluator-ownership/consequences:
+  en: 41b993cecf4cd21a
+  zh: 20996fb9a3b37658

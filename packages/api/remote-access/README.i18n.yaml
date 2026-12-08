@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/api/remote-access/README.md
+/:
+  en: bbd88553f12d4f3d
+  zh: c5fa4ac3f9746170
+/moarvex-api-remote-access:
+  en: 0a32bfcdfdc1d41f
+  zh: e2f91f6455cf184e
+/moarvex-api-remote-access/summary:
+  en: 897314344f6001ee
+  zh: d5a6f195089c3c65
+/moarvex-api-remote-access/table-of-contents:
+  en: a18ecc232e3c3933
+  zh: b8e43580403f6d77
+/moarvex-api-remote-access/host-service-remoteaccessservice-ctx-key-remoteaccess:
+  en: 52566ce5320baf3a
+  zh: c4ec8762677a029e
+/moarvex-api-remote-access/client-face:
+  en: 841e14df4c09c696
+  zh: dc4b12ceaea7447b
+/moarvex-api-remote-access/model-experience:
+  en: 8b07250cecacd3aa
+  zh: d28ab93980bdcdad
+/moarvex-api-remote-access/model-experience/kv-cache-effect:
+  en: 60835eca1cee4e0e
+  zh: 3b5579ceccd5b5e7
+/moarvex-api-remote-access/known-limitations-and-deferred-work:
+  en: 66b483bf5144ac46
+  zh: 84bde5e0b1af270b
+/moarvex-api-remote-access/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

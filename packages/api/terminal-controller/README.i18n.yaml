@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/api/terminal-controller/README.md
+/:
+  en: 6a19f6d3fdfe0db2
+  zh: a361afe6b8cd3010
+/moarvex-api-terminal-controller:
+  en: 9e5007653afb6227
+  zh: 47c96fa724fe7da7
+/moarvex-api-terminal-controller/summary:
+  en: f04d18466b6983c2
+  zh: 57d1b3c45c8b2ee5
+/moarvex-api-terminal-controller/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 1fa9a72d1ee045cc
+/moarvex-api-terminal-controller/use-this-package:
+  en: a93e6a386faa593a
+  zh: 8c7c80871321d3a3
+/moarvex-api-terminal-controller/use-this-package/agent-terminals:
+  en: 645eec91f64a2dc3
+  zh: 505b2bfa59076749
+/moarvex-api-terminal-controller/understand-the-implementation:
+  en: 4cd86b23c6789082
+  zh: 2803e2d37f3da1e5
+/moarvex-api-terminal-controller/further-exploration:
+  en: 5450014353e1f1de
+  zh: 91e953f9af28c466
+/moarvex-api-terminal-controller/model-experience:
+  en: ec2562d724362598
+  zh: e351f33eec349b1d
+/moarvex-api-terminal-controller/model-experience/kv-cache-effect:
+  en: baeb16690418f7a6
+  zh: bb4eea365b773b3e
+/moarvex-api-terminal-controller/known-limitations-and-deferred-work:
+  en: 851bbbbedce2c4e5
+  zh: f784719f8c57ba47
+/moarvex-api-terminal-controller/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 7aeea62eda52b83b

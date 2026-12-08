@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/core/session-data/README.md
+/:
+  en: f39f447d6683d739
+  zh: 7f6ae03d5d86eccb
+/moarvex-session-data:
+  en: 63e932270180f84f
+  zh: c09b8c5f5cd6b0e5
+/moarvex-session-data/summary:
+  en: 7df3c8184248e21f
+  zh: b8dcdf36676b0c64
+/moarvex-session-data/table-of-contents:
+  en: 80b31a934611cb4a
+  zh: 05f3f7f9cb2fd881
+/moarvex-session-data/use-this-package:
+  en: bbff250eba0f1b89
+  zh: 0a618f05cc88ee2b
+/moarvex-session-data/use-this-package/when-to-use-it:
+  en: 652e133d8811cedd
+  zh: 41bcb5d754da2e2c
+/moarvex-session-data/use-this-package/entry-point:
+  en: 53990f62bc1b94c5
+  zh: c936e127b4bea4d4
+/moarvex-session-data/use-this-package/read-only-and-writable-data:
+  en: fb62b8553daa8ce6
+  zh: 929c500bfdf78107
+/moarvex-session-data/use-this-package/evaluate-state-by-definition:
+  en: 515c4e7d443b2780
+  zh: f1f2f020613df8e1
+/moarvex-session-data/use-this-package/fork-child-data:
+  en: c1d56b09fcbab41c
+  zh: d9a7ecc283565979
+/moarvex-session-data/use-this-package/errors:
+  en: 0697d51bb20c5d49
+  zh: 8cbe42d42833430e
+/moarvex-session-data/use-this-package/module-augmentation:
+  en: 1c836b694bba1dbe
+  zh: 0dd4895fe3fd899a
+/moarvex-session-data/understand-the-implementation:
+  en: 267f0619f21be6d7
+  zh: 3276d40ae8d2db4b
+/moarvex-session-data/further-exploration:
+  en: 227db2f2da57551e
+  zh: 7e17a8f489d9c313
+/moarvex-session-data/known-limitations-and-deferred-work:
+  en: 08eff4636b849b5b
+  zh: 9bab93e1be86cb8a
+/moarvex-session-data/dev-note:
+  en: 5de1d6304e00c58f
+  zh: 3fee785f424f1018

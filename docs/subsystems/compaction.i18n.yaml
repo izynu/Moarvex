@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for compaction.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/compaction.md
+/compaction:
+  en: 710487b1a65bdf76
+  zh: 15bdf634474ecd41
+/compaction/the-compaction-session-events:
+  en: e4b9df4100ebb8ce
+  zh: fdf619fe27b964fa
+/compaction/image-offload:
+  en: 215abf85c700c24a
+  zh: 4289e6f854d89b35
+/compaction/compactionresult:
+  en: 9dde333b53c14f24
+  zh: 8959aafefc55f9a4
+/compaction/the-service:
+  en: b96dbdea03a3bb16
+  zh: 512d5916aae89c2f
+/compaction/tool-result-pruning-outcomes:
+  en: 27091b0a3d454575
+  zh: e22431e27e1349f2

@@ -1,0 +1,67 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/storage/storage/README.md
+/:
+  en: 8f04de41fc5df74d
+  zh: 966708180702ef43
+/moarvex-storage:
+  en: d9349924533ce11c
+  zh: a71830fc7c0f154b
+/moarvex-storage/summary:
+  en: db7465c382b67b9f
+  zh: 27699a50a20e59ed
+/moarvex-storage/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-storage/use-this-package:
+  en: 1328892ee0bc22ed
+  zh: a49eab5e48a7e70b
+/moarvex-storage/use-this-package/when-to-use-it:
+  en: 6e4ea48645af5d26
+  zh: cfe3e192216030d1
+/moarvex-storage/use-this-package/a-minimal-composition:
+  en: 92a41155490be53c
+  zh: 53ba61af96f4f540
+/moarvex-storage/use-this-package/what-you-get:
+  en: 240ae33969a3b666
+  zh: e9efb4a5d9a599e2
+/moarvex-storage/use-this-package/failures-and-recovery:
+  en: 6411cd97ec418495
+  zh: 087f64f5ea41bbfa
+/moarvex-storage/understand-the-implementation:
+  en: c0990f4e7806a4c4
+  zh: 5250e7b6a80653a4
+/moarvex-storage/understand-the-implementation/design-concept:
+  en: bbdc4833afb85dad
+  zh: 7494de01d5a4aecf
+/moarvex-storage/understand-the-implementation/the-backend-contract:
+  en: 13dc548fe3f42eb2
+  zh: 7be6fe403eee2288
+/moarvex-storage/understand-the-implementation/source-map:
+  en: 506e29aac47a1913
+  zh: b71dcbf4080e2c49
+/moarvex-storage/further-exploration:
+  en: 36dae35f934efd5c
+  zh: f3e92eed15252189
+/moarvex-storage/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-storage/model-experience/backend-and-form-registrations:
+  en: 28a0394f484bf87b
+  zh: 9a08192ffdbb8ac3
+/moarvex-storage/model-experience/backend-and-form-registrations/what-the-model-sees:
+  en: fda1261c4b916ad3
+  zh: f8f4974cbf427621
+/moarvex-storage/model-experience/backend-and-form-registrations/token-effect:
+  en: 5b83ac7ce1ea1346
+  zh: 04b7d01da48ec90d
+/moarvex-storage/model-experience/backend-and-form-registrations/kv-cache-effect:
+  en: 5126a2c239cb5913
+  zh: 0869bc380ea1dc1a
+/moarvex-storage/known-limitations-and-deferred-work:
+  en: 4b912580419728e8
+  zh: 5e73fb019a951b4b
+/moarvex-storage/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

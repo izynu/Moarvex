@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/host/authentication-desktop/README.md
+/:
+  en: 31484da58ba0fa12
+  zh: 1ba978273620bf0f
+/moarvex-host-authentication-desktop:
+  en: bf28290346ae87a1
+  zh: 48e8b504731042ae
+/moarvex-host-authentication-desktop/summary:
+  en: 2beda6371f4c6463
+  zh: afdb9ecabd6f3eb1
+/moarvex-host-authentication-desktop/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: f84d50f3f752145c
+/moarvex-host-authentication-desktop/use-this-package:
+  en: 88bcda125f1f198a
+  zh: a3483a12ace16166
+/moarvex-host-authentication-desktop/understand-the-implementation:
+  en: 54e735be43247a87
+  zh: 4c3eb89ce1865a21
+/moarvex-host-authentication-desktop/further-exploration:
+  en: 4940955797a2a149
+  zh: 90d903c083d8f028
+/moarvex-host-authentication-desktop/model-experience:
+  en: afca588fd56333d6
+  zh: 3b7c196ac96f56d9
+/moarvex-host-authentication-desktop/model-experience/kv-cache-effect:
+  en: bc510c5c25c0204f
+  zh: 55366b46ba23f1eb
+/moarvex-host-authentication-desktop/known-limitations-and-deferred-work:
+  en: be88a23eed13dc51
+  zh: 9b399741e8be49c3
+/moarvex-host-authentication-desktop/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

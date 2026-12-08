@@ -1,0 +1,51 @@
+{
+  "name": "@moarvex/session",
+  "description": "Session definitions for the Moarvex: types, constants, type guards, and validators; @moarvex/session-store provides ctx.sessions",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/core/session"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts",
+      "default": "./lib/types/types.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/scope": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/typert-protocol": "workspace:*",
+    "@moarvex/cordis": "workspace:~"
+  },
+  "dependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/util-values": "workspace:*"
+  }
+}

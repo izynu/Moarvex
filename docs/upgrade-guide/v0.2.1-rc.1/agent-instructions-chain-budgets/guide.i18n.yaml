@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.1-rc.1/agent-instructions-chain-budgets/guide.md
+/:
+  en: 4432a0fb646b5513
+  zh: bc9fd6583e666d72
+/size-maxbytes-of-moarvex-agent-instructions-per-instruction-chain:
+  en: f6107c3583c9bf3c
+  zh: 2c5f76814898eae3
+/size-maxbytes-of-moarvex-agent-instructions-per-instruction-chain/change:
+  en: 419a5b32c40006b5
+  zh: a64703a890f82e47
+/size-maxbytes-of-moarvex-agent-instructions-per-instruction-chain/migration:
+  en: 9df40bf927a0da7a
+  zh: b59b885a36f85f9a

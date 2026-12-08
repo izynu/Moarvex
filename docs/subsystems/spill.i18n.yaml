@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for spill.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/spill.md
+/spill-storage:
+  en: 3886240f8d6fcb00
+  zh: 225fab411039900f
+/spill-storage/the-save-request:
+  en: 05dd1d013c45ee55
+  zh: e2ba974827f47a54
+/spill-storage/the-result:
+  en: d858507fc030565b
+  zh: 23e5f6ca0f431d0a
+/spill-storage/the-service:
+  en: bc6db85f37ab7251
+  zh: 2ff080df47fb428a

@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for 2026-10-14-host-release-change-refresh-prompt.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-10-14-host-release-change-refresh-prompt.md
+/agent-note-prompt-to-reload-when-the-host-release-changes-instead-of-hot-replacing-across-releases:
+  en: d2e33766a210d0d2
+  zh: e4875d220830af8d
+/agent-note-prompt-to-reload-when-the-host-release-changes-instead-of-hot-replacing-across-releases/problem:
+  en: 3123a9fecf2ce2ea
+  zh: 3b0d99205c264b11
+/agent-note-prompt-to-reload-when-the-host-release-changes-instead-of-hot-replacing-across-releases/decision:
+  en: d39be9788fe2a0c9
+  zh: 1a68a3ae4d73930d
+/agent-note-prompt-to-reload-when-the-host-release-changes-instead-of-hot-replacing-across-releases/decision/behavior:
+  en: f85ebe23d677ae93
+  zh: a829e0692e711660
+/agent-note-prompt-to-reload-when-the-host-release-changes-instead-of-hot-replacing-across-releases/decision/release-identity:
+  en: 23df6f828b48d547
+  zh: f986b64fad549942
+/agent-note-prompt-to-reload-when-the-host-release-changes-instead-of-hot-replacing-across-releases/decision/wire:
+  en: 6925dabdf3641a57
+  zh: cbeb624e33268ff4
+/agent-note-prompt-to-reload-when-the-host-release-changes-instead-of-hot-replacing-across-releases/decision/page-side:
+  en: c0610c8f5a0882f3
+  zh: d309cbc53183ec6e
+/agent-note-prompt-to-reload-when-the-host-release-changes-instead-of-hot-replacing-across-releases/decision/ui:
+  en: 41b5a3346a7edffa
+  zh: a05ed84017556760
+/agent-note-prompt-to-reload-when-the-host-release-changes-instead-of-hot-replacing-across-releases/alternatives-considered:
+  en: e5aeaf588c8d536f
+  zh: 4bc069c4c6227f44
+/agent-note-prompt-to-reload-when-the-host-release-changes-instead-of-hot-replacing-across-releases/consequences:
+  en: a21bf34ac3983fbb
+  zh: c6278ef441587a48

@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for 2026-10-21-composer-image-upload-on-add.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-10-21-composer-image-upload-on-add.md
+/agent-note-composer-image-upload-on-add:
+  en: 013f06a3ed839523
+  zh: 256a52392e92f959
+/agent-note-composer-image-upload-on-add/problem:
+  en: e61cfa9ccc72c340
+  zh: 70c73385d4d116b1
+/agent-note-composer-image-upload-on-add/decision:
+  en: eada67e3c3d50f47
+  zh: 5fb4f3a5e774e47e
+/agent-note-composer-image-upload-on-add/alternatives-considered:
+  en: afa82b9bce9015f6
+  zh: d088b92c2cb6c622
+/agent-note-composer-image-upload-on-add/consequences:
+  en: 2da6bedcd910eb48
+  zh: 3742dfeb6318d4de
+/agent-note-composer-image-upload-on-add/testing:
+  en: f2d2c59272ffcf70
+  zh: 46c933fd2aeb87ea
+/agent-note-composer-image-upload-on-add/related:
+  en: 0e6539b350ae57f9
+  zh: 279dc552059d3565

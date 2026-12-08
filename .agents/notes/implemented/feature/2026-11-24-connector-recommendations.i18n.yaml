@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-24-connector-recommendations.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-11-24-connector-recommendations.md
+/agent-note-recommendation-cards-install-official-connectors:
+  en: 35ea4792a31196fb
+  zh: 08542825e937acc2
+/agent-note-recommendation-cards-install-official-connectors/problem:
+  en: f8f51705c2859080
+  zh: eb31d00a8c9f333c
+/agent-note-recommendation-cards-install-official-connectors/decision:
+  en: 123d8c6be87db437
+  zh: a57c36dbf1f259b3
+/agent-note-recommendation-cards-install-official-connectors/alternatives-considered:
+  en: f35b015ff1b76b61
+  zh: dcd56865703f32ea
+/agent-note-recommendation-cards-install-official-connectors/consequences:
+  en: 724fd47642b48872
+  zh: 85a54dc6d85198e1

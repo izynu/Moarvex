@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/config/README.md
+/:
+  en: b1b4983cf77dfb64
+  zh: f0fa8e1768282924
+/moarvex-client-config:
+  en: 0c5b70abcc3a0346
+  zh: e82151b30d602c05
+/moarvex-client-config/summary:
+  en: 29ef178eedeab97f
+  zh: c4875ccb8fccfc77
+/moarvex-client-config/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-client-config/use-this-package:
+  en: 7f8215429159dcaa
+  zh: 5c10ac59a8fcc5d2
+/moarvex-client-config/understand-the-implementation:
+  en: 84cb86065c15a770
+  zh: 675b8559bf14b413
+/moarvex-client-config/further-exploration:
+  en: ff483b1f2573dff1
+  zh: fd37da67306606e1
+/moarvex-client-config/model-experience:
+  en: 0eb698f5627362b0
+  zh: 5d73fdb6cf8f246c
+/moarvex-client-config/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: 2064958b0754647e
+/moarvex-client-config/known-limitations-and-deferred-work:
+  en: cd8d4c6d8ae328a0
+  zh: 62d462921cb015d6
+/moarvex-client-config/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

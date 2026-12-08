@@ -1,0 +1,67 @@
+{
+  "name": "@moarvex/subagent-acp",
+  "description": "Out-of-process ACP subagent backend: drives a child agent in a spawned subprocess over the Agent Client Protocol",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/subagent/subagent-acp"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/subagent": "workspace:*",
+    "@moarvex/subprocess": "workspace:*",
+    "@moarvex/timeout": "workspace:*"
+  },
+  "dependencies": {
+    "@agentclientprotocol/sdk": "1.4.0",
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/app-boot": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/loader-smoke": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-checkpoint-policy": "workspace:*",
+    "@moarvex/session-persistence-jsonl": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/subagent": "workspace:*",
+    "@moarvex/subprocess": "workspace:*",
+    "@moarvex/subprocess-local": "workspace:*",
+    "@moarvex/timeout": "workspace:*",
+    "@moarvex/tool-subagent": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  }
+}

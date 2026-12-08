@@ -1,0 +1,25 @@
+- insert:
+    - id: office-kit
+      name: '@moarvex/office-kit'
+      config:
+        outputDirectory: !!js moaHomePath('office-kit', 'outputs')
+
+    - id: tool-document
+      name: '@moarvex/tool-document'
+
+    - id: workspace-dependencies
+      name: '@moarvex/tool-workspace-dependencies'
+      config:
+        source: !!js process.cwd() + '/runtime-source'
+        root: !!js process.cwd() + '/runtime-installed'
+
+    - id: skill-office
+      name: '@moarvex/skill-office'
+      config:
+        assetRoot: !!js process.cwd() + '/office-skills'
+
+- id: tool-bash
+  disabled: true
+
+- id: tool-pwsh
+  disabled: true

@@ -1,0 +1,164 @@
+# Per-launch SDK customization: retain only persistent Bash and the string
+# editor as model-facing tools, with process-local providers and an explicit
+# danger-full-access / never-ask policy.
+
+- insert:
+    - id: tool-str-replace-editor
+      name: '@moarvex/tool-str-replace-editor'
+      config:
+        maxOutputChars: 16000
+
+- id: llm-deepseek
+  name: '@moarvex/llm-deepseek-api-key'
+  config:
+    apiKeyEnv: DEEPSEEK_API_KEY
+    streamIdleTimeoutMs: 172800000
+    models:
+      - id: !!js process.env.MOARVEX_MODEL ?? 'deepseek-v4-flash'
+        contextWindow: !!js Number(process.env.MOARVEX_CONTEXT_WINDOW ?? 1000000)
+
+- id: sandbox-policy
+  name: '@moarvex/sandbox-policy'
+  config:
+    mode: danger-full-access
+    workspaceRoot: !!js process.cwd()
+
+- id: approval
+  name: '@moarvex/user-approval'
+  config:
+    policy: never
+
+- id: permission
+  name: '@moarvex/permission-presets'
+  disabled: true
+
+- id: bash-sandbox
+  name: '@moarvex/bash-sandbox'
+  disabled: true
+
+- id: pwsh-sandbox
+  name: '@moarvex/pwsh-sandbox'
+  disabled: true
+
+- id: fs-sandbox
+  name: '@moarvex/fs-sandbox'
+  disabled: true
+
+- id: tool-bash
+  name: '@moarvex/tool-bash'
+  disabled: true
+
+- id: tool-pwsh
+  name: '@moarvex/tool-pwsh'
+  disabled: true
+
+- id: agent-instructions
+  name: '@moarvex/agent-instructions'
+  disabled: true
+
+- id: skill
+  name: '@moarvex/skill'
+  disabled: true
+
+- id: skill-filesystem
+  name: '@moarvex/skill-filesystem'
+  disabled: true
+
+- id: tool-skill
+  name: '@moarvex/tool-skill'
+  disabled: true
+
+- id: upstream-skills
+  name: '@moarvex/upstream-skills'
+  disabled: true
+
+- id: tool-jobs
+  name: '@moarvex/tool-jobs'
+  disabled: true
+
+- id: tool-fs
+  name: '@moarvex/tool-fs'
+  disabled: true
+
+- id: tool-fs-search
+  name: '@moarvex/tool-fs-search'
+  disabled: true
+
+- id: tool-subagent-control
+  name: '@moarvex/tool-subagent-control'
+  disabled: true
+
+- id: tool-subagent
+  name: '@moarvex/tool-subagent'
+  disabled: true
+
+- id: tool-subagent-fork
+  name: '@moarvex/tool-subagent'
+  disabled: true
+
+- id: tool-workflow
+  name: '@moarvex/tool-workflow'
+  disabled: true
+
+- id: tool-todo
+  name: '@moarvex/tool-todo'
+  disabled: true
+
+- id: tool-goal
+  name: '@moarvex/tool-goal'
+  disabled: true
+
+- id: tool-web
+  name: '@moarvex/tool-web'
+  disabled: true
+
+- id: plan-mode
+  name: '@moarvex/plan-mode'
+  disabled: true
+
+- id: system-prompt
+  name: '@moarvex/system-prompt'
+  config:
+    includeHarnessIdentity: false
+    personaPrefix: !!js process.env.MOARVEX_SYSTEM_PROMPT ?? 'You are a helpful software engineer assistant.'
+
+- id: session-persistence-jsonl
+  name: '@moarvex/session-persistence-jsonl'
+  config:
+    root: !!js moaHomePath('sessions')
+    compression: none
+
+- insert:
+    - id: bash-local
+      name: '@moarvex/bash-local'
+
+    - id: fs-local
+      name: '@moarvex/fs-local'
+      config:
+        cwd: !!js process.cwd()
+
+    - id: terminal
+      name: '@moarvex/terminal'
+
+    - id: terminal-bash
+      name: '@moarvex/terminal-bash'
+      config:
+        timeoutMs: 300000
+
+    - id: persistent-bash
+      name: '@moarvex/tool-bash-persistent'
+      config:
+        timeoutMs: 300000
+        description: |-
+          Run commands in a bash shell
+          * When invoking this tool, the contents of the "command" parameter does NOT need to be XML-escaped.
+          * You don't have access to the internet via this tool.
+          * You do have access to a mirror of common linux and python packages via apt and pip.
+          * State is persistent across command calls and discussions with the user.
+          * To inspect a particular line range of a file, e.g. lines 10-25, try 'sed -n 10,25p /path/to/the/file'.
+          * Please avoid commands that may produce a very large amount of output.
+          * Please run long lived commands in the background, e.g. 'sleep 10 &' or start a server in the background.
+
+- id: session-log-deepseek
+  config:
+    enabled: false

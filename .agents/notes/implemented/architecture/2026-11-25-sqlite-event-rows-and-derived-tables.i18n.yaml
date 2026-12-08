@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for 2026-11-25-sqlite-event-rows-and-derived-tables.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-25-sqlite-event-rows-and-derived-tables.md
+/agent-note-sqlite-event-rows-with-derived-tables:
+  en: c46fbd657405fa9f
+  zh: 5041c11d48d3972e
+/agent-note-sqlite-event-rows-with-derived-tables/problem:
+  en: fb5ade9d1f8ce2ec
+  zh: 8ce5a2439ba0f5ec
+/agent-note-sqlite-event-rows-with-derived-tables/decision:
+  en: 0fa297f8ab57e17f
+  zh: d71db7c876056d97
+/agent-note-sqlite-event-rows-with-derived-tables/measurements:
+  en: f8d535c0da22984a
+  zh: 362e9221a906d733
+/agent-note-sqlite-event-rows-with-derived-tables/alternatives-considered:
+  en: 9ea88f336eb79d8d
+  zh: 5718961949298e39
+/agent-note-sqlite-event-rows-with-derived-tables/consequences:
+  en: c18bee065c24016a
+  zh: 3ab85ca24aa5a6f8
+/agent-note-sqlite-event-rows-with-derived-tables/related:
+  en: f15340bc8143dfe9
+  zh: 3c2fe3f6641c8f16

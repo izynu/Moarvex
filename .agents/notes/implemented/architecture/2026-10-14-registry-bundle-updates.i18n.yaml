@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-10-14-registry-bundle-updates.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-14-registry-bundle-updates.md
+/agent-note-registry-and-git-bundle-updates:
+  en: 5862bff60fd99f78
+  zh: cd432b0b6c3dd1d7
+/agent-note-registry-and-git-bundle-updates/problem:
+  en: 7401dcb25409a19f
+  zh: fe4438e417dc0933
+/agent-note-registry-and-git-bundle-updates/decision:
+  en: bb26351e36e5dbdd
+  zh: 1c649db09348ad27
+/agent-note-registry-and-git-bundle-updates/alternatives-considered:
+  en: 1edd2cb84585407c
+  zh: e88bb9cb877fd6b4
+/agent-note-registry-and-git-bundle-updates/consequences:
+  en: eb89ff2e55cb7a8c
+  zh: 98e9067787359745
+/agent-note-registry-and-git-bundle-updates/verification:
+  en: b0ac6f7faff0f5d5
+  zh: 5bbc3d5c16d4f2f1

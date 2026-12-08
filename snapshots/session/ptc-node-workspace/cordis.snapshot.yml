@@ -1,0 +1,65 @@
+# Keyless PTC mode combines the runtime/registry changes with the
+# DeepSeek-to-replay swap in one profile patch.
+- insert:
+    - id: literal-sdk
+      name: '../../../packages/core/tools/tests/fixtures/literal-sdk.ts'
+
+- id: llm-deepseek
+  name: '@moarvex/llm-deepseek-api-key'
+  disabled: true
+
+- id: plugin-package-inventory-deepseek
+  disabled: true
+
+- id: agent-default-model
+  name: '@moarvex/agent-default-model'
+  config:
+    provider: deepseek-official
+    model: deepseek-v4-flash
+
+- id: session-persistence-jsonl
+  name: '@moarvex/session-persistence-jsonl'
+  config:
+    root: !!js moaHomePath('sessions')
+    compression: none
+
+- id: agent-instructions
+  name: '@moarvex/agent-instructions'
+  config:
+    maxBytes: 65536
+
+- id: tool-registry-native
+  disabled: true
+
+- id: tool-registry-ptc
+  disabled: false
+
+# The runtime mounts after the executor, which waits for its required service.
+- id: ptc-runtime
+  disabled: true
+
+- insert:
+    - id: ptc-runtime-late
+      name: '@moarvex/ptc-runtime-node'
+      # Recorded programs are async function bodies.
+      config:
+        executionMode: per-call
+
+- id: system-prompt
+  name: '@moarvex/system-prompt'
+  config:
+    personaPrefix: |
+      You are a coding assistant powered by the {{model}} model.
+
+      Verify your work by running the code or tests. Keep answers brief and factual.
+
+- insert:
+    - id: llm-replay
+      name: '@moarvex/llm-replay'
+      config:
+        providers:
+          - id: deepseek-official
+            name: DeepSeek
+            models:
+              - id: deepseek-v4-flash
+              - id: deepseek-v4-pro

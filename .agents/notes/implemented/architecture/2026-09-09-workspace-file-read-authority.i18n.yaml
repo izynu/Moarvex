@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-09-09-workspace-file-read-authority.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-09-workspace-file-read-authority.md
+/agent-note-workspace-file-read-authority:
+  en: 5e12168179f43818
+  zh: 4e732a8ae0450fbb
+/agent-note-workspace-file-read-authority/problem:
+  en: ee5703dcce5d81c5
+  zh: 6c1aec04723d211b
+/agent-note-workspace-file-read-authority/decision:
+  en: eb62ae9232ef8a46
+  zh: ce415d760cecb585
+/agent-note-workspace-file-read-authority/alternatives-considered:
+  en: 4786886538bf3e09
+  zh: 53d0da3e95b19173
+/agent-note-workspace-file-read-authority/consequences:
+  en: 5596ccd54a474e24
+  zh: d31721c8d39b7fdc

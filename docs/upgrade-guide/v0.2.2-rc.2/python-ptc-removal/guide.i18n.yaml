@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.2-rc.2/python-ptc-removal/guide.md
+/:
+  en: eeeb758cea41904d
+  zh: 975ffc19b580300a
+/python-ptc-removal:
+  en: d1234d5ea8d00c5d
+  zh: d1e26b00464e5d2d
+/python-ptc-removal/change:
+  en: 0542bd704418fcce
+  zh: 48db124d6b4959e6
+/python-ptc-removal/migration:
+  en: 84228b9d434d7e4d
+  zh: ca7d570860e494f7

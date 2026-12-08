@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-11-23-apply-patch-follows-edit.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-11-23-apply-patch-follows-edit.md
+/agent-note-apply-patch-follows-edit:
+  en: 1afb3109f359218d
+  zh: e7d0f55e6408db96
+/agent-note-apply-patch-follows-edit/problem:
+  en: 75221ab194793dec
+  zh: ddadb355aeb8112d
+/agent-note-apply-patch-follows-edit/decision:
+  en: d4a38f70b843fb69
+  zh: 0e1419f418e092e9
+/agent-note-apply-patch-follows-edit/alternatives-considered:
+  en: ad9a06d31a34428c
+  zh: b01ca4cdb81049ea
+/agent-note-apply-patch-follows-edit/consequences:
+  en: 78f11a00a14943bf
+  zh: 1c439e1d22884a21
+/agent-note-apply-patch-follows-edit/testing:
+  en: 56138cf5c9247e35
+  zh: c1e832e0832eb24e

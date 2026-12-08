@@ -1,0 +1,100 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/web/web-search-deepseek/README.md
+/:
+  en: d3ed4f8639422b9d
+  zh: 35c2ac10b0158bd3
+/moarvex-web-search-deepseek:
+  en: 26fd9f52110daf88
+  zh: e06dd55869b48051
+/moarvex-web-search-deepseek/summary:
+  en: f4492a79347b1240
+  zh: ebfa076bcbcbb98a
+/moarvex-web-search-deepseek/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-web-search-deepseek/use-this-package:
+  en: e021aafcb748699a
+  zh: fa2030a4f35fc136
+/moarvex-web-search-deepseek/use-this-package/when-to-choose-it:
+  en: 60c58e847abc01ab
+  zh: 730e65a38783002a
+/moarvex-web-search-deepseek/use-this-package/minimal-configuration:
+  en: 58540f6895827094
+  zh: 40f0f32f93aa340a
+/moarvex-web-search-deepseek/use-this-package/authentication:
+  en: 066899ad038d8d00
+  zh: c4d4f25cea198737
+/moarvex-web-search-deepseek/use-this-package/what-a-search-returns:
+  en: 8f852321e5c111a7
+  zh: ae43d88540e0ccde
+/moarvex-web-search-deepseek/use-this-package/request-logging:
+  en: 467b8238cf7e140c
+  zh: 85a519c8811557aa
+/moarvex-web-search-deepseek/use-this-package/failures-and-recovery:
+  en: 64814d2b8679eb05
+  zh: 0234a8494663fc4e
+/moarvex-web-search-deepseek/understand-the-implementation:
+  en: 9842c69ad3636bb3
+  zh: 3cdc3f816cbdd0cb
+/moarvex-web-search-deepseek/understand-the-implementation/design-philosophy:
+  en: e4ad49ef66f73a8e
+  zh: 13bbf09a8bc9f396
+/moarvex-web-search-deepseek/understand-the-implementation/source-map:
+  en: 6488e1c85646339f
+  zh: 2b5ca1c6b5939a8c
+/moarvex-web-search-deepseek/understand-the-implementation/request-flow:
+  en: 1ff71dc8fa68f1e9
+  zh: f524032fbe4552ef
+/moarvex-web-search-deepseek/further-exploration:
+  en: 1f8a61b9749c0d8e
+  zh: 1caef685f0228450
+/moarvex-web-search-deepseek/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-web-search-deepseek/model-experience/auxiliary-deepseek-search-request:
+  en: 722e4bf02953e236
+  zh: b3432958beb7b60f
+/moarvex-web-search-deepseek/model-experience/auxiliary-deepseek-search-request/what-the-model-sees:
+  en: 6b2b2909347efee8
+  zh: 664c3e210ec75cfd
+/moarvex-web-search-deepseek/model-experience/auxiliary-deepseek-search-request/token-effect:
+  en: 9b079b978c305dd8
+  zh: af2c3f39976b34de
+/moarvex-web-search-deepseek/model-experience/auxiliary-deepseek-search-request/kv-cache-effect:
+  en: 2bac9662f1792a79
+  zh: 556d9baabd79f9cb
+/moarvex-web-search-deepseek/model-experience/conversation-tool-result-indirectly:
+  en: 666f5753c99783ab
+  zh: b44328e99bcc45c9
+/moarvex-web-search-deepseek/model-experience/conversation-tool-result-indirectly/what-the-model-sees:
+  en: 45c28adafbe0ed3d
+  zh: a0f1c4a15adddf8e
+/moarvex-web-search-deepseek/model-experience/conversation-tool-result-indirectly/token-effect:
+  en: 01ec43a9b616139d
+  zh: 0a5b7c28fde34bcf
+/moarvex-web-search-deepseek/model-experience/conversation-tool-result-indirectly/kv-cache-effect:
+  en: f5d5f97a153f7c70
+  zh: f681f89596f500f5
+/moarvex-web-search-deepseek/model-experience/conversation-tool-list-indirectly:
+  en: ddcce72a4a4e0def
+  zh: 338aa339f5708d7d
+/moarvex-web-search-deepseek/model-experience/conversation-tool-list-indirectly/what-the-model-sees:
+  en: d58c73316cff9553
+  zh: 63a5c2293b7ca735
+/moarvex-web-search-deepseek/model-experience/conversation-tool-list-indirectly/token-effect:
+  en: fc3904d8f90cc055
+  zh: 60f82b8a3b894e7a
+/moarvex-web-search-deepseek/model-experience/conversation-tool-list-indirectly/kv-cache-effect:
+  en: 6d66556ec3a69e42
+  zh: 87043a4eff552e8c
+/moarvex-web-search-deepseek/known-limitations-and-deferred-work:
+  en: 04e5f42d8e67302a
+  zh: 60d896e066e4f618
+/moarvex-web-search-deepseek/known-limitations-and-deferred-work/dev-note:
+  en: 7f775cc79dbce94b
+  zh: 12b8f68f9e7c48ca
+/moarvex-web-search-deepseek/known-limitations-and-deferred-work/dev-note/dedicated-retrieval-endpoint:
+  en: d248fd344239ae96
+  zh: a42477befb1b618c

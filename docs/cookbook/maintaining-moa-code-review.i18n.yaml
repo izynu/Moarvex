@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for maintaining-moa-code-review.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cookbook/maintaining-moa-code-review.md
+/maintaining-the-moa-code-review-skill:
+  en: 2a3f45658f3bc267
+  zh: 7d04741158add256
+/maintaining-the-moa-code-review-skill/what-the-maintainer-receives:
+  en: 9c1dcf34dbacd993
+  zh: 4b3f0ee35fa38a5f
+/maintaining-the-moa-code-review-skill/what-the-operator-does-with-a-candidate-diff:
+  en: 9cf5de9ae1da4ebf
+  zh: 1fc2e11d17a6a464
+/maintaining-the-moa-code-review-skill/when-a-run-produces-no-candidate:
+  en: feb6d261939d6c19
+  zh: 044d8238cd6537d3
+/maintaining-the-moa-code-review-skill/interruptions-and-handoff:
+  en: 4951e26c19c9739c
+  zh: 9c603d1ff2e41166
+/maintaining-the-moa-code-review-skill/where-the-operator-s-private-setup-lives:
+  en: ae06145764738c16
+  zh: d527b944db8c52be

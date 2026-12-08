@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/fs/fs-env/README.md
+/:
+  en: 9bcf5865a059f58e
+  zh: cec5c00ef465dcdf
+/moarvex-fs-env:
+  en: 40391d4c0020b8b6
+  zh: 702cb8a5887a2893
+/moarvex-fs-env/summary:
+  en: 476e35d2c5bb03dd
+  zh: ed8eb860a749ddd6
+/moarvex-fs-env/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-fs-env/use-this-package:
+  en: ca0642c32e334ec0
+  zh: f6a46800e7fa52cf
+/moarvex-fs-env/use-this-package/when-to-choose-it:
+  en: ea807929da68aa5b
+  zh: 7afabe3e2068ce71
+/moarvex-fs-env/use-this-package/sandbox-policy:
+  en: 6b44c8b1dda81680
+  zh: 3322a85f13b36fc9
+/moarvex-fs-env/understand-the-implementation:
+  en: 42b15ac6321706aa
+  zh: 4ed0861911abaf5d
+/moarvex-fs-env/understand-the-implementation/design-concept:
+  en: ac815fd0c60eefe3
+  zh: 75eb72422b474281
+/moarvex-fs-env/understand-the-implementation/source-map:
+  en: 1432db1e41e1ceab
+  zh: 1fada0285d80b289
+/moarvex-fs-env/understand-the-implementation/how-one-operation-runs:
+  en: 3cc091c88c4e0520
+  zh: 09896e94873497a1
+/moarvex-fs-env/further-exploration:
+  en: 774f90ffa6697b2f
+  zh: aa534926f9d9099d
+/moarvex-fs-env/model-experience:
+  en: 14c2f751816e118e
+  zh: a009b3568685979f
+/moarvex-fs-env/model-experience/kv-cache-effect:
+  en: 40294c1c31b74824
+  zh: 0857e9b4dd363e0a
+/moarvex-fs-env/known-limitations-and-deferred-work:
+  en: cd34b1146496c361
+  zh: 56264315fc37daf9
+/moarvex-fs-env/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

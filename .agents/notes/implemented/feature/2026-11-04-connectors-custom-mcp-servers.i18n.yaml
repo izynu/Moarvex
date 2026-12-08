@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-04-connectors-custom-mcp-servers.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-11-04-connectors-custom-mcp-servers.md
+/agent-note-custom-mcp-servers-in-the-connectors-tab:
+  en: 40c07e7a4c7e6b23
+  zh: 016d91df43c81f63
+/agent-note-custom-mcp-servers-in-the-connectors-tab/problem:
+  en: 01d400aff76dc102
+  zh: 4ae147ef08bd1c39
+/agent-note-custom-mcp-servers-in-the-connectors-tab/decision:
+  en: 809fc4359fc77950
+  zh: 0103ece4e4921976
+/agent-note-custom-mcp-servers-in-the-connectors-tab/alternatives-considered:
+  en: 9e22f6e94d303c0d
+  zh: aec16b80e267c0ca
+/agent-note-custom-mcp-servers-in-the-connectors-tab/consequences:
+  en: 814650f6673c1ae4
+  zh: b855d1cdf17c0b3f

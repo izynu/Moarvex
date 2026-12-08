@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-19-composable-tool-registries.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-19-composable-tool-registries.md
+/agent-note-compose-tool-registries-under-a-scoped-root:
+  en: fdfc1bebb00658db
+  zh: 32071fbfc96d825c
+/agent-note-compose-tool-registries-under-a-scoped-root/problem:
+  en: 094ee054e2f966b2
+  zh: a96f67f5b869f593
+/agent-note-compose-tool-registries-under-a-scoped-root/decision:
+  en: 491546f91fa4e44e
+  zh: dc1903403077cfed
+/agent-note-compose-tool-registries-under-a-scoped-root/alternatives-considered:
+  en: d64fcfba650c42cf
+  zh: d776df8ea29504a5
+/agent-note-compose-tool-registries-under-a-scoped-root/consequences:
+  en: ed2f8a2f51cc834c
+  zh: 03105b637acd310a

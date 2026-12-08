@@ -1,0 +1,103 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/llm/llm-pi-ai/README.md
+/:
+  en: 8a6ec0a589e6fd18
+  zh: e85fc352c9cba373
+/moarvex-llm-pi-ai:
+  en: 33149747bbc725c0
+  zh: 080e59cbb1428bef
+/moarvex-llm-pi-ai/summary:
+  en: 6104e88197b9ff7e
+  zh: 321fd710fe9169fc
+/moarvex-llm-pi-ai/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-llm-pi-ai/use-this-package:
+  en: b9e3223efd3dcb1d
+  zh: d92383a22d32f735
+/moarvex-llm-pi-ai/use-this-package/when-to-choose-it:
+  en: e0a1f8d51f7694ae
+  zh: 3b2fff01b05b112f
+/moarvex-llm-pi-ai/use-this-package/configure-provider-routes:
+  en: 2f73e6e583d54eec
+  zh: 0a635b3c329f225c
+/moarvex-llm-pi-ai/use-this-package/add-a-route-from-another-composition-layer:
+  en: ddc81e8a39592ca7
+  zh: 5f7104d3273bac52
+/moarvex-llm-pi-ai/use-this-package/sign-in-to-a-provider:
+  en: c36f66438638ae08
+  zh: 066a2fc4cb97c86f
+/moarvex-llm-pi-ai/use-this-package/resolve-the-model-catalog:
+  en: 376f83206858b601
+  zh: 38bb6993609c96a6
+/moarvex-llm-pi-ai/use-this-package/run-with-reasoning-and-wire-compatibility:
+  en: 313aeae7900d1cae
+  zh: 58a2fb51976d51fe
+/moarvex-llm-pi-ai/use-this-package/change-configuration-at-runtime:
+  en: 841bbf7d06489b57
+  zh: 93e6bfa1dcb694a6
+/moarvex-llm-pi-ai/use-this-package/discover-models-from-endpoints:
+  en: ac930f29006456cf
+  zh: 8d37c47f02761452
+/moarvex-llm-pi-ai/use-this-package/failures-and-recovery:
+  en: 3c1edbc63de24a1a
+  zh: 01592718c3a2c79f
+/moarvex-llm-pi-ai/understand-the-implementation:
+  en: 1598ac8a8bb9b6bf
+  zh: fdd089c5ae7722cd
+/moarvex-llm-pi-ai/understand-the-implementation/design-philosophy:
+  en: 51463a69b90651db
+  zh: 97857611c89abf4e
+/moarvex-llm-pi-ai/understand-the-implementation/request-headers:
+  en: 615ca9834bf6544f
+  zh: 2d70b548f99000d1
+/moarvex-llm-pi-ai/understand-the-implementation/source-map:
+  en: e9a8714ce985f28f
+  zh: d6c1b9c5945ccd76
+/moarvex-llm-pi-ai/understand-the-implementation/registration-and-directory:
+  en: 0ad663b4670808b0
+  zh: 7d3c996ff2dacdb6
+/moarvex-llm-pi-ai/understand-the-implementation/generated-provider-metadata:
+  en: 477d277e9ac35c8f
+  zh: 96870ca333fb6510
+/moarvex-llm-pi-ai/understand-the-implementation/replay-and-vocabulary:
+  en: e68f92d78150d341
+  zh: 45850c739a7329d3
+/moarvex-llm-pi-ai/further-exploration:
+  en: ad65a1dbdf6b7008
+  zh: 1628e40e58ba793e
+/moarvex-llm-pi-ai/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-llm-pi-ai/model-experience/provider-request-through-pi-ai:
+  en: e7348db3f7115960
+  zh: 5fd5fb09d7d09982
+/moarvex-llm-pi-ai/model-experience/provider-request-through-pi-ai/what-the-model-sees:
+  en: fd4eb7833049f506
+  zh: 771053012a895f33
+/moarvex-llm-pi-ai/model-experience/provider-request-through-pi-ai/token-effect:
+  en: 31e2b0046541471f
+  zh: e23f88e6e6cb549e
+/moarvex-llm-pi-ai/model-experience/provider-request-through-pi-ai/kv-cache-effect:
+  en: c0fd11162e393727
+  zh: c4ebcdf7049ae677
+/moarvex-llm-pi-ai/model-experience/provider-response:
+  en: 802d7ff60a1d03ff
+  zh: c41c56e28f3e8680
+/moarvex-llm-pi-ai/model-experience/provider-response/what-the-model-sees:
+  en: 4654fa63e82c0d94
+  zh: b13871a942c46c33
+/moarvex-llm-pi-ai/model-experience/provider-response/token-effect:
+  en: f002b21d0f4c3df0
+  zh: 388c8ed4676ed1af
+/moarvex-llm-pi-ai/model-experience/provider-response/kv-cache-effect:
+  en: b6bd570c0159ba08
+  zh: 7d2d91eea6a8d830
+/moarvex-llm-pi-ai/known-limitations-and-deferred-work:
+  en: 30e105e6f26b41f9
+  zh: d98623d62b0a6294
+/moarvex-llm-pi-ai/known-limitations-and-deferred-work/dev-note:
+  en: 3678dd0f6642c2a5
+  zh: 75cbdd064cc64282

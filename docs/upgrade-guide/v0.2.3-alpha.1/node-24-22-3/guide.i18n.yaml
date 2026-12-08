@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.3-alpha.1/node-24-22-3/guide.md
+/:
+  en: d3af3c9c93423f52
+  zh: ad26158df0688451
+/node-js-24-22-3-or-26-13-1-is-required:
+  en: 9b2448d4bc91b02b
+  zh: 752234bb574d505d
+/node-js-24-22-3-or-26-13-1-is-required/change:
+  en: e19bf227b32b021d
+  zh: 4c59d0bcf5806a6b
+/node-js-24-22-3-or-26-13-1-is-required/migration:
+  en: c38f12f5173999a2
+  zh: 8ef2c61025c2b87c

@@ -1,0 +1,25 @@
+- name: '@moarvex/llm'
+- name: '@moarvex/session-store'
+- name: '@moarvex/session-data-persisted'
+- name: '@moarvex/session-projection'
+- name: '@moarvex/agent'
+- name: '@moarvex/system-prompt'
+- name: '@moarvex/tools'
+- name: '@moarvex/tool-registry-native'
+- name: '@moarvex/session-persistence-jsonl'
+  config:
+    root: ./sessions
+    compression: none
+- name: '@moarvex/agent-loop'
+- name: '@moarvex/storage'
+- name: '@moarvex/storage-json'
+  config:
+    root: ./storage
+- name: '@moarvex/storage-domain'
+  config:
+    backend: json
+- id: schedule
+  name: ./schedule-provider.ts
+- name: ./world.ts
+- id: source-owner
+  name: ./source-owner.ts

@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/util/official-bundles/README.md
+/:
+  en: b0e237c0f2f7e474
+  zh: 7abe0433c637fca7
+/moarvex-official-bundles:
+  en: ab6dc3c975feaebf
+  zh: 1783ed4e0072b7fe
+/moarvex-official-bundles/summary:
+  en: a4149753a8ce93b0
+  zh: d5b4adce57c3a08c
+/moarvex-official-bundles/table-of-contents:
+  en: 80b31a934611cb4a
+  zh: 05f3f7f9cb2fd881
+/moarvex-official-bundles/use-this-package:
+  en: 1cb89d16a6de115c
+  zh: 75925ae7a16278ad
+/moarvex-official-bundles/use-this-package/profile-templates:
+  en: f022d3634323a4bf
+  zh: 30802809ad7f5d7b
+/moarvex-official-bundles/use-this-package/optional-and-retired-bundles:
+  en: f1ab6e4af5769131
+  zh: b34de4dc87c594a9
+/moarvex-official-bundles/use-this-package/plugin-manager-lists:
+  en: 463021e58a5f9420
+  zh: 4ceabd25d787df2c
+/moarvex-official-bundles/use-this-package/on-demand-bundles:
+  en: 4651e660f8bbdee6
+  zh: 7770c9245b8af377
+/moarvex-official-bundles/use-this-package/connector-bundles:
+  en: bcfb53a3d4c3cad6
+  zh: 88398213e9e1fbcf
+/moarvex-official-bundles/understand-the-implementation:
+  en: 7799e9dfe2a83cbe
+  zh: 46064459a23d458d
+/moarvex-official-bundles/understand-the-implementation/source-map:
+  en: 808a93cd55975c8c
+  zh: 850298ea886b2b34
+/moarvex-official-bundles/further-exploration:
+  en: 88f2f285869584c4
+  zh: 456e5fa238f18d8e
+/moarvex-official-bundles/known-limitations-and-deferred-work:
+  en: 3bf82bde59c8b652
+  zh: bfc5153591b094df
+/moarvex-official-bundles/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

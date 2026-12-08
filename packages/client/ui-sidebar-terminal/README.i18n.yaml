@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-sidebar-terminal/README.md
+/:
+  en: cbb34e66a0b2a790
+  zh: 51f560b10b0a10cd
+/moarvex-client-ui-sidebar-terminal:
+  en: ac1a2d0fdf43c150
+  zh: b1315ef02f92273d
+/moarvex-client-ui-sidebar-terminal/summary:
+  en: 6b17515b678e9dfe
+  zh: 66808934ca61d107
+/moarvex-client-ui-sidebar-terminal/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 1fa9a72d1ee045cc
+/moarvex-client-ui-sidebar-terminal/use-this-package:
+  en: eb7128b7b1ecb7e9
+  zh: 08dd7e2ec61bdb9c
+/moarvex-client-ui-sidebar-terminal/understand-the-implementation:
+  en: 900a2c8a5643b349
+  zh: b66958a6b9b7c53b
+/moarvex-client-ui-sidebar-terminal/further-exploration:
+  en: 26763e48f2e3f790
+  zh: cf20c5a74a3b3a01
+/moarvex-client-ui-sidebar-terminal/model-experience:
+  en: 2c52eec781441d2a
+  zh: 35a7c88f180f74a1
+/moarvex-client-ui-sidebar-terminal/model-experience/kv-cache-effect:
+  en: 507d3b3b80596fdc
+  zh: 4659007c4671afdc
+/moarvex-client-ui-sidebar-terminal/known-limitations-and-deferred-work:
+  en: 680cf4d409741aeb
+  zh: f350b002387436f1
+/moarvex-client-ui-sidebar-terminal/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 7aeea62eda52b83b

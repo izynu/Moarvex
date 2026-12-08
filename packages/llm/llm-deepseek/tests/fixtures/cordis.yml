@@ -1,0 +1,27 @@
+- name: '@moarvex/llm'
+- name: '@moarvex/session-store'
+- name: '@moarvex/session-data-persisted'
+- name: '@moarvex/session-projection'
+- name: '@moarvex/system-prompt'
+- name: '@moarvex/tools'
+- name: '@moarvex/tool-registry-native'
+- name: '@moarvex/agent'
+- name: '@moarvex/agent-loop'
+  config:
+    agents: []
+- name: '@moarvex/credentials-local'
+  config:
+    path: {{credentials}}
+    watch: false
+- name: '@moarvex/deepseek-auth'
+- name: '@moarvex/llm-deepseek-api-key'
+  config:
+    apiKeyEnv: DEEPSEEK_API_KEY
+    baseURL: {{endpoint}}
+    thinking: enabled
+    reasoningEffort: high
+    maxTokens: 256000
+    streamIdleTimeoutMs: 300000
+- name: '@moarvex/llm-deepseek-account'
+  config:
+    baseURL: {{endpoint}}

@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/skill/README.md
+/:
+  en: b65db52ddcb307fe
+  zh: d599a27c5f80409f
+/skill-skill-capability-family:
+  en: 8b254f7e7b726371
+  zh: 7bf936cad1957477
+/skill-skill-capability-family/summary:
+  en: 7cbda887d3e37854
+  zh: bbbc87a2c443c47e
+/skill-skill-capability-family/table-of-contents:
+  en: 1eb35b015a6c423f
+  zh: a8a3dceee2c9e943
+/skill-skill-capability-family/packages:
+  en: db95ff4819652be4
+  zh: 6bdb0dace00f0141
+/skill-skill-capability-family/related-documentation:
+  en: 1340189641fc0e8d
+  zh: 3bb3acdfadf40354
+/skill-skill-capability-family/dev-note:
+  en: 5de1d6304e00c58f
+  zh: 8d8225361cfa29e5

@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for index.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cordis-tutorial/index.md
+/cordis-tutorial:
+  en: b3da046cb626a683
+  zh: 5125b1db3eadff52
+/cordis-tutorial/setup:
+  en: 434eefe20de2f623
+  zh: 89fd3a211879e8ac
+/cordis-tutorial/chapters:
+  en: 433240a7cecc9553
+  zh: af7004c3db8bffe8
+/cordis-tutorial/typescript-notes:
+  en: 39098dfc841c8cf8
+  zh: e93bae5241121ea0

@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for 2026-09-02-in-history-system-prompt-replacement.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-09-02-in-history-system-prompt-replacement.md
+/agent-note-in-history-system-prompt-updates:
+  en: ff186b5e48f4b1fc
+  zh: d604380c6516a6e9
+/agent-note-in-history-system-prompt-updates/problem:
+  en: a6ff57902d60a41e
+  zh: 9d82a7c3a390b35e
+/agent-note-in-history-system-prompt-updates/decision:
+  en: c660d340a2d8b9ce
+  zh: 10a6f3ec1dc2c6bb
+/agent-note-in-history-system-prompt-updates/decision/presentation-and-accounting:
+  en: 81ca5f8d0bce1c39
+  zh: 2c0159f95c0d6b2e
+/agent-note-in-history-system-prompt-updates/alternatives-considered:
+  en: df12ea1fc1af8b4d
+  zh: 645feccb1000039c
+/agent-note-in-history-system-prompt-updates/consequences:
+  en: 602a3728896770b1
+  zh: 1aeec163d022f609
+/agent-note-in-history-system-prompt-updates/verification:
+  en: d1c8418c34bfc79f
+  zh: c61281563f4a2f81

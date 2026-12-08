@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-09-24-shared-time-vocabulary.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-24-shared-time-vocabulary.md
+/agent-note-shared-time-vocabulary-for-wall-clock-selectors:
+  en: 64b209c8ff0c504b
+  zh: 04d07bd5eae46886
+/agent-note-shared-time-vocabulary-for-wall-clock-selectors/problem:
+  en: 86dd6d43a20181ef
+  zh: a504c3260a3c614e
+/agent-note-shared-time-vocabulary-for-wall-clock-selectors/decision:
+  en: e7a36fd78112f947
+  zh: 4e48a0277c932c83
+/agent-note-shared-time-vocabulary-for-wall-clock-selectors/alternatives-considered:
+  en: 262c27d3c816f9bf
+  zh: e6689612cefd3e79
+/agent-note-shared-time-vocabulary-for-wall-clock-selectors/consequences:
+  en: e6868a955da3a9fe
+  zh: 82e819699d6d4a01

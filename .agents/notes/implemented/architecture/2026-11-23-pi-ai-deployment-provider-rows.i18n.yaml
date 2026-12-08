@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-23-pi-ai-deployment-provider-rows.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-23-pi-ai-deployment-provider-rows.md
+/agent-note-deployment-supplied-pi-ai-providers-as-provider-rows:
+  en: 43fc384b66844e5d
+  zh: b155d88336808ea4
+/agent-note-deployment-supplied-pi-ai-providers-as-provider-rows/problem:
+  en: 1d2accc1f8dfaa41
+  zh: ca5a8568059f4c19
+/agent-note-deployment-supplied-pi-ai-providers-as-provider-rows/decision:
+  en: 14194f9d58452332
+  zh: d9279ae46c1bc1f2
+/agent-note-deployment-supplied-pi-ai-providers-as-provider-rows/alternatives-considered:
+  en: e7d812be61291c9b
+  zh: 747cd3ad616fd552
+/agent-note-deployment-supplied-pi-ai-providers-as-provider-rows/consequences:
+  en: ac721c9f54736c25
+  zh: 453ab36dc55720cc

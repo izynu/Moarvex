@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/bundle/sdk-minimal/README.md
+/:
+  en: b2fce08b0fa865da
+  zh: 97e214d87ded4b54
+/moarvex-sdk-minimal:
+  en: cb813864c797a832
+  zh: 711f765167d63706
+/moarvex-sdk-minimal/summary:
+  en: 9f40cdff1b7011d3
+  zh: f0414739b263db74
+/moarvex-sdk-minimal/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-sdk-minimal/use-this-package:
+  en: a42208382a119f57
+  zh: 980704d4654db8c8
+/moarvex-sdk-minimal/understand-the-implementation:
+  en: c59c9d67927b8449
+  zh: bf000be13621f6fa
+/moarvex-sdk-minimal/understand-the-implementation/source-map:
+  en: 3784c554e96ab004
+  zh: 0a05d4fe1e26b3b1
+/moarvex-sdk-minimal/further-exploration:
+  en: d727f290aacc33eb
+  zh: 4d30be2701afa614
+/moarvex-sdk-minimal/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-sdk-minimal/model-experience/minimal-coding-agent-composition:
+  en: bd87e16b0c6e0506
+  zh: c8ee5e3b4578754e
+/moarvex-sdk-minimal/model-experience/minimal-coding-agent-composition/what-the-model-sees:
+  en: d578e0e83aaa0303
+  zh: c59ab5b8a6027aa1
+/moarvex-sdk-minimal/model-experience/minimal-coding-agent-composition/token-effect:
+  en: c5fa6713b1a77164
+  zh: 55d81550c8032c93
+/moarvex-sdk-minimal/model-experience/minimal-coding-agent-composition/kv-cache-effect:
+  en: dd887b6519f40ab3
+  zh: a98e56411fdc79df
+/moarvex-sdk-minimal/known-limitations-and-deferred-work:
+  en: ac21a61f2caba18e
+  zh: 13f6d01d8aae7a5a
+/moarvex-sdk-minimal/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

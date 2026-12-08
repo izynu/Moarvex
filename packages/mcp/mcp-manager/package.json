@@ -1,0 +1,92 @@
+{
+  "name": "@moarvex/mcp-manager",
+  "description": "MCP server manager: a settings-driven fleet of mcp-client instances with runtime status, restart, and probe",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/mcp/mcp-manager"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts",
+      "default": "./lib/types/types.js"
+    },
+    "./typert": {
+      "types": "./lib/typert.host.d.ts",
+      "default": "./lib/typert.host.js"
+    },
+    "./remote": {
+      "types": "./lib/typert.remote-client.d.ts",
+      "default": "./lib/typert.remote-client.js"
+    },
+    "./server": {
+      "types": "./lib/types/server-row.d.ts",
+      "default": "./lib/server-row.js"
+    },
+    "./src/*": "./src/*",
+    "./locale/*.json": "./locale/*.json",
+    "./server/locale/*.json": "./locale/server/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "locale/server/*.json",
+    "lib/index.js",
+    "lib/server-row.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "lib/typert.host.js",
+    "lib/typert.host.d.ts",
+    "lib/typert.remote-client.js",
+    "lib/typert.remote-client.d.ts",
+    "lib/typert.remote-client.d.ts.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/mcp-client": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/typert-protocol": "workspace:*",
+    "@moarvex/credentials": "workspace:*"
+  },
+  "dependencies": {
+    "@moarvex/timeout": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.2.0",
+    "@moarvex/credentials": "workspace:*",
+    "@moarvex/mcp-client": "workspace:*",
+    "@moarvex/settings": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/tool-testkit": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/app-boot": "workspace:*",
+    "@moarvex/config-editor": "workspace:*",
+    "@moarvex/hmr": "workspace:*",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/cordis-plugin-timer": "workspace:~",
+    "@moarvex/typert-protocol": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  }
+}

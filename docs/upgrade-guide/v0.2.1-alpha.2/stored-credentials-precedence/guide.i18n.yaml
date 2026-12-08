@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.1-alpha.2/stored-credentials-precedence/guide.md
+/:
+  en: 9fc8377bd2d6e38c
+  zh: b77fd76aeee0f592
+/a-stored-key-takes-precedence-over-an-exported-variable:
+  en: 56c2781164cfd570
+  zh: 042be0dac88ca519
+/a-stored-key-takes-precedence-over-an-exported-variable/change:
+  en: 0473cb467c304ce3
+  zh: d50752a5c45d0af1
+/a-stored-key-takes-precedence-over-an-exported-variable/migration:
+  en: 7044c51a570658da
+  zh: e5edf51456a04f48

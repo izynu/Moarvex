@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for ptc-runtime.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/ptc-runtime.md
+/ptc-runtime:
+  en: ccb77d616f6fac7c
+  zh: 1467faae0a0fd22d
+/ptc-runtime/the-run-request-in-result-out:
+  en: 3352d035ae2cd990
+  zh: 258fa26849390030
+/ptc-runtime/bindings-host-functions-as-program-globals:
+  en: ffca8d7dd1b7d365
+  zh: 590e8d5370b1757f
+/ptc-runtime/captured-output-and-the-failure-taxonomy:
+  en: fd79ff6aade0c823
+  zh: 5353baea1c9a68ab
+/ptc-runtime/the-service:
+  en: 59b9f1f0bc6c2380
+  zh: db96d29f969c02ff

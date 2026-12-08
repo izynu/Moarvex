@@ -1,0 +1,79 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/session/session-persistence/README.md
+/:
+  en: 99acbd5c1e2a16ce
+  zh: 31342508a4e1bf09
+/moarvex-session-persistence:
+  en: a58311a7c48b0b5e
+  zh: 0f930247d526f7fd
+/moarvex-session-persistence/summary:
+  en: 0a912c67aa810dd6
+  zh: bffd941a2c5a602a
+/moarvex-session-persistence/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-session-persistence/use-this-package:
+  en: bd48e96d14122170
+  zh: f8a06e7246b55a6f
+/moarvex-session-persistence/use-this-package/choosing-a-backend:
+  en: 4eb890bb7585621c
+  zh: a686ba53b4166a8c
+/moarvex-session-persistence/use-this-package/what-the-service-provides:
+  en: f34181d57ac1ea42
+  zh: 26c243f80ff99b12
+/moarvex-session-persistence/use-this-package/ownership-and-visibility:
+  en: 16d4abbb05a67360
+  zh: fc91863169570795
+/moarvex-session-persistence/use-this-package/the-live-write-path-and-shutdown-drain:
+  en: 282c5bc8a391159f
+  zh: 96682e345ef301f6
+/moarvex-session-persistence/use-this-package/resuming-and-crash-recovery:
+  en: 08b09dce0bcf47c8
+  zh: b6c5926d6e440a7b
+/moarvex-session-persistence/use-this-package/failures-and-recovery:
+  en: 3b536d66137e8f2a
+  zh: e1f0fbbad61f515e
+/moarvex-session-persistence/understand-the-implementation:
+  en: 7f641ae49ad08558
+  zh: ee1cb3f2709d6fa9
+/moarvex-session-persistence/understand-the-implementation/design-concept:
+  en: 3d21cded1f7e74ff
+  zh: 5f624aefebb1f63d
+/moarvex-session-persistence/understand-the-implementation/the-invariants-every-backend-honors:
+  en: a3b5e0e6747f5ab4
+  zh: fcbcc16c04e15edb
+/moarvex-session-persistence/understand-the-implementation/source-map:
+  en: 206eaa18456c97ff
+  zh: 40afc55b378ec11b
+/moarvex-session-persistence/understand-the-implementation/the-write-path-at-a-glance:
+  en: c920cf9262f4a563
+  zh: 0f8e3ff17e39c861
+/moarvex-session-persistence/understand-the-implementation/stored-record-validation:
+  en: e6aebf7b3cf1391e
+  zh: 2b5a1b04e6eb2e2a
+/moarvex-session-persistence/further-exploration:
+  en: 8f7fba7372435ec9
+  zh: 6c080b854f7aba07
+/moarvex-session-persistence/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-session-persistence/model-experience/resumed-conversation-history:
+  en: 062875aab7f3f138
+  zh: c7285918227e6f5c
+/moarvex-session-persistence/model-experience/resumed-conversation-history/what-the-model-sees:
+  en: f697ddcf1a13c439
+  zh: a3b5050484be4b9b
+/moarvex-session-persistence/model-experience/resumed-conversation-history/token-effect:
+  en: 375253768652244e
+  zh: c5bf6c3dcf707ab2
+/moarvex-session-persistence/model-experience/resumed-conversation-history/kv-cache-effect:
+  en: 70a8139de5fd1cec
+  zh: 66dfba4b93e63c55
+/moarvex-session-persistence/known-limitations-and-deferred-work:
+  en: 9ff5bd59b1f44633
+  zh: 941169a108cf6b47
+/moarvex-session-persistence/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

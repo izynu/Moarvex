@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-23-environment-transport-process-ownership.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-23-environment-transport-process-ownership.md
+/agent-note-environment-transports-own-execution-processes:
+  en: 283660f1110c2e96
+  zh: a4effcd843222ec2
+/agent-note-environment-transports-own-execution-processes/problem:
+  en: 31dd9b24bf6b2458
+  zh: 93934b1e3f3da549
+/agent-note-environment-transports-own-execution-processes/decision:
+  en: 910225ab6232a31a
+  zh: 8f9e4506165ed0a4
+/agent-note-environment-transports-own-execution-processes/alternatives-considered:
+  en: 4709bbf2c8199ca2
+  zh: 5cad7bb6327bb1ac
+/agent-note-environment-transports-own-execution-processes/consequences:
+  en: 9d2e22f481281feb
+  zh: 1c9d0b1af8e17843

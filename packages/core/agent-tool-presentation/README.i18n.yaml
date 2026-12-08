@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/core/agent-tool-presentation/README.md
+/:
+  en: 1c67fea11cb4a325
+  zh: 7dc1256148273b02
+/moarvex-agent-tool-presentation:
+  en: ed05a2d88d13d112
+  zh: 08d260685c63e6f5
+/moarvex-agent-tool-presentation/summary:
+  en: 85a4a3dd3c764f0e
+  zh: 3ad04605f48e2774
+/moarvex-agent-tool-presentation/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-agent-tool-presentation/use-this-package:
+  en: 4c226705b43a760d
+  zh: c6a4e820bb075001
+/moarvex-agent-tool-presentation/use-this-package/add-the-row-to-a-preset:
+  en: 30a543b57e299f17
+  zh: 8e6a03433231a57d
+/moarvex-agent-tool-presentation/use-this-package/what-ptc-mode-requires:
+  en: 7567c651c8f4bd46
+  zh: 81eca2cd99c56d68
+/moarvex-agent-tool-presentation/use-this-package/one-presentation-per-agent:
+  en: 46bf80f051175567
+  zh: 8f5e1623da5d1520
+/moarvex-agent-tool-presentation/understand-the-implementation:
+  en: ce7e776e9d516bdb
+  zh: 59d2751743db7795
+/moarvex-agent-tool-presentation/understand-the-implementation/design-concept:
+  en: e17f0c5facf0c5fc
+  zh: 7abe99c28dce4fd4
+/moarvex-agent-tool-presentation/understand-the-implementation/source-map:
+  en: fd74b044dced3585
+  zh: 3b2549d0c7df47a5
+/moarvex-agent-tool-presentation/understand-the-implementation/behavior-notes:
+  en: 54cdb837158edaf8
+  zh: 9596951414a9c61b
+/moarvex-agent-tool-presentation/further-exploration:
+  en: fe94cca048fc4473
+  zh: 1f9c64654ae6a26a
+/moarvex-agent-tool-presentation/model-experience:
+  en: d9bd1b236e5619fd
+  zh: 84f6b4e779fdbb28
+/moarvex-agent-tool-presentation/model-experience/kv-cache-effect:
+  en: c75b16e38577f026
+  zh: f802d115af4bf9a1
+/moarvex-agent-tool-presentation/known-limitations-and-deferred-work:
+  en: 583b046bb6d61acf
+  zh: 155601a35aac8ca8
+/moarvex-agent-tool-presentation/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

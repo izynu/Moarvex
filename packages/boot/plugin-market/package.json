@@ -1,0 +1,110 @@
+{
+  "name": "@moarvex/plugin-market",
+  "description": "Configured plugin market indexes for the Web Discover page and the plugin_market agent tool",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/boot/plugin-market"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts",
+      "default": "./lib/types/types.js"
+    },
+    "./tools": {
+      "types": "./lib/types/tools.d.ts",
+      "default": "./lib/types/tools.js"
+    },
+    "./typert": {
+      "types": "./lib/typert.host.d.ts",
+      "default": "./lib/typert.host.js"
+    },
+    "./remote": {
+      "types": "./lib/typert.remote-client.d.ts",
+      "default": "./lib/typert.remote-client.js"
+    },
+    "./src/*": "./src/*",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/worker.cjs",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "lib/typert.host.js",
+    "lib/typert.host.d.ts",
+    "lib/typert.remote-client.js",
+    "lib/typert.remote-client.d.ts",
+    "lib/typert.remote-client.d.ts.map",
+    "src"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@moarvex/app-boot": "workspace:*",
+    "@moarvex/atomic-write": "workspace:*",
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/package-manifest": "workspace:*",
+    "@moarvex/plugin-detail": "workspace:*",
+    "@moarvex/plugin-market-index": "workspace:*",
+    "@moarvex/timeout": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "execa": "^10.0.1",
+    "hosted-git-info": "^9.0.3",
+    "minisearch": "^7.2.0",
+    "semver": "^7.8.5",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/plugin-manager": "workspace:*",
+    "@moarvex/settings": "workspace:*",
+    "@moarvex/subprocess": "workspace:*",
+    "@moarvex/error": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/typert-protocol": "workspace:*"
+  },
+  "peerDependenciesMeta": {
+    "@moarvex/settings": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/cosmokit": "workspace:~",
+    "@moarvex/app-boot": "workspace:*",
+    "@moarvex/client-connection": "workspace:*",
+    "@moarvex/config-editor": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/error": "workspace:*",
+    "@moarvex/plugin-manager": "workspace:*",
+    "@moarvex/settings": "workspace:*",
+    "@moarvex/subprocess": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/tool-registry-native": "workspace:*",
+    "@moarvex/tool-testkit": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/typert-protocol": "workspace:*",
+    "@types/hosted-git-info": "^3.0.5",
+    "@types/semver": "^7.8.0",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  }
+}

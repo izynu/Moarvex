@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.2-alpha.2/fs-observation-policy-default-off/guide.md
+/:
+  en: 768d396d0890c144
+  zh: b8133e86c488bf50
+/filesystem-mutations-no-longer-require-a-prior-read-by-default:
+  en: 140d4908f50ee017
+  zh: c87f73af8fb19f6c
+/filesystem-mutations-no-longer-require-a-prior-read-by-default/change:
+  en: 5fce2afa4ae0bd2e
+  zh: a942d98a25a33775
+/filesystem-mutations-no-longer-require-a-prior-read-by-default/migration:
+  en: 0174a2e70f83a17b
+  zh: 4a595517aa023454

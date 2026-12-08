@@ -1,0 +1,124 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/shell/tool-pwsh/README.md
+/:
+  en: 83e748b077469aac
+  zh: f858d23ea8c1c6ba
+/moarvex-tool-pwsh:
+  en: 8067b63dbb4547e9
+  zh: cd6648034f355472
+/moarvex-tool-pwsh/summary:
+  en: 26530869112af46e
+  zh: 3ad673954cd2de0c
+/moarvex-tool-pwsh/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-tool-pwsh/use-this-package:
+  en: d0ded5c126dc4a19
+  zh: 6867aec47d3e1871
+/moarvex-tool-pwsh/use-this-package/when-to-choose-it:
+  en: aa29b439f53e1076
+  zh: 67b13e156e14ad89
+/moarvex-tool-pwsh/use-this-package/minimal-configuration:
+  en: 3f511b899a83a40f
+  zh: e2d35ab75c898a08
+/moarvex-tool-pwsh/use-this-package/running-a-command:
+  en: ad7bcbd33c60b855
+  zh: a1b79451de94ebe8
+/moarvex-tool-pwsh/use-this-package/foreground-commands-as-jobs:
+  en: e2ac7a741c287b92
+  zh: a9e95c0a84671f45
+/moarvex-tool-pwsh/use-this-package/windows-specific-sandbox-behavior:
+  en: 76f3f791f53d1005
+  zh: e5b262db24e6eb83
+/moarvex-tool-pwsh/use-this-package/what-can-go-wrong:
+  en: 5b4c0572d170b01e
+  zh: 82a01cf0097ccd92
+/moarvex-tool-pwsh/understand-the-implementation:
+  en: 165313776a851b51
+  zh: 828f48807036aff0
+/moarvex-tool-pwsh/understand-the-implementation/design-philosophy:
+  en: 8894d5a2921d09a2
+  zh: 7d0619e9d728ac28
+/moarvex-tool-pwsh/understand-the-implementation/source-map:
+  en: aa2adb29a0f27fcd
+  zh: 612829167064acd1
+/moarvex-tool-pwsh/understand-the-implementation/rendering-and-exit-markers:
+  en: 42101f297c46ccab
+  zh: c4ffc03424bf3029
+/moarvex-tool-pwsh/further-exploration:
+  en: 8f38796fdb437ab4
+  zh: 24cd5bbbfac687d9
+/moarvex-tool-pwsh/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-tool-pwsh/model-experience/system-prompt:
+  en: cf78b9dd5596495f
+  zh: bd44560f8c2435e8
+/moarvex-tool-pwsh/model-experience/system-prompt/what-the-model-sees:
+  en: ed8a75117d71cc5d
+  zh: 7b9119a5246d096e
+/moarvex-tool-pwsh/model-experience/system-prompt/what-the-model-sees/pwsh-guidance:
+  en: de907562b460fc1b
+  zh: 2a398555cc929dd3
+/moarvex-tool-pwsh/model-experience/system-prompt/token-effect:
+  en: 4fea242a5deec6d2
+  zh: 8dcbe863eb960a4d
+/moarvex-tool-pwsh/model-experience/system-prompt/kv-cache-effect:
+  en: 3959f5f66ff2f4be
+  zh: 66636c0d90becdb1
+/moarvex-tool-pwsh/model-experience/tool-schemas:
+  en: 3039bc5e7a796b21
+  zh: 6b7a9eaf69c9ea53
+/moarvex-tool-pwsh/model-experience/tool-schemas/what-the-model-sees:
+  en: d417cc95074a1e27
+  zh: f269aefe9898ce94
+/moarvex-tool-pwsh/model-experience/tool-schemas/token-effect:
+  en: 97cce067584eadff
+  zh: 54b1f5cd5899e7f3
+/moarvex-tool-pwsh/model-experience/tool-schemas/kv-cache-effect:
+  en: a6768b4fdc27de21
+  zh: 6d1d9b8357441af8
+/moarvex-tool-pwsh/model-experience/foreground-result:
+  en: d83f1f25a3719c54
+  zh: 445ca808e28dc936
+/moarvex-tool-pwsh/model-experience/foreground-result/what-the-model-sees:
+  en: f3691c5a09006efe
+  zh: 4e9fb6880fb3b0df
+/moarvex-tool-pwsh/model-experience/foreground-result/token-effect:
+  en: b2018adbda15b8a7
+  zh: efa06f083800a36b
+/moarvex-tool-pwsh/model-experience/foreground-result/kv-cache-effect:
+  en: f5d5f97a153f7c70
+  zh: 31911b4f3506d6c8
+/moarvex-tool-pwsh/model-experience/background-result:
+  en: 3f23f9211197b0b9
+  zh: 8cff3c78249b66ff
+/moarvex-tool-pwsh/model-experience/background-result/what-the-model-sees:
+  en: a471e423bb4fd271
+  zh: 8949b37acf642e0c
+/moarvex-tool-pwsh/model-experience/background-result/token-effect:
+  en: 1480a7a9ec4e3a96
+  zh: c7ec0cee960c8c99
+/moarvex-tool-pwsh/model-experience/background-result/kv-cache-effect:
+  en: f5d5f97a153f7c70
+  zh: 31911b4f3506d6c8
+/moarvex-tool-pwsh/model-experience/tool-errors:
+  en: 2d4f2c8605eccab3
+  zh: 67f1f0218f73c6bf
+/moarvex-tool-pwsh/model-experience/tool-errors/what-the-model-sees:
+  en: c595d3c1e7b94a84
+  zh: 129d927efad51501
+/moarvex-tool-pwsh/model-experience/tool-errors/token-effect:
+  en: 243bad012dd99c7f
+  zh: 5ee74905020bd49a
+/moarvex-tool-pwsh/model-experience/tool-errors/kv-cache-effect:
+  en: f5d5f97a153f7c70
+  zh: 31911b4f3506d6c8
+/moarvex-tool-pwsh/known-limitations-and-deferred-work:
+  en: 07f1de76aea8efef
+  zh: ae53f481869f3bdd
+/moarvex-tool-pwsh/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.2-alpha.2/web-search-default-provider/guide.md
+/:
+  en: 2a8012259f83b47f
+  zh: 913cf3290acedfd0
+/search-defaults-to-the-deepseek-search-api-exa-and-perplexity-are-removed:
+  en: 354c17e68cb6273c
+  zh: 262e3828d5289e95
+/search-defaults-to-the-deepseek-search-api-exa-and-perplexity-are-removed/change:
+  en: 3a0ef96fcb47d498
+  zh: 2589f4f58d25cfe3
+/search-defaults-to-the-deepseek-search-api-exa-and-perplexity-are-removed/migration:
+  en: 72ad2629503f1c11
+  zh: 7ae36dd155ca31c4

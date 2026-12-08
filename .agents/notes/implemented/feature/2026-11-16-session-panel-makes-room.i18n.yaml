@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for 2026-11-16-session-panel-makes-room.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-11-16-session-panel-makes-room.md
+/agent-note-the-transcript-moves-aside-for-the-docked-session-panel:
+  en: ad5654a06db81684
+  zh: 513436dd6d33bfb6
+/agent-note-the-transcript-moves-aside-for-the-docked-session-panel/problem:
+  en: a7dc0fb7768efe34
+  zh: a450f9314c228c2c
+/agent-note-the-transcript-moves-aside-for-the-docked-session-panel/decision:
+  en: 2120aa7bf642ec99
+  zh: af7493fa21357df0
+/agent-note-the-transcript-moves-aside-for-the-docked-session-panel/decision/the-body-owns-the-room-and-the-panel-asks-for-it:
+  en: e750d54efdf89773
+  zh: 7f637d5cfc1be1a7
+/agent-note-the-transcript-moves-aside-for-the-docked-session-panel/decision/one-probe-whose-answer-does-not-depend-on-the-room-made:
+  en: 8c63eaccc6d6f096
+  zh: 9eb45416d726ae68
+/agent-note-the-transcript-moves-aside-for-the-docked-session-panel/decision/width-handles-beside-the-docked-panel:
+  en: f474cd213b7d7d90
+  zh: c2a67709e43af311
+/agent-note-the-transcript-moves-aside-for-the-docked-session-panel/decision/one-motion-for-the-panel-and-the-transcript:
+  en: 4eadbde86859e05b
+  zh: a58c9ecd1cc45897
+/agent-note-the-transcript-moves-aside-for-the-docked-session-panel/alternatives-considered:
+  en: ba01c5fbc489fa68
+  zh: 1e61185fcefd509c
+/agent-note-the-transcript-moves-aside-for-the-docked-session-panel/consequences:
+  en: a9dfb9dc68ab2123
+  zh: e94de2ee21482fd3
+/agent-note-the-transcript-moves-aside-for-the-docked-session-panel/testing:
+  en: ac6c37d6e85c30ba
+  zh: 4d978cc079f323cc

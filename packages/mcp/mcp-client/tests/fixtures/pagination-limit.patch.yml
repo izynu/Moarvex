@@ -1,0 +1,11 @@
+- insert:
+    - id: mcp-pagination-limit
+      name: '@moarvex/mcp-client'
+      config:
+        transport: stdio
+        serverName: pagination-limit
+        command: !!js process.execPath
+        args: !!js '[process.env.MOARVEX_MCP_PAGINATION_FIXTURE]'
+        failOnStartupError: true
+        reconnect:
+          enabled: false

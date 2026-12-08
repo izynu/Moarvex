@@ -1,0 +1,12 @@
+# The Tencent Docs grant lives in the credential store, which the headless profile disables.
+- id: credentials
+  disabled: false
+
+- insert:
+    - id: mcp-manager
+      name: '@moarvex/mcp-manager'
+      inject: [credentials, mcpResources]
+    - id: tencent-docs
+      name: '@moarvex/tencent-docs'
+      config:
+        url: !!js process.env.MOARVEX_MCP_DEMO_URL

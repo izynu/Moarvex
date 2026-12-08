@@ -1,0 +1,391 @@
+# Bilingual-pair consistency record for tool-catalog.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/tool-catalog.md
+/:
+  en: 0be8ffbf23193557
+  zh: ce2c69aa86875171
+/tool-schema-catalog:
+  en: 58846af9ec5c785c
+  zh: 594be66e44676ca5
+/tool-schema-catalog/tool-package-map:
+  en: 1c67898da523f0e2
+  zh: 64ef8af422ad8546
+/tool-schema-catalog/moarvex-im:
+  en: 77d6ee05e0c3ccd3
+  zh: 77d6ee05e0c3ccd3
+/tool-schema-catalog/moarvex-im/im-history:
+  en: 6c1227a2696fab49
+  zh: 6c1227a2696fab49
+/tool-schema-catalog/moarvex-im/im-members:
+  en: 14319a20e2afa545
+  zh: 14319a20e2afa545
+/tool-schema-catalog/moarvex-im/im-read:
+  en: 7f4765144673fc36
+  zh: 7f4765144673fc36
+/tool-schema-catalog/moarvex-im/im-read-file:
+  en: 1259abf38f3e6f73
+  zh: 1259abf38f3e6f73
+/tool-schema-catalog/moarvex-im/im-read-image:
+  en: 8b705d054087e6f8
+  zh: 8b705d054087e6f8
+/tool-schema-catalog/moarvex-im/im-reply:
+  en: a3a892b3dee1d1f0
+  zh: a3a892b3dee1d1f0
+/tool-schema-catalog/moarvex-im/im-send:
+  en: 2869b8da22139254
+  zh: 2869b8da22139254
+/tool-schema-catalog/moarvex-im/im-send-file:
+  en: ce7e0f1bd72be9bf
+  zh: f2560c98b8b2d24c
+/tool-schema-catalog/moarvex-tool-session-control:
+  en: 7b110a24abb0149c
+  zh: 7b110a24abb0149c
+/tool-schema-catalog/moarvex-tool-session-control/session-send-message:
+  en: 18d9595228c8b355
+  zh: f79db0ac5fba57fe
+/tool-schema-catalog/moarvex-plugin-manager:
+  en: 2a84c4d14ee4b766
+  zh: 2a84c4d14ee4b766
+/tool-schema-catalog/moarvex-plugin-manager/plugin-manager:
+  en: 226997a013a0b3ed
+  zh: ffbd09dd0ed70da5
+/tool-schema-catalog/moarvex-plugin-market:
+  en: abdf8769f2969d61
+  zh: abdf8769f2969d61
+/tool-schema-catalog/moarvex-plugin-market/plugin-market:
+  en: 88ad04b3c941efcf
+  zh: 4350ca76840c4f3e
+/tool-schema-catalog/moarvex-mcp-resources:
+  en: 214854cc83fc84a0
+  zh: 214854cc83fc84a0
+/tool-schema-catalog/moarvex-mcp-resources/list-mcp-resource-templates:
+  en: 96275ece9d040944
+  zh: 1fa9744642601ece
+/tool-schema-catalog/moarvex-mcp-resources/list-mcp-resources:
+  en: bf4236607199d61e
+  zh: 82f4f749dcabc89f
+/tool-schema-catalog/moarvex-mcp-resources/read-mcp-resource:
+  en: 3d18f6cf5b4d32c3
+  zh: 5476db9b03602be0
+/tool-schema-catalog/moarvex-experimental-browser-use-stagehand-native:
+  en: ccf7d7343b5874df
+  zh: ccf7d7343b5874df
+/tool-schema-catalog/moarvex-experimental-browser-use-stagehand-native/stagehand-act:
+  en: c4b27bf62c534dcc
+  zh: 70c53824ed57ac23
+/tool-schema-catalog/moarvex-experimental-browser-use-stagehand-native/stagehand-extract:
+  en: ec7462ab99848155
+  zh: 632fe0249040708e
+/tool-schema-catalog/moarvex-experimental-browser-use-stagehand-native/stagehand-navigate:
+  en: ef97f063a037a006
+  zh: 27727ccc908e007f
+/tool-schema-catalog/moarvex-experimental-browser-use-stagehand-native/stagehand-observe:
+  en: 2068f1baa0a59e1b
+  zh: 5743c7b33e2c5ccb
+/tool-schema-catalog/moarvex-experimental-browser-use-stagehand-native/stagehand-screenshot:
+  en: 4910ab327694ee97
+  zh: 17e79e4366cb636d
+/tool-schema-catalog/moarvex-experimental-browser-use-stagehand-native/stagehand-tabs:
+  en: 5bfe89a5400bde36
+  zh: a940c5a935df6b9a
+/tool-schema-catalog/moarvex-tool-ask-user:
+  en: b15a818890083e5b
+  zh: b15a818890083e5b
+/tool-schema-catalog/moarvex-tool-ask-user/ask-user-question:
+  en: 3b4229cd9bb17116
+  zh: 10192c3aba0c3820
+/tool-schema-catalog/moarvex-tool-registry-ptc:
+  en: 5e1d62a004c37629
+  zh: 5e1d62a004c37629
+/tool-schema-catalog/moarvex-tool-registry-ptc/run-code:
+  en: e538c5c4b1bf36c9
+  zh: 6726bb01a1b58848
+/tool-schema-catalog/moarvex-plan-mode:
+  en: af59a0846cd9a2d4
+  zh: af59a0846cd9a2d4
+/tool-schema-catalog/moarvex-plan-mode/exit-plan-mode:
+  en: a50fc7ed9ed24d03
+  zh: 8f3f9f0ac2285a5e
+/tool-schema-catalog/moarvex-tool-bash:
+  en: a13be6ae0818841a
+  zh: a13be6ae0818841a
+/tool-schema-catalog/moarvex-tool-bash/bash:
+  en: b23330569d45d5f3
+  zh: 4be89d4a7a7f55bf
+/tool-schema-catalog/moarvex-tool-document:
+  en: fb587cf6026d7836
+  zh: fb587cf6026d7836
+/tool-schema-catalog/moarvex-tool-document/document-convert:
+  en: 5151990d020481ad
+  zh: 9080944bb0b34dc1
+/tool-schema-catalog/moarvex-tool-document/document-recalculate:
+  en: ef9a10084bff2772
+  zh: 44fca9e64208a120
+/tool-schema-catalog/moarvex-tool-document/document-render:
+  en: 5af4062dccd66406
+  zh: 827c7293bdef9b14
+/tool-schema-catalog/moarvex-tool-present:
+  en: 9649e3c0adb38a75
+  zh: 9649e3c0adb38a75
+/tool-schema-catalog/moarvex-tool-present/present:
+  en: 0730566f83b203a0
+  zh: 542ad4a41a968fc9
+/tool-schema-catalog/moarvex-tool-pwsh:
+  en: 1031f5ad51902916
+  zh: 1031f5ad51902916
+/tool-schema-catalog/moarvex-tool-pwsh/pwsh:
+  en: 8be6be3fd18b436e
+  zh: c6cd6ff983b51b71
+/tool-schema-catalog/moarvex-tool-cordis:
+  en: 912be5e138203005
+  zh: 912be5e138203005
+/tool-schema-catalog/moarvex-tool-cordis/cordis-inspect:
+  en: d8904906ea9264bd
+  zh: 458978a00e37d9ea
+/tool-schema-catalog/moarvex-tool-bash-persistent:
+  en: e84e37c076aeae1f
+  zh: e84e37c076aeae1f
+/tool-schema-catalog/moarvex-tool-bash-persistent/bash:
+  en: 765d71e3bee5c582
+  zh: 129acf9ad389107a
+/tool-schema-catalog/moarvex-tool-pwsh-persistent:
+  en: f7dc19020a0eb05f
+  zh: f7dc19020a0eb05f
+/tool-schema-catalog/moarvex-tool-pwsh-persistent/pwsh:
+  en: 875db8396172aece
+  zh: d5eaa2adbcd441f0
+/tool-schema-catalog/moarvex-tool-str-replace-editor:
+  en: 9a4a70ca42d3da06
+  zh: 9a4a70ca42d3da06
+/tool-schema-catalog/moarvex-tool-str-replace-editor/str-replace-editor:
+  en: fe703c9b24365b9f
+  zh: 27ce30a2d875d340
+/tool-schema-catalog/moarvex-tool-fs:
+  en: 090782e21b9a3e03
+  zh: 090782e21b9a3e03
+/tool-schema-catalog/moarvex-tool-fs/apply-patch:
+  en: 50b4939c9a1d96ac
+  zh: e733cc1156e2853c
+/tool-schema-catalog/moarvex-tool-fs/edit:
+  en: 5b6a252adde51af6
+  zh: 7aa172a5d8b9cbd2
+/tool-schema-catalog/moarvex-tool-fs/read:
+  en: 94bfc5b03c63baef
+  zh: 339338a0e74696c3
+/tool-schema-catalog/moarvex-tool-fs/read-image:
+  en: f6f7a1140066ce04
+  zh: d528e01a0939795a
+/tool-schema-catalog/moarvex-tool-fs/write:
+  en: 0d4d64e3419b38ec
+  zh: 1f0f3551b5002a30
+/tool-schema-catalog/moarvex-tool-fs-search:
+  en: 26abf8e72780121b
+  zh: 26abf8e72780121b
+/tool-schema-catalog/moarvex-tool-fs-search/glob:
+  en: 3ba734ba7852cdd5
+  zh: c6ce31ff2c195520
+/tool-schema-catalog/moarvex-tool-fs-search/grep:
+  en: a16b9da7ab19b92f
+  zh: f60f674560d34111
+/tool-schema-catalog/moarvex-tool-environment:
+  en: eabf894adbb08bfb
+  zh: eabf894adbb08bfb
+/tool-schema-catalog/moarvex-tool-environment/change-host:
+  en: 372113ed0129f4c0
+  zh: 116756053ce80b58
+/tool-schema-catalog/moarvex-tool-terminal:
+  en: 3bf4c6bca20f1845
+  zh: 3bf4c6bca20f1845
+/tool-schema-catalog/moarvex-tool-terminal/terminal-close:
+  en: 4da73ab1c95aadc6
+  zh: 998471bc4f5af00a
+/tool-schema-catalog/moarvex-tool-terminal/terminal-list:
+  en: 4cde2b1d38f93e04
+  zh: 2c93f43d54ec9da2
+/tool-schema-catalog/moarvex-tool-terminal/terminal-open:
+  en: 7051c20587ae426d
+  zh: 39a6aad70d643fbc
+/tool-schema-catalog/moarvex-tool-terminal/terminal-read:
+  en: 833b47cca9b00b9d
+  zh: 24b3db5b48f0446a
+/tool-schema-catalog/moarvex-tool-terminal/terminal-send:
+  en: 60a8805611533884
+  zh: 50e4ac6e7f7b9b0a
+/tool-schema-catalog/moarvex-tool-terminal/terminal-signal:
+  en: d19e34451211f182
+  zh: 20e1c6f527cc3ef1
+/tool-schema-catalog/moarvex-terminal-panel:
+  en: 3134c3ebe1407691
+  zh: 3134c3ebe1407691
+/tool-schema-catalog/moarvex-terminal-panel/user-terminal-list:
+  en: cf8134d5a4b5205e
+  zh: 4c435304529c4fcd
+/tool-schema-catalog/moarvex-terminal-panel/user-terminal-read:
+  en: fde323635b020d12
+  zh: 85db0c14977efa4a
+/tool-schema-catalog/moarvex-tool-goal:
+  en: 8ab786683bb81b2f
+  zh: 8ab786683bb81b2f
+/tool-schema-catalog/moarvex-tool-goal/create-goal:
+  en: 9ae877cdf8a641a3
+  zh: f83c3c09e80e4190
+/tool-schema-catalog/moarvex-tool-goal/get-goal:
+  en: 0b517f13dfde11fe
+  zh: b7ee7482e8ecde56
+/tool-schema-catalog/moarvex-tool-goal/update-goal:
+  en: 8cd71fea775600db
+  zh: b7b4086b9a82639d
+/tool-schema-catalog/moarvex-tool-schedule:
+  en: 8056b5d96ace546f
+  zh: 8056b5d96ace546f
+/tool-schema-catalog/moarvex-tool-schedule/schedule-create:
+  en: 7237e492f01fb8fb
+  zh: 2fd2bea81919baf6
+/tool-schema-catalog/moarvex-tool-schedule/schedule-edit:
+  en: 08db239b9e1c3e8f
+  zh: c3860a8f20a01965
+/tool-schema-catalog/moarvex-tool-schedule/schedule-list:
+  en: e2c657d431fd02a8
+  zh: 7651bf05938eff69
+/tool-schema-catalog/moarvex-tool-schedule/schedule-view:
+  en: fc4f62442452046c
+  zh: b086d5cc84906c6b
+/tool-schema-catalog/moarvex-tool-lsp:
+  en: 1e57a88c457a0590
+  zh: 1e57a88c457a0590
+/tool-schema-catalog/moarvex-tool-lsp/lsp:
+  en: 19cf63d6d3afd4fe
+  zh: 886bf372a17586dd
+/tool-schema-catalog/moarvex-tool-ralph:
+  en: 26998e8f682532fe
+  zh: 26998e8f682532fe
+/tool-schema-catalog/moarvex-tool-ralph/ralph:
+  en: 9a845f5ad6bb2308
+  zh: 6a9b4b828aa954fa
+/tool-schema-catalog/moarvex-tool-skill:
+  en: b72615a3df8d1437
+  zh: b72615a3df8d1437
+/tool-schema-catalog/moarvex-tool-skill/skill:
+  en: bdaf389278abada1
+  zh: d343dcede6c96932
+/tool-schema-catalog/moarvex-tool-session-list:
+  en: 4da0aea06952ad3c
+  zh: 4da0aea06952ad3c
+/tool-schema-catalog/moarvex-tool-session-list/list-session:
+  en: 8a04c79a2d8ef256
+  zh: 06e93b69aa95c6e9
+/tool-schema-catalog/moarvex-tool-session-list/list-workspace:
+  en: 4ef1f9f9c7018554
+  zh: c0539efc02eb6b9f
+/tool-schema-catalog/moarvex-tool-session-query:
+  en: 3f6a43fd03c29072
+  zh: 3f6a43fd03c29072
+/tool-schema-catalog/moarvex-tool-session-query/session-event-read:
+  en: 285bab0bd6b50949
+  zh: 9c839e05237a7226
+/tool-schema-catalog/moarvex-tool-session-query/session-event-search:
+  en: 5cd9f05b83f5797e
+  zh: dc6880566b0c5138
+/tool-schema-catalog/moarvex-tool-session-query/session-event-trace:
+  en: de64e837459d7313
+  zh: 60bfcb3691ab862c
+/tool-schema-catalog/moarvex-tool-session-query/session-search:
+  en: c7bc2ee2892bf0e9
+  zh: 1cd6a5d6f7494ca1
+/tool-schema-catalog/moarvex-tool-session-query/session-trace:
+  en: 1ed99dc28e173b4c
+  zh: 9979b2168be2579c
+/tool-schema-catalog/moarvex-experimental-tool-subagent-oar:
+  en: 3d2affdf00a00b57
+  zh: 3d2affdf00a00b57
+/tool-schema-catalog/moarvex-experimental-tool-subagent-oar/subagent-oar:
+  en: 7d17038074234e9b
+  zh: 7ebf2be8546d520e
+/tool-schema-catalog/moarvex-tool-subagent:
+  en: 032133130b302026
+  zh: 032133130b302026
+/tool-schema-catalog/moarvex-tool-subagent/list-subagent-models:
+  en: 1fa8a23ffccd029f
+  zh: 5d1b9d618976d580
+/tool-schema-catalog/moarvex-tool-subagent/subagent:
+  en: 16b2bdc54e3eb236
+  zh: 69920b22c65a7e8f
+/tool-schema-catalog/moarvex-tool-subagent-control:
+  en: 791adf7e43795015
+  zh: 791adf7e43795015
+/tool-schema-catalog/moarvex-tool-subagent-control/interrupt-agent:
+  en: a622b15cc2598d51
+  zh: ece4b2af6a11c49c
+/tool-schema-catalog/moarvex-tool-subagent-control/list-agents:
+  en: c2a47635c43913a4
+  zh: 39880ac5f8dbf032
+/tool-schema-catalog/moarvex-tool-subagent-control/send-message:
+  en: b53326fedeab850d
+  zh: ecb75b6ce31da009
+/tool-schema-catalog/moarvex-tool-subagent-control/wait-agent:
+  en: 05cc34662af3549e
+  zh: 40b21c506469578e
+/tool-schema-catalog/moarvex-tool-jobs:
+  en: 6e5cd644436119d8
+  zh: 6e5cd644436119d8
+/tool-schema-catalog/moarvex-tool-jobs/job-kill:
+  en: 14294cc1988ae768
+  zh: 80a9152bdc02723f
+/tool-schema-catalog/moarvex-tool-jobs/job-list:
+  en: 0c37fb1fed979d72
+  zh: 5ea9d07f5a4a8a6c
+/tool-schema-catalog/moarvex-tool-jobs/job-output:
+  en: a2ceaa3f0c62c600
+  zh: 948fceecee2906fe
+/tool-schema-catalog/moarvex-tool-agent-team:
+  en: b26311cbbcee1c1c
+  zh: b26311cbbcee1c1c
+/tool-schema-catalog/moarvex-tool-agent-team/team-task-create:
+  en: ac9ed819b705b4b8
+  zh: 306477d2d457369a
+/tool-schema-catalog/moarvex-tool-agent-team/team-task-get:
+  en: bca1abf330638c19
+  zh: 903bfa977f75c046
+/tool-schema-catalog/moarvex-tool-agent-team/team-task-list:
+  en: 8001eda7e9ff6a25
+  zh: 2414761029f21404
+/tool-schema-catalog/moarvex-tool-agent-team/team-task-update:
+  en: 43d9fb6a98992289
+  zh: babb35cf735e3fb2
+/tool-schema-catalog/moarvex-tool-todo:
+  en: 56f8b553c15088a5
+  zh: 56f8b553c15088a5
+/tool-schema-catalog/moarvex-tool-todo/todo-write:
+  en: d58aeb51d02bf2ab
+  zh: a1d810444b269838
+/tool-schema-catalog/moarvex-experimental-tool-worktree:
+  en: dc0fc189f7928091
+  zh: dc0fc189f7928091
+/tool-schema-catalog/moarvex-experimental-tool-worktree/enter-worktree:
+  en: fb9a393b6fe3523f
+  zh: 02de205e99537ef2
+/tool-schema-catalog/moarvex-experimental-tool-worktree/exit-worktree:
+  en: 05bdc37985a45cad
+  zh: 60628a599763de7f
+/tool-schema-catalog/moarvex-tool-workflow:
+  en: 6f03b5ad7919d8ad
+  zh: 6f03b5ad7919d8ad
+/tool-schema-catalog/moarvex-tool-workflow/workflow:
+  en: 76ed5b9183a1308b
+  zh: e311021a6a79b87f
+/tool-schema-catalog/moarvex-tool-workspace-dependencies:
+  en: ec6d73e057d2a6fd
+  zh: ec6d73e057d2a6fd
+/tool-schema-catalog/moarvex-tool-workspace-dependencies/load-workspace-dependencies:
+  en: 5d31c3dc0e88d5af
+  zh: 7b1e97e6d6f5bbb0
+/tool-schema-catalog/moarvex-tool-web:
+  en: cffd437f83067994
+  zh: cffd437f83067994
+/tool-schema-catalog/moarvex-tool-web/web-fetch:
+  en: 8673f203aea9bdf2
+  zh: 4e17783ffdf34c83
+/tool-schema-catalog/moarvex-tool-web/web-search:
+  en: cc1ad38bf0006710
+  zh: 324eacb827a09e93

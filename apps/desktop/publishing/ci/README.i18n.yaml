@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write apps/desktop/publishing/ci/README.md
+/:
+  en: 5bbdeb4ea94502b4
+  zh: 107894e10c74d22d
+/desktop-ci-publication:
+  en: 508133ce38081207
+  zh: de197e3f8bf993d0
+/desktop-ci-publication/summary:
+  en: 9ad1729f3d736865
+  zh: d82098b211aca40e
+/desktop-ci-publication/table-of-contents:
+  en: 37d76f8473b967b7
+  zh: d211cc54af96672d
+/desktop-ci-publication/setup-sequence:
+  en: 32748bdb88e92cfe
+  zh: e693fbb0503ed6f2
+/desktop-ci-publication/runner-labels-and-queue-diagnosis:
+  en: 45775347cc70e381
+  zh: 0cf98fae816c277e
+/desktop-ci-publication/machine-setup:
+  en: 0788822fc6d3e1b9
+  zh: 660e9f0c17c2cc79
+/desktop-ci-publication/package-and-publish:
+  en: e8eb52ecf491e847
+  zh: 9174010f1be4749d
+/desktop-ci-publication/rollout-and-website-publication:
+  en: c85c8b201de0d03e
+  zh: d45195e70f4d3756
+/desktop-ci-publication/recovery-and-records:
+  en: eca08a91e3b77814
+  zh: 0d00c770e8729c01
+/desktop-ci-publication/restore-a-channel:
+  en: 1b2e40a224e2e3b7
+  zh: dc8302efc0bd78ad
+/desktop-ci-publication/dev-note:
+  en: b75c8458928b72b9
+  zh: 003ba4e17b4b5269

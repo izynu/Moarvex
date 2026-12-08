@@ -1,0 +1,63 @@
+{
+  "name": "@moarvex/settings",
+  "description": "Abstract user-settings seam (ctx.settings) for the Moarvex",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/settings/settings"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts",
+      "default": "./lib/types/types.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/schemastery": "workspace:~"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "@moarvex/cordis-plugin-timer": "workspace:~",
+    "@moarvex/app-boot": "workspace:*",
+    "@moarvex/hmr": "workspace:*",
+    "@moarvex/agent-default-model": "workspace:*",
+    "yaml": "^2.8.1"
+  },
+  "dependencies": {
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/config-editor": "workspace:*",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/cosmokit": "workspace:~",
+    "yaml": "^2.8.1"
+  }
+}

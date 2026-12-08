@@ -1,0 +1,64 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/session/session-log-deepseek/README.md
+/:
+  en: 29b2294131f1a592
+  zh: 6d7f4fa9e1f46943
+/moarvex-session-log-deepseek:
+  en: 33c3e0ea234cb9dc
+  zh: 4c668e88dbf9eb2f
+/moarvex-session-log-deepseek/summary:
+  en: 82953615defe20de
+  zh: 4c3ac73030fdcb19
+/moarvex-session-log-deepseek/table-of-contents:
+  en: 56e52c8092ac5e04
+  zh: 1365221a3cdca854
+/moarvex-session-log-deepseek/configuration:
+  en: 13518c934781d201
+  zh: 9fec773403a613b4
+/moarvex-session-log-deepseek/request-field:
+  en: 9134d4542f3df934
+  zh: e818dcf39ed61f5d
+/moarvex-session-log-deepseek/upload-exclusions:
+  en: 9d303e05a05a8737
+  zh: 8b12d1e7a2d04060
+/moarvex-session-log-deepseek/acceptance-and-retry:
+  en: e4aff996e107d626
+  zh: 060e0e5cc538ad83
+/moarvex-session-log-deepseek/subagent-headers:
+  en: 6af56e067dd88776
+  zh: 46f4c7a4bac5487a
+/moarvex-session-log-deepseek/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-session-log-deepseek/model-experience/session-log-metadata:
+  en: 468b9eaee350f6e2
+  zh: c192ad6228e7044d
+/moarvex-session-log-deepseek/model-experience/session-log-metadata/what-the-model-sees:
+  en: d4f3f77708e5d591
+  zh: 5699c2840f36d8cc
+/moarvex-session-log-deepseek/model-experience/session-log-metadata/token-effect:
+  en: 6a1bb7bbc7db7f06
+  zh: 94ddaa773b7538f7
+/moarvex-session-log-deepseek/model-experience/session-log-metadata/kv-cache-effect:
+  en: dcf00aa1af688f09
+  zh: df5851d66c3a6b4f
+/moarvex-session-log-deepseek/model-experience/subagent-headers:
+  en: 9df89ba472a65f17
+  zh: 374a61c978934ad4
+/moarvex-session-log-deepseek/model-experience/subagent-headers/what-the-model-sees:
+  en: 99a4542bb791b927
+  zh: c1ffcdb323979320
+/moarvex-session-log-deepseek/model-experience/subagent-headers/token-effect:
+  en: a013bd1af16624a1
+  zh: fceb63797c7e7063
+/moarvex-session-log-deepseek/model-experience/subagent-headers/kv-cache-effect:
+  en: dcf00aa1af688f09
+  zh: df5851d66c3a6b4f
+/moarvex-session-log-deepseek/known-limitations-and-deferred-work:
+  en: 888a23e3d3d17822
+  zh: b9058bb51f161e05
+/moarvex-session-log-deepseek/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

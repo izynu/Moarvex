@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-09-27-observation-waits-on-observed-state.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/testing/2026-09-27-observation-waits-on-observed-state.md
+/agent-note-windows-lane-observations-wait-on-the-state-they-read:
+  en: 9f4562bae35fb7eb
+  zh: 9617a42ceefd8e45
+/agent-note-windows-lane-observations-wait-on-the-state-they-read/problem:
+  en: 270b015afc8de8ac
+  zh: 65aeb1e270d19a27
+/agent-note-windows-lane-observations-wait-on-the-state-they-read/decision:
+  en: 55a0bcab15f38620
+  zh: 677545442a19c7dc
+/agent-note-windows-lane-observations-wait-on-the-state-they-read/alternatives-considered:
+  en: 00e59c561085e081
+  zh: 4f6ac4dfc3259f58
+/agent-note-windows-lane-observations-wait-on-the-state-they-read/consequences:
+  en: ee581d7bbdfb3da8
+  zh: ea0fdd1b35543dc2
+/agent-note-windows-lane-observations-wait-on-the-state-they-read/deferred:
+  en: ee7848995a0905a0
+  zh: 85a72ab550b0707d

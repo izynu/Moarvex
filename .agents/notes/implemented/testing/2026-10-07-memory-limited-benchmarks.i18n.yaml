@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for 2026-10-07-memory-limited-benchmarks.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/testing/2026-10-07-memory-limited-benchmarks.md
+/agent-note-memory-limited-benchmark-reruns:
+  en: d9759556821d9468
+  zh: 34a31890ad2150c7
+/agent-note-memory-limited-benchmark-reruns/problem:
+  en: 5f14292c1ab1d320
+  zh: 3050cefbdd60f3fa
+/agent-note-memory-limited-benchmark-reruns/decision:
+  en: 3cf2db98939b3994
+  zh: f80a1d3d6049381a
+/agent-note-memory-limited-benchmark-reruns/decision/cases:
+  en: 4e45781806c11a6e
+  zh: a53dd5e336606d0a
+/agent-note-memory-limited-benchmark-reruns/decision/limit-and-endpoint:
+  en: a314408967c5a450
+  zh: 2b6ed3e1a96fe272
+/agent-note-memory-limited-benchmark-reruns/calibration-evidence:
+  en: ffe31b42aa199614
+  zh: 29e4a3297ab55853
+/agent-note-memory-limited-benchmark-reruns/alternatives-considered:
+  en: 3ca874dfab40b39e
+  zh: 852dc832ce831ed7
+/agent-note-memory-limited-benchmark-reruns/consequences:
+  en: cb213ef0e7506c8f
+  zh: 3da65a3981c2518d

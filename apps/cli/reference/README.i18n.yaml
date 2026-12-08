@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write apps/cli/reference/README.md
+/moa-cli-behavior-reference:
+  en: 06e0da6a74f4d9d3
+  zh: 79205aa2ffbed95a
+/moa-cli-behavior-reference/profile-boot:
+  en: ae736e5be4c02397
+  zh: e8e3c42912009d8b
+/moa-cli-behavior-reference/profile-boot/app-arguments:
+  en: 7ffd61553fcd5a06
+  zh: 6c698c62dcd3b0ec
+/moa-cli-behavior-reference/profile-boot/config-schema-dump:
+  en: 05b2bfd8a9469482
+  zh: a2afc79e63d8d7f3
+/moa-cli-behavior-reference/startup-diagnostics:
+  en: 2d6d0fcdae8b14b4
+  zh: 8cd2f94e11ada74e
+/moa-cli-behavior-reference/plugin-management:
+  en: 4e2e954c4f32674e
+  zh: 66f00124bab72d35
+/moa-cli-behavior-reference/web-profile:
+  en: 6d0ee7263bcc4ec2
+  zh: ff38f6e35e2dabe4
+/moa-cli-behavior-reference/shared-deployment-behavior:
+  en: e4e648ad501dd6f1
+  zh: ac558a57d8d08736
+/moa-cli-behavior-reference/source-execution:
+  en: 2d342a3722ede349
+  zh: 2e6131a195317728

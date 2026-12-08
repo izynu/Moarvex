@@ -1,0 +1,70 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/session/session-persistence-jsonl/README.md
+/:
+  en: cc97ed79d262bf09
+  zh: 90a141669dc844f3
+/moarvex-session-persistence-jsonl:
+  en: 6e55101028e738af
+  zh: 662323734a91b294
+/moarvex-session-persistence-jsonl/summary:
+  en: c14ab958cb567aa7
+  zh: af81d07e9b6a4dfc
+/moarvex-session-persistence-jsonl/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-session-persistence-jsonl/use-this-package:
+  en: d6112142a705ec43
+  zh: f0914d9e37216f97
+/moarvex-session-persistence-jsonl/use-this-package/when-to-choose-it:
+  en: 743c081fa7b1fd3e
+  zh: 7b2e78d2f7ed374c
+/moarvex-session-persistence-jsonl/use-this-package/minimal-configuration:
+  en: bcd3666687336929
+  zh: ab118fbe0ffbf728
+/moarvex-session-persistence-jsonl/use-this-package/on-disk-layout:
+  en: e20cf32540d7c785
+  zh: 67e182529e9211ca
+/moarvex-session-persistence-jsonl/use-this-package/durability-and-crash-semantics:
+  en: 19b05861c36e41c1
+  zh: 7aacc8d9351066ce
+/moarvex-session-persistence-jsonl/use-this-package/reading-the-logs:
+  en: be142c4eccb50abd
+  zh: 2d8be0a233406562
+/moarvex-session-persistence-jsonl/understand-the-implementation:
+  en: a35407bb25671e7e
+  zh: 6a00f9510c85adcb
+/moarvex-session-persistence-jsonl/understand-the-implementation/design-concept:
+  en: a422bd0f74a5b31a
+  zh: edc47e9530c87f67
+/moarvex-session-persistence-jsonl/understand-the-implementation/physical-encoding:
+  en: 5aaf80115840318f
+  zh: 0b0fb2b2e085a111
+/moarvex-session-persistence-jsonl/understand-the-implementation/source-map:
+  en: 2a4fd4bde1da0a1b
+  zh: d7a8cbdad7beee09
+/moarvex-session-persistence-jsonl/further-exploration:
+  en: fe1e593bd857b9ae
+  zh: cbe4ffd9d193d19a
+/moarvex-session-persistence-jsonl/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-session-persistence-jsonl/model-experience/resumed-conversation-history:
+  en: 062875aab7f3f138
+  zh: c7285918227e6f5c
+/moarvex-session-persistence-jsonl/model-experience/resumed-conversation-history/what-the-model-sees:
+  en: 2a3b5c6e3860eef6
+  zh: 82afe0f0359581b6
+/moarvex-session-persistence-jsonl/model-experience/resumed-conversation-history/token-effect:
+  en: 8fb2f7cdba1ff320
+  zh: e130ec2a92a53a5c
+/moarvex-session-persistence-jsonl/model-experience/resumed-conversation-history/kv-cache-effect:
+  en: 53ce4da7ce68d21c
+  zh: 10f40bc354100f77
+/moarvex-session-persistence-jsonl/known-limitations-and-deferred-work:
+  en: fe2d2f120274ddca
+  zh: 702a2bef3b8e79f1
+/moarvex-session-persistence-jsonl/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

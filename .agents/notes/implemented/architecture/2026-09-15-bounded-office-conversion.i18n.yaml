@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-09-15-bounded-office-conversion.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-15-bounded-office-conversion.md
+/agent-note-bounded-shared-office-conversion:
+  en: 51a8afd40f058300
+  zh: 02cfc13a878c0ce9
+/agent-note-bounded-shared-office-conversion/problem:
+  en: b305613daff5a763
+  zh: 1aba13289664f65c
+/agent-note-bounded-shared-office-conversion/decision:
+  en: ba344d9cddb56410
+  zh: 6b5878185647b1b2
+/agent-note-bounded-shared-office-conversion/alternatives-considered:
+  en: 5aa5d37224d207b6
+  zh: 4cf5e18ad5bf7d31
+/agent-note-bounded-shared-office-conversion/consequences:
+  en: c2800ff56c8f89d1
+  zh: 3b3710072b59c443
+/agent-note-bounded-shared-office-conversion/related:
+  en: 9bfef00196c924e1
+  zh: 3e05c3e2eb4b6ab2

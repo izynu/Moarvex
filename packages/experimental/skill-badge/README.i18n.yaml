@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/skill-badge/README.md
+/:
+  en: 2a3b4abd4d971673
+  zh: bfb007ddc04f88c4
+/moarvex-skill-badge:
+  en: 639163bfcd0756ee
+  zh: b297e98311ad87ac
+/moarvex-skill-badge/summary:
+  en: b6ebb546f4e019f8
+  zh: b8e27d30e0432c49
+/moarvex-skill-badge/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-skill-badge/use-this-package:
+  en: 3039868101d5a2d0
+  zh: 37e6b88e8004a7db
+/moarvex-skill-badge/use-this-package/when-to-choose-it:
+  en: a640957642d287ee
+  zh: 282a2cbe93077117
+/moarvex-skill-badge/use-this-package/enable-the-plugin:
+  en: dfe475f08d639eef
+  zh: defa362e4eb781b5
+/moarvex-skill-badge/use-this-package/what-the-badge-skill-provides:
+  en: cb4c2cc9a17e097b
+  zh: d96a86b2872c44a2
+/moarvex-skill-badge/use-this-package/observable-success-and-failures:
+  en: c202a34a1b745035
+  zh: 7cbea33ae7ba9bcc
+/moarvex-skill-badge/understand-the-implementation:
+  en: 63465b0133f30e85
+  zh: 84bebb7c1fe0ceba
+/moarvex-skill-badge/understand-the-implementation/design-concept:
+  en: d85415e481ec7104
+  zh: 40b831778c99362d
+/moarvex-skill-badge/understand-the-implementation/source-map:
+  en: 77abba72cbfaa6f8
+  zh: f8a51680f5890bb9
+/moarvex-skill-badge/further-exploration:
+  en: d64df861334f1dac
+  zh: ab64d8f60e7651ee
+/moarvex-skill-badge/model-experience:
+  en: 62543f3bd8d5bfb4
+  zh: af3a4aed946418f9
+/moarvex-skill-badge/model-experience/kv-cache-effect:
+  en: 5b5bcb4fc0513bef
+  zh: 67a1d939c6a18c2e
+/moarvex-skill-badge/known-limitations-and-deferred-work:
+  en: fc9463ad1f5d3ccd
+  zh: 2c1ba1691f0775e0
+/moarvex-skill-badge/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/im-connector/README.md
+/:
+  en: 7d93a3d92ee06b47
+  zh: 7a50b8fab1133713
+/moarvex-im-connector:
+  en: fb2a3c75338d1359
+  zh: 6827a151e8a3380b
+/moarvex-im-connector/summary:
+  en: a418f9528739d55e
+  zh: 675e87dd50cc14d3
+/moarvex-im-connector/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 4ebceb2533647b32
+/moarvex-im-connector/use-this-package:
+  en: b1c9d0833a10b8e3
+  zh: bf825ac8ab834867
+/moarvex-im-connector/use-this-package/register-a-platform:
+  en: 86b7df65704f59c3
+  zh: a80c9e45ac50f475
+/moarvex-im-connector/use-this-package/manage-bots:
+  en: 9b6aeae54fce3309
+  zh: 12791da13e4953b0
+/moarvex-im-connector/use-this-package/relationship-to-connector-plugins:
+  en: 379998174d117458
+  zh: fdca443e4b23a245
+/moarvex-im-connector/understand-the-implementation:
+  en: a2ee7a2ba2afd36d
+  zh: 198ffa739743a87c
+/moarvex-im-connector/understand-the-implementation/source-map:
+  en: 2a08e1bf46a56cd2
+  zh: c83928aeff15bea9
+/moarvex-im-connector/further-exploration:
+  en: 46f594b02a064d7e
+  zh: a87888fb34aae4e8
+/moarvex-im-connector/model-experience:
+  en: 16e39bb6042eb0ce
+  zh: 067ab6cdc8c65444
+/moarvex-im-connector/model-experience/kv-cache-effect:
+  en: 976fbc5fd3b67e6b
+  zh: 33f501032c3ba505
+/moarvex-im-connector/known-limitations-and-deferred-work:
+  en: 3e20fe920a990f0e
+  zh: 8aaa8553a2ac6420
+/moarvex-im-connector/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 4f9f026b33f03db6

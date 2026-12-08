@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-09-16-creator-persistent-plugin-management.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-16-creator-persistent-plugin-management.md
+/agent-note-creator-mode-installs-persistent-plugin-bundles:
+  en: aae587ef485c76e7
+  zh: 74e4bdc986b35185
+/agent-note-creator-mode-installs-persistent-plugin-bundles/problem:
+  en: 44615a7a0939054e
+  zh: b8efa721321ba0d7
+/agent-note-creator-mode-installs-persistent-plugin-bundles/decision:
+  en: 302311b3e4b5e55e
+  zh: ab55c4328f1e6065
+/agent-note-creator-mode-installs-persistent-plugin-bundles/alternatives-considered:
+  en: af527d8aabdfd59c
+  zh: 34388da992d2ab56
+/agent-note-creator-mode-installs-persistent-plugin-bundles/consequences:
+  en: f27b9e492a6035e0
+  zh: 3d7832ad169b7daa

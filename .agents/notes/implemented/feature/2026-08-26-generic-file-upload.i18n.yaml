@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for 2026-08-26-generic-file-upload.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-08-26-generic-file-upload.md
+/agent-note-generic-file-upload:
+  en: b5e8b039290265a1
+  zh: 83a7ef137b76e292
+/agent-note-generic-file-upload/problem:
+  en: e7c3b5d7702714fe
+  zh: 268f162b553b37d1
+/agent-note-generic-file-upload/decision:
+  en: 6ca4aa764f21decb
+  zh: 43c402fc2f8ed30e
+/agent-note-generic-file-upload/alternatives-considered:
+  en: a17c88b48e82c873
+  zh: 616bef318c86c43a
+/agent-note-generic-file-upload/consequences:
+  en: 23a924f66b8a0a09
+  zh: 72b64e941f2266b8
+/agent-note-generic-file-upload/testing:
+  en: 3a50ac370d51cda9
+  zh: d490f58922f8795b
+/agent-note-generic-file-upload/related:
+  en: 03cd7d531da330eb
+  zh: a2b8e02e5a5e356e

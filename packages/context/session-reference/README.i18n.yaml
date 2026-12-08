@@ -1,0 +1,67 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/context/session-reference/README.md
+/:
+  en: 5609ff124a8402a2
+  zh: dbe8216d8a5cad0a
+/moarvex-session-reference:
+  en: d70351d8d8dfd46e
+  zh: 3a9f960dbb7f5c4c
+/moarvex-session-reference/summary:
+  en: 0ecf3aaf11655a2f
+  zh: 2f038f0db6ee2b8a
+/moarvex-session-reference/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-session-reference/use-this-package:
+  en: 5204d64418ff8969
+  zh: d7cabc99294e480e
+/moarvex-session-reference/use-this-package/mention-syntax:
+  en: 21b7b6408449ee22
+  zh: b922df49441f9f0b
+/moarvex-session-reference/use-this-package/what-the-agent-gets:
+  en: 0942e28bfd0d07da
+  zh: ca109508b18b4c14
+/moarvex-session-reference/use-this-package/finding-sessions-to-reference:
+  en: d6b6f4672238964c
+  zh: 2bd01a905cbd5d85
+/moarvex-session-reference/use-this-package/configuration:
+  en: 7f489db3fb97558a
+  zh: 834ce5f3248dda68
+/moarvex-session-reference/understand-the-implementation:
+  en: db349483e453caf7
+  zh: 70035c291e1efe84
+/moarvex-session-reference/understand-the-implementation/design-concept:
+  en: 78b772a1050bf8ad
+  zh: 8afe3b28ce696313
+/moarvex-session-reference/understand-the-implementation/source-map:
+  en: cd04c971c7d774ef
+  zh: d1e941ebdbb4c4e6
+/moarvex-session-reference/understand-the-implementation/main-flow:
+  en: 019e5e19f9b3d7fd
+  zh: 52ccf291f53d41fc
+/moarvex-session-reference/further-exploration:
+  en: 81576ddf643e8e6a
+  zh: b24d7a5825280693
+/moarvex-session-reference/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-session-reference/model-experience/referenced-session-background:
+  en: 05d3418d162640be
+  zh: 3dd8407f2dc61586
+/moarvex-session-reference/model-experience/referenced-session-background/what-the-model-sees:
+  en: 375550519407bc3d
+  zh: 037324246f4fb515
+/moarvex-session-reference/model-experience/referenced-session-background/token-effect:
+  en: f3d69ed47a577be0
+  zh: 196a872914778634
+/moarvex-session-reference/model-experience/referenced-session-background/kv-cache-effect:
+  en: 530d6417585b5c9e
+  zh: abf1597589e8de17
+/moarvex-session-reference/known-limitations-and-deferred-work:
+  en: fce2f29b6a71b7f4
+  zh: 31440d93a112d5de
+/moarvex-session-reference/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

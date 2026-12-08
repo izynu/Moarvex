@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/guard/README.md
+/:
+  en: 686a2d1a60d83d95
+  zh: a83604e78920e5f8
+/guard-loop-hygiene-guard-family:
+  en: aaa03297134c70c6
+  zh: bfa0a0ec71837fa7
+/guard-loop-hygiene-guard-family/summary:
+  en: bf3e84858b18a65b
+  zh: 5c2baffa17a6112e
+/guard-loop-hygiene-guard-family/table-of-contents:
+  en: 1eb35b015a6c423f
+  zh: a8a3dceee2c9e943
+/guard-loop-hygiene-guard-family/packages:
+  en: 448652b73cd8c521
+  zh: ace8caa42eeacc1a
+/guard-loop-hygiene-guard-family/related-documentation:
+  en: 61cbb2014a8a9bcb
+  zh: d8c3ce66fc992a24
+/guard-loop-hygiene-guard-family/dev-note:
+  en: 5de1d6304e00c58f
+  zh: 8d8225361cfa29e5

@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for 2026-09-05-client-resource-model.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-05-client-resource-model.md
+/agent-note-client-resource-model:
+  en: 990faabaf4ba4190
+  zh: 203ded174d6d9264
+/agent-note-client-resource-model/problem:
+  en: 22aec3ac5b197342
+  zh: 0cd0b1f8094addb3
+/agent-note-client-resource-model/decision:
+  en: 42c2dd4cc736237a
+  zh: 1a8c4d53d5c6b7df
+/agent-note-client-resource-model/decision/addresses:
+  en: 66503c9659922d0c
+  zh: de1c7216b5927a4b
+/agent-note-client-resource-model/decision/the-service:
+  en: f42277e961bb7209
+  zh: 9f3f8a50ad55cf4a
+/agent-note-client-resource-model/decision/the-hook:
+  en: 4f082c4f5a44320a
+  zh: eba5449b7a1fd52e
+/agent-note-client-resource-model/decision/frames:
+  en: e45d4bf5073ea790
+  zh: fe1e4154368ae7ca
+/agent-note-client-resource-model/decision/lifecycle:
+  en: 3f7521250ace02f8
+  zh: 68eba76e9960e65e
+/agent-note-client-resource-model/alternatives-considered:
+  en: 8752e3fbdbbfbda0
+  zh: 2e96108e02b32d8f
+/agent-note-client-resource-model/consequences:
+  en: 3eda54cb5d74ed00
+  zh: ce60b6fef04acb9a
+/agent-note-client-resource-model/testing:
+  en: ca2c610e4f0352ac
+  zh: fbaa69ee8de7e4c1
+/agent-note-client-resource-model/deferred:
+  en: 748abd095cefd184
+  zh: 895c80bba8a4ab9d

@@ -1,0 +1,70 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/boot/plugin-manager/README.md
+/:
+  en: 65283627208ef4c9
+  zh: aa3f833ec24bb65a
+/moarvex-plugin-manager:
+  en: 1c6432f44e1c59dc
+  zh: 05ad6d5cd591afbc
+/moarvex-plugin-manager/summary:
+  en: d6afcaa1594efcdb
+  zh: 459cb6ac0dcb2d46
+/moarvex-plugin-manager/table-of-contents:
+  en: 87679c51aa3693f5
+  zh: 11684a48a5806afb
+/moarvex-plugin-manager/use-this-package:
+  en: e3a570298800e8c9
+  zh: 5360275d566b7f57
+/moarvex-plugin-manager/use-this-package/version-compatibility-and-exemptions:
+  en: 6e23d7798c78e590
+  zh: 7f1ee0582a568ccc
+/moarvex-plugin-manager/use-this-package/configuration:
+  en: c6a0c92ba90aa0c0
+  zh: d3bf564eebee8cdb
+/moarvex-plugin-manager/use-this-package/bundle-detail-documents:
+  en: cf1d833450d0e52a
+  zh: e84db63461fef858
+/moarvex-plugin-manager/understand-the-implementation:
+  en: 4111dd5fd3be39f8
+  zh: 15280a3894c2d281
+/moarvex-plugin-manager/further-exploration:
+  en: b363650ffcb2cec0
+  zh: 74d0957e3f9ce180
+/moarvex-plugin-manager/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-plugin-manager/model-experience/management-tool:
+  en: 1815ec6ce56c80d4
+  zh: 2d7ac75d3b25eb6b
+/moarvex-plugin-manager/model-experience/management-tool/what-the-model-sees:
+  en: 72c1cddf3ff902b1
+  zh: 7ac857cab9b38e26
+/moarvex-plugin-manager/model-experience/management-tool/token-effect:
+  en: bc70208bd361dbcd
+  zh: bb651d6066066c6c
+/moarvex-plugin-manager/model-experience/management-tool/kv-cache-effect:
+  en: c29f60be7f3edc1a
+  zh: d9b9388b96ef95cc
+/moarvex-plugin-manager/model-experience/plugin-references:
+  en: 4df89f1fd74b0103
+  zh: 5d44e686e7250bf8
+/moarvex-plugin-manager/model-experience/plugin-references/what-the-model-sees:
+  en: 0b2937f8a9604198
+  zh: 5c81df68f8b0857b
+/moarvex-plugin-manager/model-experience/plugin-references/token-effect:
+  en: 545a4c0b0964cbf7
+  zh: dd0f53e1e439369a
+/moarvex-plugin-manager/model-experience/plugin-references/kv-cache-effect:
+  en: 749f36747c9e0f91
+  zh: d8f3920a3da2947d
+/moarvex-plugin-manager/known-limitations-and-deferred-work:
+  en: c1568d6f0aa7f6ce
+  zh: 0b93163caadf257a
+/moarvex-plugin-manager/known-limitations-and-deferred-work/failure-behavior:
+  en: 439a91d42827cb6e
+  zh: 83aa782c5d75324d
+/moarvex-plugin-manager/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

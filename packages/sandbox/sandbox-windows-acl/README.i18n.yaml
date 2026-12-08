@@ -1,0 +1,67 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/sandbox/sandbox-windows-acl/README.md
+/:
+  en: 14d3fdd57b94c86f
+  zh: abcd3b4f9dd908fa
+/moarvex-sandbox-windows-acl:
+  en: 7ce77da1e5eb53f3
+  zh: a0319f6f91d95d5a
+/moarvex-sandbox-windows-acl/summary:
+  en: c534742a58e8a37e
+  zh: 7cc042ea5401c518
+/moarvex-sandbox-windows-acl/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-sandbox-windows-acl/use-this-package:
+  en: 58b220faa66b2f05
+  zh: dda42e4197d80bfe
+/moarvex-sandbox-windows-acl/use-this-package/when-to-choose-it:
+  en: 510d0b1ef7db159d
+  zh: dc2cf25b3db14c63
+/moarvex-sandbox-windows-acl/use-this-package/direct-api:
+  en: 16596607bbccc2a3
+  zh: 30bc370a5281bf0d
+/moarvex-sandbox-windows-acl/use-this-package/what-confinement-gives-you:
+  en: 289e65bddf20dd79
+  zh: 7ff72ed64c4b4d1c
+/moarvex-sandbox-windows-acl/use-this-package/failures-and-recovery:
+  en: 1b6bbeee490b3626
+  zh: d5f2ca08bef76615
+/moarvex-sandbox-windows-acl/understand-the-implementation:
+  en: c2cde86c85c2c619
+  zh: a29a114e591f9d3f
+/moarvex-sandbox-windows-acl/understand-the-implementation/mechanism:
+  en: d19c1e23ae36286c
+  zh: 2923f66b1304ee53
+/moarvex-sandbox-windows-acl/understand-the-implementation/modes-and-token-lists:
+  en: 9c8d9af84f9abd99
+  zh: 1c82b355aa5f210f
+/moarvex-sandbox-windows-acl/understand-the-implementation/the-confinement-runner:
+  en: bb98bfe5382a94df
+  zh: 7b4b0ef077172c26
+/moarvex-sandbox-windows-acl/understand-the-implementation/verified-boundaries:
+  en: 209af96aec0c9325
+  zh: 609fb926eb50d921
+/moarvex-sandbox-windows-acl/understand-the-implementation/header-verification-and-source-map:
+  en: 599e66c4a36f7b37
+  zh: 75066555a244308a
+/moarvex-sandbox-windows-acl/further-exploration:
+  en: 2dd9e4677ce27246
+  zh: edb46f9db3e01f69
+/moarvex-sandbox-windows-acl/model-experience:
+  en: 122e3185dc2ae097
+  zh: 817ae05a2815bf1c
+/moarvex-sandbox-windows-acl/model-experience/kv-cache-effect:
+  en: 817eb1b7de13872e
+  zh: 06fe175e41e7459b
+/moarvex-sandbox-windows-acl/known-limitations-and-deferred-work:
+  en: 96a0eb37b684df23
+  zh: e84e6fc9bedf206b
+/moarvex-sandbox-windows-acl/known-limitations-and-deferred-work/dev-note:
+  en: cc273320f6a1beaf
+  zh: 5c57a312ddc50651
+/moarvex-sandbox-windows-acl/known-limitations-and-deferred-work/dev-note/future-warnings-and-cleanup-surfaces:
+  en: 8872c7b4c8ce1cc7
+  zh: c7fb4eefa013c7b0

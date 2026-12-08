@@ -1,0 +1,112 @@
+{
+  "name": "@moarvex/session-reference",
+  "description": "Cross-session snapshot references and durable untrusted model context (ctx.sessionReferenceResolver)",
+  "version": "0.2.3-alpha.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/context/session-reference"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts",
+      "default": "./lib/types/types.js"
+    },
+    "./typert": {
+      "types": "./lib/typert.host.d.ts",
+      "default": "./lib/typert.host.js"
+    },
+    "./remote": {
+      "types": "./lib/typert.remote-client.d.ts",
+      "default": "./lib/typert.remote-client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "lib/typert.host.js",
+    "lib/typert.host.d.ts",
+    "lib/typert.remote-client.js",
+    "lib/typert.remote-client.d.ts",
+    "lib/typert.remote-client.d.ts.map",
+    "src"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@moarvex/brand": "workspace:*",
+    "@moarvex/util-text-search": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/compaction": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/output-retention": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/session-projection-cache": "workspace:*",
+    "@moarvex/session-query": "workspace:*",
+    "@moarvex/session-title": "workspace:*",
+    "@moarvex/spill": "workspace:*",
+    "@moarvex/subagent": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/typert-protocol": "workspace:*"
+  },
+  "peerDependenciesMeta": {
+    "@moarvex/spill": {
+      "optional": true
+    },
+    "@moarvex/session-projection-cache": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/cordis-plugin-include": "workspace:~",
+    "@moarvex/cordis-plugin-loader": "workspace:~",
+    "@moarvex/agent": "workspace:*",
+    "@moarvex/compaction": "workspace:*",
+    "@moarvex/fs-local": "workspace:*",
+    "@moarvex/llm": "workspace:*",
+    "@moarvex/output-retention": "workspace:*",
+    "@moarvex/session": "workspace:*",
+    "@moarvex/session-store": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/session-projection-cache": "workspace:*",
+    "@moarvex/session-query": "workspace:*",
+    "@moarvex/session-query-sqlite": "workspace:*",
+    "@moarvex/session-title": "workspace:*",
+    "@moarvex/spill": "workspace:*",
+    "@moarvex/subagent": "workspace:*",
+    "@moarvex/spill-local": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/tool-registry-native": "workspace:*",
+    "@moarvex/tool-fs": "workspace:*",
+    "@moarvex/tool-testkit": "workspace:*",
+    "@moarvex/tools": "workspace:*",
+    "@moarvex/typert-protocol": "workspace:*",
+    "@moarvex/working-directory": "workspace:*",
+    "@moarvex/agent-loop-testkit": "workspace:*"
+  }
+}

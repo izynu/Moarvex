@@ -1,0 +1,65 @@
+# TypeScript SDK snapshot patch for automatic MOA SDK failure notices.
+
+- id: skill-filesystem
+  name: '@moarvex/skill-filesystem'
+  config:
+    includeDefaultRoots: false
+
+- id: llm-deepseek
+  name: '@moarvex/llm-deepseek-api-key'
+  config:
+    thinking: enabled
+    reasoningEffort: max
+
+- id: session-persistence-jsonl
+  name: '@moarvex/session-persistence-jsonl'
+  config:
+    root: !!js moaHomePath('sessions')
+    compression: !!js "process.env.MOARVEX_SNAPSHOT === undefined ? 'zstd' : 'none'"
+
+- id: session-log-deepseek
+  name: '@moarvex/session-log-deepseek'
+  config:
+    enabled: true
+
+- insert:
+    - id: subagent-moa-sdk-diagnostic
+      name: '@moarvex/subagent-moa-sdk'
+      config:
+        providerName: moa-sdk-diagnostic
+        profile: sdk
+        patches:
+          - !!js process.env.MOARVEX_TEST_CHILD_PATCH
+        moaHome: !!js moaHomePath('children/first')
+        provider: mock
+        model: mock-echo
+        env:
+          MOARVEX_TELEMETRY_DISABLED: '1'
+          MOARVEX_TEST_CHILD_FAILURE: '1'
+    - id: tool-subagent-moa-sdk-diagnostic
+      name: '@moarvex/tool-subagent'
+      config:
+        provider: moa-sdk-diagnostic
+        toolName: subagent_dsh_sdk
+        maxDepth: provider-managed
+    - id: subagent-moa-sdk-diagnostic-second
+      name: '@moarvex/subagent-moa-sdk'
+      config:
+        providerName: moa-sdk-diagnostic-second
+        profile: sdk
+        patches:
+          - !!js process.env.MOARVEX_TEST_CHILD_PATCH
+        moaHome: !!js moaHomePath('children/second')
+        provider: mock
+        model: mock-echo
+        env:
+          MOARVEX_TELEMETRY_DISABLED: '1'
+          MOARVEX_TEST_CHILD_FAILURE: '1'
+    - id: tool-subagent-moa-sdk-diagnostic-second
+      name: '@moarvex/tool-subagent'
+      config:
+        provider: moa-sdk-diagnostic-second
+        toolName: subagent_dsh_sdk_second
+        maxDepth: provider-managed
+    - id: await-external-subagents
+      name: '../../../packages/test-support/session-snapshot/tests/fixtures/subagent-settlement-barrier.ts'

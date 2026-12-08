@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/session/session-format-catalog/README.md
+/:
+  en: 89c9b992aff39650
+  zh: 94d371a24dedeec1
+/moarvex-session-format-catalog:
+  en: d449e50dec1101cd
+  zh: 04be674d50944601
+/moarvex-session-format-catalog/summary:
+  en: 3268fc7d3ae65963
+  zh: 79a62a6dc64482d1
+/moarvex-session-format-catalog/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-session-format-catalog/use-this-package:
+  en: bbff250eba0f1b89
+  zh: 0a618f05cc88ee2b
+/moarvex-session-format-catalog/use-this-package/when-to-use-it:
+  en: 896dc92060e0eaa4
+  zh: 93bf0af6ee266b99
+/moarvex-session-format-catalog/use-this-package/entry-point:
+  en: 51fe3f011ff64243
+  zh: 2681cde03cbf5ca8
+/moarvex-session-format-catalog/understand-the-implementation:
+  en: cac81936d7b06de4
+  zh: 6ec5b5af0c115464
+/moarvex-session-format-catalog/further-exploration:
+  en: ed54a9094ee83166
+  zh: 5cd05a6b4fcba9aa
+/moarvex-session-format-catalog/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-session-format-catalog/model-experience/catalog-dispatch:
+  en: 370b9bf19d575dbd
+  zh: e08724fcf4189634
+/moarvex-session-format-catalog/model-experience/catalog-dispatch/what-the-model-sees:
+  en: 53fa22f9082ca037
+  zh: 81c5ebd439d9afdf
+/moarvex-session-format-catalog/model-experience/catalog-dispatch/token-effect:
+  en: f7d1eb359afe1932
+  zh: 5fc82f0403c52d19
+/moarvex-session-format-catalog/model-experience/catalog-dispatch/kv-cache-effect:
+  en: 3796ca9965965a66
+  zh: a6f655fa0d6e7aa4
+/moarvex-session-format-catalog/known-limitations-and-deferred-work:
+  en: 9f86bd4bcaa5f43d
+  zh: aef8d58f4d1e0370
+/moarvex-session-format-catalog/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

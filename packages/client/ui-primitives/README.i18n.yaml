@@ -1,0 +1,61 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-primitives/README.md
+/:
+  en: e8d0ce7f654a81f4
+  zh: 5934d09c8c4229c0
+/moarvex-client-ui-primitives:
+  en: fc29a6e98d7b76d4
+  zh: e11d66f36f6c1dac
+/moarvex-client-ui-primitives/summary:
+  en: 45b600fc9ebf3693
+  zh: 69275e2aaa3b99ff
+/moarvex-client-ui-primitives/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-client-ui-primitives/use-this-package:
+  en: 901900886bfe13b7
+  zh: 03b0af92e62e1b78
+/moarvex-client-ui-primitives/use-this-package/component-catalog:
+  en: a3f6fd57521fb6c2
+  zh: 08b4a2bef7464492
+/moarvex-client-ui-primitives/use-this-package/controls-and-icons:
+  en: 2faab99f675f4a4e
+  zh: 6a6c7a620237e4f1
+/moarvex-client-ui-primitives/use-this-package/rendering-agent-output:
+  en: a67d8d6a24dd9344
+  zh: dd10fa2bb3a0edd7
+/moarvex-client-ui-primitives/use-this-package/localizing-copy:
+  en: feafe4919db13609
+  zh: 5216b661f4f84220
+/moarvex-client-ui-primitives/understand-the-implementation:
+  en: cadac4d63d8549a4
+  zh: cf78f4aecd16b71b
+/moarvex-client-ui-primitives/understand-the-implementation/source-map:
+  en: 415043338fe88461
+  zh: 6d7c2a3c53a4575d
+/moarvex-client-ui-primitives/understand-the-implementation/input-modality:
+  en: d680317c91a94c07
+  zh: 081197ca4dc19010
+/moarvex-client-ui-primitives/understand-the-implementation/streaming-markdown:
+  en: 8bbfa14c27f3bfd7
+  zh: 88f7548ac3a114e1
+/moarvex-client-ui-primitives/understand-the-implementation/geometry-and-overflow:
+  en: 45f4cd1ef96bb6d2
+  zh: f264d25b780ad1dc
+/moarvex-client-ui-primitives/further-exploration:
+  en: c5abdab24b90a52f
+  zh: 5aeb742657da98ff
+/moarvex-client-ui-primitives/model-experience:
+  en: 3120df665299c634
+  zh: 1d9f365d091d0d2a
+/moarvex-client-ui-primitives/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: de54f3467ef3b9be
+/moarvex-client-ui-primitives/known-limitations-and-deferred-work:
+  en: 25ac404458755917
+  zh: 6f63237d8e059d76
+/moarvex-client-ui-primitives/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

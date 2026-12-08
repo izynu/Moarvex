@@ -1,0 +1,71 @@
+{
+  "name": "@moarvex/dingtalk",
+  "description": "DingTalk plugin: the official dws CLI with its skills, and sign-in from the Plugins page",
+  "version": "0.2.3-alpha.4",
+  "icon": "./icon.svg",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/connector/dingtalk"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "icon.svg",
+    "locale/*.json",
+    "docs",
+    "lib/index.js",
+    "cordis.patch.yml",
+    "skills",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "moa": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@moarvex/home-paths": "workspace:*",
+    "@moarvex/skill-filesystem": "workspace:*",
+    "@moarvex/timeout": "workspace:*",
+    "@moarvex/util-values": "workspace:*",
+    "@moarvex/schemastery": "workspace:~",
+    "fflate": "^0.8.3",
+    "tar": "^7.5.22",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/cli-account": "workspace:*",
+    "@moarvex/skill": "workspace:*"
+  },
+  "devDependencies": {
+    "@moarvex/cordis": "workspace:~",
+    "@moarvex/app-boot": "workspace:*",
+    "@moarvex/cli-account": "workspace:*",
+    "@moarvex/client-ui-connector-account": "workspace:*",
+    "@moarvex/skill": "workspace:*",
+    "@moarvex/subprocess": "workspace:*",
+    "@moarvex/session-projection": "workspace:*",
+    "@moarvex/system-prompt": "workspace:*",
+    "@moarvex/session-data-persisted": "workspace:*"
+  }
+}

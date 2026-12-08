@@ -1,0 +1,85 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/compaction/compaction/README.md
+/:
+  en: 5c47c9629036f119
+  zh: 7730d7468a38b38d
+/moarvex-compaction:
+  en: e5366a5420be244b
+  zh: 5887fb389dd507c9
+/moarvex-compaction/summary:
+  en: f062a330913b7f97
+  zh: 13ea3dc8947b07de
+/moarvex-compaction/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/moarvex-compaction/use-this-package:
+  en: 7d1dad97626dbd2e
+  zh: 075fef4e1844ad12
+/moarvex-compaction/use-this-package/when-to-choose-it:
+  en: 2f59d3c0029bf357
+  zh: c0846e497a9c6243
+/moarvex-compaction/use-this-package/what-condensation-looks-like:
+  en: 0abbee3a3b929a90
+  zh: 334736dffe93488d
+/moarvex-compaction/use-this-package/turning-condensation-on:
+  en: 9aa34742c45037ca
+  zh: 7047725c1997d768
+/moarvex-compaction/use-this-package/implementing-a-backend:
+  en: 3d6ddd4f29314c5c
+  zh: 444f5cf7ab8e7550
+/moarvex-compaction/use-this-package/recognizing-condensed-history:
+  en: 35502487f2850f05
+  zh: 333d2b86cc1d6eb0
+/moarvex-compaction/understand-the-implementation:
+  en: 321c3dc665ea03ff
+  zh: f0fa408cde7b0454
+/moarvex-compaction/understand-the-implementation/design-philosophy:
+  en: 6253a370d37b9ce6
+  zh: 12dad65cea39173d
+/moarvex-compaction/understand-the-implementation/service-api:
+  en: 759330a6336e8b21
+  zh: 25a4ad5bba648a02
+/moarvex-compaction/understand-the-implementation/manual-failure-taxonomy:
+  en: 8421c008ea72f918
+  zh: a9de986297e01d00
+/moarvex-compaction/understand-the-implementation/tool-pairing-boundaries:
+  en: 15dad68a04d6c86b
+  zh: 3b95acf1b7e503bf
+/moarvex-compaction/understand-the-implementation/the-surface-contract:
+  en: 2ee0daf553deb095
+  zh: 26b22978a7470681
+/moarvex-compaction/understand-the-implementation/source-map:
+  en: 076448ecc9911baf
+  zh: 1b671f96fb217d5e
+/moarvex-compaction/understand-the-implementation/locking-and-serialization:
+  en: 68caa51bed28bada
+  zh: 3f8261f9dcba95ed
+/moarvex-compaction/understand-the-implementation/events:
+  en: e6966cef388912ab
+  zh: 954babd31207ad99
+/moarvex-compaction/further-exploration:
+  en: 78143bd911d4306f
+  zh: ee3969ffbd84252d
+/moarvex-compaction/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/moarvex-compaction/model-experience/conversation-history-when-a-backend-is-invoked:
+  en: 94de97ed1e85db85
+  zh: c8e37d8050609e63
+/moarvex-compaction/model-experience/conversation-history-when-a-backend-is-invoked/what-the-model-sees:
+  en: a9b01787258ddeed
+  zh: ffab47444b0c0e6a
+/moarvex-compaction/model-experience/conversation-history-when-a-backend-is-invoked/token-effect:
+  en: be91f4a4bbb9338b
+  zh: 2b5de31d4d7caff1
+/moarvex-compaction/model-experience/conversation-history-when-a-backend-is-invoked/kv-cache-effect:
+  en: 40ba838a2309c44a
+  zh: c609fc1587a0d666
+/moarvex-compaction/known-limitations-and-deferred-work:
+  en: fc4c3c601aa8602b
+  zh: f3b83a3529ac3bd4
+/moarvex-compaction/known-limitations-and-deferred-work/dev-note:
+  en: 98c4b3642dafbadd
+  zh: 0733519dfdf5ca49

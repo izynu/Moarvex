@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-10-09-session-change-request-bindings.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-10-09-session-change-request-bindings.md
+/agent-note-session-change-request-bindings:
+  en: 5293583588f5a3d2
+  zh: a4cd3505af6e8022
+/agent-note-session-change-request-bindings/problem:
+  en: e736740546fb8219
+  zh: 46a16a7a633716ec
+/agent-note-session-change-request-bindings/decision:
+  en: 71dd4c48934c1fd1
+  zh: 0621d3a8a5ff9c53
+/agent-note-session-change-request-bindings/alternatives-considered:
+  en: 1e2239783738cec2
+  zh: 5f248eee47de376e
+/agent-note-session-change-request-bindings/consequences:
+  en: 2e74109081902c3f
+  zh: a236d6c4aaff6ea4

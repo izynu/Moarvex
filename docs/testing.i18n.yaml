@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for testing.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/testing.md
+/testing-policy:
+  en: 4fe12f390ce003f4
+  zh: e6701835352e0f60
+/testing-policy/tiers:
+  en: de52dea8cb322e92
+  zh: 70397bc0b53f5891
+/testing-policy/how-specs-execute:
+  en: 88bab5932f686733
+  zh: e38b89f3ff0c51a0
+/testing-policy/the-with-key-policy-inference-is-cheap-here:
+  en: fc199d0fc544a8c1
+  zh: 7a68810ee2d0c0bc
+/testing-policy/prefer-the-real-implementation-over-a-mock:
+  en: 96a5bdcea4960b25
+  zh: 98ad9d468e55a5ed
+/testing-policy/verify-the-world-not-the-self-report:
+  en: e7cbafc4f96b72c2
+  zh: 0c5a0aa2afd9a812
+/testing-policy/test-the-real-entry-path:
+  en: 002e4c4a1bcbef50
+  zh: c3dd3820c0b2164f
+/testing-policy/test-resolution-source-plane-only:
+  en: adf052d914359fbd
+  zh: 1196b000018a1079
+/testing-policy/test-subprocess-launch-modes:
+  en: 947f02e58ed83aa3
+  zh: 3a974a2b2ed072c2
+/testing-policy/when-a-snapshot-test-is-required:
+  en: 089d75106490df87
+  zh: 52aa11acc3bdc4e8
